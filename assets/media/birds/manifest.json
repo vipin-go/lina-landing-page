@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "family": "birds",
+  "generatedAt": "2026-12-11",
+  "provider": "built-in image_gen",
+  "reportedModel": null,
+  "assets": [
+    {
+      "id": "scout",
+      "name": "Scout",
+      "file": "scout.webp",
+      "publicUrl": "/assets/studio-agents/birds/scout.webp",
+      "width": 768,
+      "height": 768,
+      "format": "webp",
+      "transparent": true,
+      "bytes": 107380,
+      "sha256": "240cc5f5b8edd63d9766f41840e44f6251b3f30f9f6c31b734f48227e075dd19"
+    },
+    {
+      "id": "finch",
+      "name": "Finch",
+      "file": "finch.webp",
+      "publicUrl": "/assets/studio-agents/birds/finch.webp",
+      "width": 768,
+      "height": 768,
+      "format": "webp",
+      "transparent": true,
+      "bytes": 96776,
+      "sha256": "85f3f7df048d3f6dcf80e74d400a62d05803080883e096e000d7fae3de0b31db"
+    },
+    {
+      "id": "wren",
+      "name": "Wren",
+      "file": "wren.webp",
+      "publicUrl": "/assets/studio-agents/birds/wren.webp",
+      "width": 768,
+      "height": 768,
+      "format": "webp",
+      "transparent": true,
+      "bytes": 98256,
+      "sha256": "c9150761e63bc0ddf6761b12281df410094d204fdf39b15807bad4dde5bb5a82"
+    },
+    {
+      "id": "quill",
+      "name": "Quill",
+      "file": "quill.webp",
+      "publicUrl": "/assets/studio-agents/birds/quill.webp",
+      "width": 768,
+      "height": 768,
+      "format": "webp",
+      "transparent": true,
+      "bytes": 103434,
+      "sha256": "18055fea3de7e3564cf24edf3b38ac704bf5351040ba9b6cc2cc3e970a595855"
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "file": "swift.webp",
+      "publicUrl": "/assets/studio-agents/birds/swift.webp",
+      "width": 768,
+      "height": 768,
+      "format": "webp",
+      "transparent": true,
+      "bytes": 104846,
+      "sha256": "00fab379184044a448d4f7397faeea8d6baafb97c0df620faa18848bf82ce19a"
+    },
+    {
+      "id": "dove",
+      "name": "Dove",
+      "file": "dove.webp",
+      "publicUrl": "/assets/studio-agents/birds/dove.webp",
+      "width": 768,
+      "height": 768,
+      "format": "webp",
+      "transparent": true,
+      "bytes": 75988,
+      "sha256": "407855ef4f242dfb3715ff832a12f6d9da978b6e6c50fe193493cbb0d58a753e"
+    }
+  ]
+}

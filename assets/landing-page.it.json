@@ -2,13 +2,8 @@
   "schemaVersion": 2,
   "language": "it",
   "regionKey": null,
-  "sourceRevision": "270d58b5aea29715eac06d27854b4f70f5f8b00569cff10d890c3411010a5157",
+  "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
   "landingPage": {
-    "capabilityPreview": {
-      "enabled": true,
-      "commandId": "lead",
-      "presentation": "journey"
-    },
     "design": {
       "variant": "recruiting-operations",
       "defaultThemeMode": "light",
@@ -42,8 +37,8 @@
       }
     },
     "heroCharacterImage": "https://raw.githubusercontent.com/vipin-go/lina-landing-page/main/assets/media/lina-mascot.png",
-    "headline": "motore di reclutamento che non dorme mai",
-    "subheadline": "Trasforma i segnali di assunzione pubblica in lead specifici per ruolo e sensibilizzazione pronti per l'approvazione, prima che tutti gli altri coprano l'opportunità.",
+    "headline": "Motore di reclutamento che non dorme mai",
+    "subheadline": "Trasforma i segnali di assunzione pubblici in lead specifici per il ruolo e contatti pronti per l'approvazione, prima che tutti gli altri notino l'opportunità.",
     "ctaLabel": "Incontra Lina",
     "recruitingOperations": {
       "profileContent": [
@@ -51,62 +46,62 @@
           "profileModeId": "job-seeker",
           "content": {
             "hero": {
-              "eyebrow": "Matchmaker di posti di lavoro",
+              "eyebrow": "Abbinatore di lavori",
               "heading": "Trova il ruolo in un'azienda che",
               "emphasizedWords": [
-                "Adatto",
-                "Tu"
+                "Si adatta",
+                "A te"
               ],
-              "subtitle": "Scegli un'azienda recentemente finanziata, scopri chi i concorrenti hanno assunto per quel ruolo e raggiungi l'azienda con un raggio d'azione esaminato. Le agenzie possono rappresentare un candidato senza un terzo profilo.",
+              "subtitle": "Scegli un'azienda recentemente finanziata, vedi chi i concorrenti hanno assunto per quel ruolo e contatta l'azienda con un outreach revisionato. Le agenzie possono rappresentare un candidato senza un terzo profilo.",
               "primaryCtaLabel": "Trova la mia prossima azienda",
               "voiceCtaLabel": "Parla con Lina",
-              "statusLabel": "Online · abbinamento dei candidati con le aziende",
+              "statusLabel": "Online · abbina candidati con aziende",
               "signals": [
                 {
                   "kind": "news",
                   "title": "Segnale di assunzione verificato",
-                  "detail": "Verificate le prove pubbliche"
+                  "detail": "Prove pubbliche controllate"
                 },
                 {
                   "kind": "role",
-                  "title": "Ruoli rilevanti trovati",
-                  "detail": "Pagine di carriere · live"
+                  "title": "Ruoli pertinenti trovati",
+                  "detail": "Pagine Carriere · live"
                 },
                 {
                   "kind": "status",
-                  "title": "Revisione di vestibilità pronta",
-                  "detail": "Aspetto la tua recensione"
+                  "title": "Revisione idoneità pronta",
+                  "detail": "In attesa della tua revisione"
                 }
               ],
-              "heroLeadOpeningReply": "Condividi un annuncio di finanziamento pubblico, una pagina aziendale, una pagina delle carriere, un URL di lavoro o un CV di proprietà. Troverò e spiegherò le aziende e le corrispondenze di ruolo più forti per questo profilo di candidato.",
+              "heroLeadOpeningReply": "Condividi un annuncio di finanziamento pubblico, una pagina aziendale, una pagina carriere, un URL di lavoro o un CV di proprietà. Troverò e spiegherò le corrispondenze più forti tra azienda e ruolo per questo profilo Candidato.",
               "editionLabel": "Lavori",
               "secondaryEditionLabel": "Candidati"
             },
             "features": {
-              "kicker": "Matching candidato-azienda",
+              "kicker": "Abbinamento candidato-azienda",
               "heading": "Aiuta una persona a trovare un ruolo in un'azienda",
-              "body": "Lina parte dai finanziamenti pubblici e dai segnali di assunzione, mostra il background che ha portato all'assunzione di persone comparabili e prepara le attività di sensibilizzazione approvate.",
-              "ctaLabel": "Visualizza la corrispondenza dei candidati",
+              "body": "Lina parte dai segnali pubblici di finanziamento e assunzione, mostra il background che ha portato all'assunzione di persone comparabili e prepara un outreach che approvi.",
+              "ctaLabel": "Vedi abbinamento candidati",
               "items": [
                 {
                   "visualKind": "signals",
-                  "title": "Scopri chi sta davvero assumendo",
-                  "body": "Le notizie sui finanziamenti, le pagine sulle carriere e le bacheche pubbliche di lavoro rivelano aziende con una domanda attuale e sostenuta dalla fonte."
+                  "title": "Scopri chi sta assumendo davvero",
+                  "body": "Notizie sui finanziamenti, pagine carriere e bacheche di lavoro pubbliche rivelano aziende con domanda attuale, supportata da fonti."
                 },
                 {
                   "visualKind": "roles",
-                  "title": "Abbina i ruoli giusti",
-                  "body": "Lina confronta i requisiti del ruolo con il profilo del candidato e spiega i punti di forza, le lacune e la fiducia evidenziati."
+                  "title": "Abbina i Ruoli Giusti",
+                  "body": "Lina confronta i requisiti del ruolo con il profilo del Candidato e spiega punti di forza, lacune e fiducia basati su prove."
                 },
                 {
                   "visualKind": "integrations",
                   "title": "Porta il tuo CV",
-                  "body": "Utilizza un CV o un profilo professionale di tua proprietà per creare materiale veritiero e personalizzato per il ruolo senza copiare nessun altro."
+                  "body": "Usa un CV di proprietà o un profilo professionale per creare materiale veritiero e su misura per il ruolo senza copiare nessun altro."
                 },
                 {
                   "visualKind": "approval",
-                  "title": "Approvate ogni passo",
-                  "body": "Lina può preparare un'e-mail di presentazione, ma non la applica né la invia prima dell'esplicita approvazione finale."
+                  "title": "Approvi ogni passaggio",
+                  "body": "Lina può preparare un'email di introduzione, ma non invia mai senza approvazione finale esplicita."
                 }
               ]
             },
@@ -114,22 +109,22 @@
               "kicker": "I segnali diventano opportunità per i candidati",
               "headingLines": [
                 "Scegli l'azienda.",
-                "Raggiungilo con la prova."
+                "Raggiungila con prove."
               ],
-              "body": "Scegli un'azienda finanziata, conferma il ruolo, studia le assunzioni della concorrenza come prova di riferimento, quindi invia una revisione esaminata all'azienda target.",
+              "body": "Scegli un'azienda finanziata, conferma il ruolo, studia le assunzioni dei concorrenti come prova di riferimento, quindi invia un outreach revisionato all'azienda target.",
               "ctaLabel": "Esplora il percorso del candidato",
               "monitoringLabel": "Abbinamento aziende e ruoli",
               "activity": [
                 {
                   "tone": "blue",
                   "title": "Segnale aziendale verificato",
-                  "detail": "Trovate prove di finanziamento o assunzione",
+                  "detail": "Finanziamenti o prove di assunzione trovate",
                   "time": "now"
                 },
                 {
                   "tone": "green",
                   "title": "Ruoli attuali controllati",
-                  "detail": "Fonti ufficiali sulle carriere esaminate",
+                  "detail": "Fonti ufficiali delle carriere revisionate",
                   "time": "2m"
                 },
                 {
@@ -147,213 +142,213 @@
               ]
             },
             "comparison": {
-              "kicker": "Ricerca di lavoro → abbinamento supportato da prove",
+              "kicker": "Ricerca lavoro → abbinamento basato su prove",
               "headingLines": [
-                "Smettila di indovinare dove candidarti.",
-                "Inizia con l'idoneità verificata."
+                "Smetti di indovinare dove candidarti.",
+                "Inizia con un'idoneità verificata."
               ],
               "manual": {
-                "label": "Ricerca manuale dei candidati",
+                "label": "Ricerca manuale candidati",
                 "duration": "8+",
                 "durationUnit": "Ore",
                 "steps": [
                   {
-                    "title": "Guarda le notizie dell'azienda",
-                    "body": "Cerca segnali di finanziamento e assunzione attraverso fonti pubbliche."
+                    "title": "Guarda le notizie aziendali",
+                    "body": "Cerca segnali di finanziamento e assunzione su fonti pubbliche."
                   },
                   {
-                    "title": "Apri tutte le pagine delle carriere",
-                    "body": "Verificare se i ruoli rilevanti sono attuali e legittimi."
+                    "title": "Apri ogni pagina carriere",
+                    "body": "Verifica se i ruoli pertinenti sono attuali e legittimi."
                   },
                   {
-                    "title": "Interpretare i requisiti",
-                    "body": "Scopri quali prove nel tuo background corrispondono effettivamente al ruolo."
+                    "title": "Interpreta i requisiti",
+                    "body": "Capisci quali prove nel tuo background si allineano effettivamente al ruolo."
                   },
                   {
                     "title": "Riscrivi il tuo materiale",
-                    "body": "Personalizza un CV e un messaggio veritieri senza sopravvalutare l'esperienza."
+                    "body": "Personalizza un CV e un messaggio veritieri senza esagerare l'esperienza."
                   },
                   {
                     "title": "Tieni traccia di ogni opportunità",
-                    "body": "Ricordare le fonti, colmare le lacune, le bozze e lo stato di follow-up."
+                    "body": "Ricorda fonti, lacune di idoneità, bozze e stato del follow-up."
                   }
                 ]
               },
               "persona": {
-                "label": "Lina percorso del candidato",
+                "label": "Percorso candidato Lina",
                 "duration": "3",
                 "durationUnit": "Minuti",
                 "steps": [
                   {
                     "title": "Condividi un segnale pubblico",
-                    "body": "Inizia da un'azienda, una pagina delle carriere, un URL di lavoro o un manifest della fonte."
+                    "body": "Inizia da un'azienda, pagina carriere, URL di lavoro o manifest delle fonti."
                   },
                   {
-                    "title": "Lina verifica la domanda in tempo reale",
-                    "body": "Vengono controllati i ruoli attuali e le loro prove originali."
+                    "title": "Lina verifica la domanda live",
+                    "body": "I ruoli attuali e le loro prove di fonte vengono controllati."
                   },
                   {
-                    "title": "Esaminare l'idoneità e le lacune",
-                    "body": "Consulta la copertura delle prove trasparenti prima di scegliere un ruolo."
+                    "title": "Revisiona idoneità e lacune",
+                    "body": "Vedi la copertura delle prove trasparente prima di scegliere un ruolo."
                   },
                   {
                     "title": "Approva il passaggio successivo",
-                    "body": "Rivedere o approvare il CV veritiero e la bozza di presentazione."
+                    "body": "Revisiona o approva la bozza veritiera del CV e dell'introduzione."
                   }
                 ]
               },
-              "approvalTitle": "Il candidato mantiene il controllo",
-              "approvalBody": "Nessuna domanda o messaggio viene inviato automaticamente."
+              "approvalTitle": "Il Candidato mantiene il controllo",
+              "approvalBody": "Nessuna candidatura o messaggio viene inviato automaticamente."
             },
             "leads": {
-              "kicker": "Bacheca delle opportunità dei candidati",
+              "kicker": "Bacheca opportunità candidato",
               "headingLines": [
                 "Aziende con segnali reali.",
-                "Ruoli con adattamento spiegabile."
+                "Ruoli con corrispondenza spiegabile."
               ],
-              "body": "Esamina insieme l'azienda, il segnale pubblico, il ruolo dal vivo e lo stato di idoneità attuale. Le agenzie possono ripetere lo stesso viaggio per ciascun candidato rappresentato.",
-              "boardTitle": "Partite aziendali",
-              "liveLabel": "Supportato da prove",
+              "body": "Esamina insieme l'azienda, il segnale pubblico, il ruolo attivo e lo stato di corrispondenza attuale. Le agenzie possono ripetere lo stesso percorso per ogni candidato rappresentato.",
+              "boardTitle": "Corrispondenze aziende",
+              "liveLabel": "Basato su prove",
               "columns": [
                 "Azienda",
                 "Segnale di assunzione",
                 "Ruolo aperto",
-                "Stato di idoneità"
+                "Stato corrispondenza"
               ],
               "rows": [
                 {
-                  "company": "Laboratori Northstar",
+                  "company": "Northstar Labs",
                   "signal": "Serie B",
                   "role": "Senior Backend Engineer",
                   "status": "new",
-                  "statusLabel": "Nuova partita"
+                  "statusLabel": "Nuova corrispondenza"
                 },
                 {
-                  "company": "Domani salute",
-                  "signal": "Pagina delle carriere",
+                  "company": "Morrow Health",
+                  "signal": "Pagina carriere",
                   "role": "Product Lead",
                   "status": "draft-ready",
-                  "statusLabel": "Vestibilità rivista"
+                  "statusLabel": "Corrispondenza verificata"
                 },
                 {
                   "company": "Arcfield",
-                  "signal": "Scheda di lavoro",
+                  "signal": "Bacheca lavoro",
                   "role": "Product Designer",
                   "status": "approved",
                   "statusLabel": "Bozza approvata"
                 },
                 {
-                  "company": "Ai continuo",
-                  "signal": "Notizie sui finanziamenti",
+                  "company": "Continuum AI",
+                  "signal": "Notizie finanziamenti",
                   "role": "Data Engineer",
                   "status": "monitoring",
                   "statusLabel": "Monitoraggio"
                 }
               ],
               "commandTrigger": "/lead",
-              "inputPlaceholder": "Incolla l'URL di un'azienda pubblica, di una carriera, di un lavoro o di un segnale di assunzione",
-              "submitLabel": "Trova corrispondenze aziendali",
-              "invalidUrlCopy": "Utilizza un http(s) pubblico che può verificare un'azienda, una carriera, un lavoro o un collegamento di segnale che Lina.",
-              "loginNotice": "Accedi per continuare il percorso del candidato con il tuo profilo privato."
+              "inputPlaceholder": "Incolla un URL pubblico di azienda, carriere, lavoro o segnale di assunzione",
+              "submitLabel": "Trova corrispondenze aziende",
+              "invalidUrlCopy": "Usa un link pubblico http(s) di azienda, carriere, lavoro o segnale che Lina possa verificare.",
+              "loginNotice": "Accedi per continuare questo percorso candidato con il tuo profilo privato."
             },
             "pillars": {
-              "kicker": "Costruito attorno al Candidato",
-              "heading": "Ciò che rende utile un'azienda abbinata",
+              "kicker": "Costruito attorno al candidato",
+              "heading": "Cosa rende utile una corrispondenza aziendale",
               "items": [
                 {
                   "icon": "search",
-                  "title": "Supportato dal segnale",
-                  "body": "Parte dall'evidenza che un'azienda e un ruolo sono realmente attivi."
+                  "title": "Basato su segnali",
+                  "body": "Parte da prove che un'azienda e un ruolo sono genuinamente attivi."
                 },
                 {
                   "icon": "star",
-                  "title": "La spiegazione della vestibilità",
-                  "body": "Mostra separatamente i punti di forza, le lacune, le incognite e la copertura delle prove."
+                  "title": "Corrispondenza spiegata",
+                  "body": "Mostra punti di forza, lacune, incertezze e copertura delle prove separatamente."
                 },
                 {
                   "icon": "shield-check",
                   "title": "Veritiero per impostazione predefinita",
-                  "body": "I sarti possedevano l'esperienza senza inventare risultati o credenziali."
+                  "body": "Personalizza l'esperienza posseduta senza inventare successi o credenziali."
                 },
                 {
                   "icon": "users",
-                  "title": "Pronto per l'agenzia",
-                  "body": "Le agenzie di reclutamento possono rappresentare ed esaminare più candidati tramite la modalità Candidato."
+                  "title": "Pronto per agenzie",
+                  "body": "Le agenzie di recruiting possono rappresentare e valutare più candidati tramite la modalità Candidato."
                 },
                 {
                   "icon": "sparkles",
                   "title": "Prima la revisione",
-                  "body": "Mantiene ogni bozza salvata e ogni azione di invio sotto il controllo umano."
+                  "body": "Mantiene ogni bozza salvata e ogni azione di invio sotto controllo umano."
                 }
               ]
             },
             "principles": {
               "kicker": "Sicurezza e prove del candidato",
-              "heading": "Partita su prove professionali, tratti mai tutelati.",
-              "body": "Lina mantiene l'abbinamento dei candidati ancorato alle prove di lavoro pertinenti e ai requisiti del ruolo pubblico.",
+              "heading": "Abbina in base a prove professionali, mai a tratti protetti.",
+              "body": "Lina mantiene il matching dei candidati basato su prove lavorative pertinenti e requisiti di ruolo pubblici.",
               "items": [
                 {
                   "title": "Solo prove professionali",
-                  "body": "I tratti protetti o sensibili non entrano mai nella scoperta, nel punteggio o nelle raccomandazioni.",
+                  "body": "Tratti protetti o sensibili non entrano mai nella ricerca, nel punteggio o nelle raccomandazioni.",
                   "number": "01",
                   "icon": "lock"
                 },
                 {
                   "title": "La fiducia è visibile",
-                  "body": "Le prove scarse sono etichettate come provvisorie piuttosto che presentate come certe.",
+                  "body": "Prove scarse sono etichettate come provvisorie anziché presentate come certezza.",
                   "number": "02",
                   "icon": "search"
                 },
                 {
                   "title": "Nessuna candidatura automatica",
-                  "body": "Lina prepara il materiale esaminato e non compila né invia mai una domanda di lavoro.",
+                  "body": "Lina prepara il materiale revisionato e non compila né invia mai una candidatura.",
                   "number": "03",
                   "icon": "check"
                 }
               ]
             },
             "faq": {
-              "kicker": "Domande dei candidati",
-              "heading": "Domande sul lavoro",
-              "body": "Segnali pubblici, prove del profilo privato e un primo passo successivo per l'approvazione.",
+              "kicker": "Domande del candidato",
+              "heading": "Domande sui lavori",
+              "body": "Segnali pubblici, prove del profilo privato e un primo passo di approvazione.",
               "items": [
                 {
-                  "question": "Questo è il mio profilo o il brief di un'agenzia?",
-                  "answer": "Indica se si tratta del profilo del tuo candidato o di un'agenzia che rappresenta un candidato. Questa è una questione di rappresentanza, non un terzo profilo Lina."
+                  "question": "È il mio profilo o un brief d'agenzia?",
+                  "answer": "Indica se si tratta del tuo profilo candidato personale o di un'agenzia che rappresenta un candidato. Si tratta di una domanda di rappresentanza, non di un terzo profilo Lina."
                 },
                 {
                   "question": "Lina copia il CV di qualcun altro?",
-                  "answer": "No. Le assunzioni di concorrenti sono prove di riferimento pubbliche. Lina non copia il CV di un'altra persona, non deduce contatti privati ​​o si candida automaticamente."
+                  "answer": "No. Le assunzioni dei concorrenti sono prove di riferimento pubbliche. Lina non copia il CV di un'altra persona, non deduce contatti privati e non si candida automaticamente."
                 },
                 {
-                  "question": "Quando posso essere presentato ad un'azienda?",
+                  "question": "Quando posso essere presentato a un'azienda?",
                   "answer": "Complete Jobs onboarding and opt in as searchable. Then /match proposes one registered company at a time. Contact is shared only after both sides opt in."
                 },
                 {
-                  "question": "Cosa utilizza il feed delle aziende finanziate?",
-                  "answer": "Annunci di finanziamenti pubblici, pagine ufficiali dell'azienda e segnali di assunzione. Lina non esegue il scraping dei profili con accesso controllato."
+                  "question": "Cosa usa il feed delle aziende finanziate?",
+                  "answer": "Annunci pubblici di finanziamento, pagine aziendali ufficiali e segnali di assunzione. Lina non esegue lo scraping di profili protetti da login."
                 },
                 {
                   "question": "L'outreach viene inviato automaticamente?",
-                  "answer": "No. È necessario rivedere la bozza, accedere e dare l'approvazione esplicita prima che qualsiasi cosa venga salvata come bozza o inviata."
+                  "answer": "No. Rivedi la bozza, accedi e dai l'approvazione esplicita prima che qualsiasi cosa venga salvata come bozza o inviata."
                 }
               ]
             },
             "closing": {
-              "kicker": "Incontra i tuoi abbinamenti aziendali",
+              "kicker": "Incontra le tue corrispondenze aziendali",
               "headingLines": [
                 "Scegli l'azienda.",
-                "Inviare solo con approvazione."
+                "Invia solo con approvazione."
               ],
-              "body": "Trasforma un segnale di finanziamento pubblico in un ruolo, un contesto concorrente e un raggio d'azione che controlli.",
+              "body": "Trasforma un segnale di finanziamento pubblico in un ruolo, un contesto competitivo e un outreach che controlli.",
               "ctaLabel": "Avvia la modalità Candidato",
               "voiceCtaLabel": "Parla con Lina"
             },
             "footer": {
-              "tagline": "Abbinamento aziendale supportato da prove per i candidati e le agenzie che li rappresentano.",
+              "tagline": "Corrispondenza aziendale basata su prove per candidati e agenzie che li rappresentano.",
               "links": [
                 {
-                  "label": "Viaggio del candidato",
+                  "label": "Percorso candidato",
                   "target": "workflow"
                 },
                 {
@@ -361,45 +356,45 @@
                   "target": "why-lina"
                 },
                 {
-                  "label": "Domande frequenti sui candidati",
+                  "label": "FAQ Candidato",
                   "target": "faq"
                 }
               ],
-              "copyright": "© 2026 Lina. Il candidato corrisponde alle prove e all'approvazione umana."
+              "copyright": "© 2026 Lina. Corrispondenza candidati con prove e approvazione umana."
             },
             "process": {
               "kicker": "Come funziona Jobs",
-              "heading": "Dal ruolo che desideri a una presentazione",
-              "body": "Una conversazione, un breve elenco, quindi un'unica introduzione.",
+              "heading": "Dal ruolo desiderato a un'introduzione",
+              "body": "Una conversazione, una breve lista, poi una singola introduzione.",
               "steps": [
                 {
                   "number": "01",
                   "image": "/landing-pages/lina/lina-how-jobs-feed.png",
-                  "alt": "Una persona in cerca di lavoro che dice a Lina il ruolo che desidera",
-                  "title": "Dì a Lina il ruolo",
-                  "body": "Siediti con Lina e descrivi il lavoro che desideri. Inizia da quella conversazione, non da una bacheca di lavoro."
+                  "alt": "Un candidato che dice a Lina il ruolo che desidera",
+                  "title": "Indica a Lina il ruolo",
+                  "body": "Parla con Lina e descrivi il lavoro che desideri. Lei parte da quella conversazione, non da una bacheca di annunci."
                 },
                 {
                   "number": "02",
                   "image": "/landing-pages/lina/lina-how-jobs-role.png",
-                  "alt": "Lina e una persona in cerca di lavoro confrontano tre aziende",
-                  "title": "Lei allinea le aziende",
-                  "body": "Lina mette sul tavolo alcune società pubbliche in modo che possiate vedere il campo insieme."
+                  "alt": "Lina e un candidato confrontano tre aziende",
+                  "title": "Lei seleziona le aziende",
+                  "body": "Lina presenta alcune aziende pubbliche in modo che tu possa vedere il campo insieme."
                 },
                 {
                   "number": "03",
                   "image": "/landing-pages/lina/lina-how-jobs-competitors.png",
-                  "alt": "Lina e una persona in cerca di lavoro che sceglie un'azienda",
-                  "title": "Tiene una compagnia",
-                  "body": "L'elenco si restringe all'unica azienda che merita una presentazione.",
-                  "badge": "Approvato dall'uomo"
+                  "alt": "Lina e un candidato concordano un'azienda",
+                  "title": "Lei tiene un'azienda",
+                  "body": "L'elenco si restringe all'unica azienda degna di una presentazione.",
+                  "badge": "Approvato umanamente"
                 },
                 {
                   "number": "04",
                   "image": "/landing-pages/lina/lina-how-jobs-outreach.png",
-                  "alt": "Lina presenta una persona in cerca di lavoro a un potenziale assunto",
-                  "title": "Ti presenta",
-                  "body": "Lina si frappone tra te e l'azienda. Una persona approva l'introduzione prima che qualsiasi cosa venga condivisa."
+                  "alt": "Lina presenta un candidato a un responsabile delle assunzioni",
+                  "title": "Lei ti presenta",
+                  "body": "Lina si frappone tra te e l'azienda. Una persona approva la presentazione prima che venga condiviso qualsiasi dato."
                 }
               ]
             }
@@ -409,196 +404,196 @@
           "profileModeId": "employer",
           "content": {
             "hero": {
-              "eyebrow": "Matchmaker dei candidati",
-              "heading": "Trova la persona della tua azienda",
+              "eyebrow": "Abbinamento candidati",
+              "heading": "Trova la persona per la tua azienda",
               "emphasizedWords": [
                 "Bisogni",
                 "Avanti"
               ],
-              "subtitle": "Punta alla pagina delle carriere, guarda chi hanno assunto i concorrenti, quindi avvicina quelle persone o persone simili che sono disposte a lavorare. Le agenzie rappresentano un'azienda cliente in questo stesso profilo.",
-              "primaryCtaLabel": "Trova i candidati corrispondenti",
+              "subtitle": "Indica la pagina carriere, vedi chi hanno assunto i concorrenti, quindi contatta quelle persone o persone simili che sono aperte al lavoro. Le agenzie rappresentano un'azienda cliente in questo stesso profilo.",
+              "primaryCtaLabel": "Trova candidati corrispondenti",
               "voiceCtaLabel": "Parla con Lina",
-              "statusLabel": "Online · abbinare le aziende ai candidati",
+              "statusLabel": "Online · abbinamento aziende con candidati",
               "signals": [
                 {
                   "kind": "news",
                   "title": "Requisiti del ruolo verificati",
-                  "detail": "Controllata la fonte pubblica"
+                  "detail": "Fonte pubblica controllata"
                 },
                 {
                   "kind": "role",
-                  "title": "Trovate prove del candidato",
-                  "detail": "Fonti opt-in e pubbliche"
+                  "title": "Prove del candidato trovate",
+                  "detail": "Fonti pubbliche e opt-in"
                 },
                 {
                   "kind": "status",
                   "title": "Lista pronta",
-                  "detail": "Aspetto la tua recensione"
+                  "detail": "In attesa della tua revisione"
                 }
               ],
-              "heroLeadOpeningReply": "Condividi l'URL di un lavoro pubblico, la pagina delle carriere aziendali o l'origine del ruolo strutturato. Estrarrò i requisiti e troverò corrispondenze di candidati spiegabili per questo profilo aziendale.",
+              "heroLeadOpeningReply": "Condividi un URL di lavoro pubblico, la pagina carriere dell'azienda o una fonte strutturata del ruolo. Estrarrò i requisiti e troverò corrispondenze spiegabili per questo profilo aziendale.",
               "editionLabel": "Lavori",
               "secondaryEditionLabel": "Candidati"
             },
             "features": {
-              "kicker": "Matching azienda-candidato",
+              "kicker": "Abbinamento azienda-candidato",
               "heading": "Aiuta un'azienda a trovare una persona",
-              "body": "Lina legge la pagina delle carriere o di un cliente finanziato, conferma il ruolo da ricoprire e ti consente di scegliere le assunzioni di concorrenti o persone simili che sono pubblicamente disponibili a lavorare.",
-              "ctaLabel": "Visualizza l'abbinamento aziendale",
+              "body": "Lina legge la pagina carriere o un cliente finanziato, conferma il ruolo da ricoprire e ti permette di scegliere i candidati dei concorrenti o persone simili che sono pubblicamente disponibili al lavoro.",
+              "ctaLabel": "Vedi abbinamento azienda",
               "items": [
                 {
                   "visualKind": "signals",
-                  "title": "Partire da un ruolo reale",
-                  "body": "Lina estrae i requisiti indispensabili e preferiti da un lavoro pubblico o da una fonte di carriera."
+                  "title": "Inizia da un ruolo reale",
+                  "body": "Lina estrae i requisiti indispensabili e preferenziali da una fonte pubblica di annunci o carriere."
                 },
                 {
                   "visualKind": "roles",
                   "title": "Trova candidati pertinenti",
-                  "body": "Ricerca di profili Lina, dati di proprietà dell'azienda collegati e prove professionali pubbliche legittime."
+                  "body": "Cerca profili Lina opt-in, dati aziendali connessi e prove professionali pubbliche legittime."
                 },
                 {
                   "visualKind": "integrations",
-                  "title": "Confrontare le prove in modo equo",
-                  "body": "Ogni lista dei candidati spiega i criteri corrispondenti, le lacune, le incognite, la provenienza e la sicurezza."
+                  "title": "Confronta le prove in modo equo",
+                  "body": "Ogni lista spiega i criteri corrispondenti, le lacune, gli elementi sconosciuti, la provenienza e la confidenza."
                 },
                 {
                   "visualKind": "approval",
-                  "title": "Approva la comunicazione da solo",
-                  "body": "Lina redige una bozza di contatto per i candidati ma non invia o divulga mai dati di contatto privati senza autorizzazione."
+                  "title": "Approva tu stesso la ricerca",
+                  "body": "Lina redige le proposte ai candidati ma non invia né divulga dati di contatto privati senza permesso."
                 }
               ]
             },
             "workflow": {
-              "kicker": "I ruoli diventano elenchi di candidati",
+              "kicker": "I ruoli diventano liste di candidati",
               "headingLines": [
-                "Dai un nome al ruolo.",
+                "Nomina il ruolo.",
                 "Scegli la ricerca."
               ],
-              "body": "Propria azienda: condividi la pagina delle carriere. Agenzia: scegli prima un cliente finanziato. Quindi conferma il ruolo, esamina le assunzioni dei concorrenti e scegli a chi rivolgerti.",
+              "body": "Azienda propria: condividi la pagina carriere. Agenzia: scegli prima un cliente finanziato. Quindi conferma il ruolo, esamina i candidati dei concorrenti e scegli chi contattare.",
               "ctaLabel": "Esplora il percorso aziendale",
-              "monitoringLabel": "Abbinamento dei candidati al ruolo",
+              "monitoringLabel": "Abbinamento candidati al ruolo",
               "activity": [
                 {
                   "tone": "blue",
-                  "title": "Origine del ruolo verificata",
+                  "title": "Fonte del ruolo verificata",
                   "detail": "Criteri indispensabili estratti",
                   "time": "now"
                 },
                 {
                   "tone": "green",
-                  "title": "Trovate prove del candidato",
-                  "detail": "Controllate fonti private e pubbliche",
+                  "title": "Prove del candidato trovate",
+                  "detail": "Fonti private e pubbliche controllate",
                   "time": "2m"
                 },
                 {
                   "tone": "amber",
-                  "title": "Creazione di una lista dei candidati classificata in forma",
-                  "detail": "Lacune e fiducia incluse",
+                  "title": "Lista classificata per idoneità creata",
+                  "detail": "Lacune e confidenza incluse",
                   "time": "3m"
                 },
                 {
                   "tone": "violet",
-                  "title": "Bozze di sensibilizzazione pronte",
+                  "title": "Bozze di contatto pronte",
                   "detail": "In attesa di approvazione esplicita",
                   "time": "4m"
                 }
               ]
             },
             "comparison": {
-              "kicker": "Rumore di origine → lista spiegabile",
+              "kicker": "Rumore di sourcing → lista spiegabile",
               "headingLines": [
-                "Smetti di effettuare lo screening alla cieca.",
-                "Inizia con prove fonti."
+                "Smetti di filtrare alla cieca.",
+                "Inizia con prove di sourcing."
               ],
               "manual": {
-                "label": "Ricerca manuale dell'azienda",
+                "label": "Ricerca aziendale manuale",
                 "duration": "8+",
                 "durationUnit": "Ore",
                 "steps": [
                   {
-                    "title": "Riscrivere il brief del ruolo",
-                    "body": "Separare manualmente i requisiti essenziali dalle preferenze."
+                    "title": "Riscrivi la descrizione del ruolo",
+                    "body": "Separa manualmente i requisiti essenziali dalle preferenze."
                   },
                   {
-                    "title": "Cerca fonti frammentate",
-                    "body": "Consulta i dati interni e le pagine professionali pubbliche."
+                    "title": "Cerca in fonti frammentate",
+                    "body": "Cerca tra dati interni e pagine professionali pubbliche."
                   },
                   {
                     "title": "Confronta ogni profilo",
-                    "body": "Associare le prove al ruolo senza una base di punteggio coerente."
+                    "body": "Mappa le prove al ruolo senza una base di punteggio coerente."
                   },
                   {
-                    "title": "Preparare la lista dei candidati",
-                    "body": "Riassumi i punti di forza, le lacune e la provenienza di ogni candidato."
+                    "title": "Prepara la lista",
+                    "body": "Riassumi punti di forza, lacune e provenienza per ogni candidato."
                   },
                   {
-                    "title": "Elaborare e monitorare la sensibilizzazione",
-                    "body": "Scrivi messaggi e ricorda approvazioni e stato di consegna."
+                    "title": "Bozza e traccia i contatti",
+                    "body": "Scrivi messaggi e ricorda le approvazioni e lo stato di consegna."
                   }
                 ]
               },
               "persona": {
-                "label": "Lina viaggio aziendale",
+                "label": "Percorso aziendale di Lina",
                 "duration": "3",
                 "durationUnit": "Minuti",
                 "steps": [
                   {
-                    "title": "Condividere il ruolo pubblico",
-                    "body": "Inizia con un URL di lavoro, una pagina di carriere o una fonte pubblica strutturata."
+                    "title": "Condividi il ruolo pubblico",
+                    "body": "Inizia con un URL di lavoro, una pagina carriere o una fonte pubblica strutturata."
                   },
                   {
-                    "title": "Lina requisiti delle strutture",
-                    "body": "I criteri obbligatori e quelli preferiti rimangono distinti."
+                    "title": "Lina struttura i requisiti",
+                    "body": "I criteri essenziali e preferiti restano distinti."
                   },
                   {
-                    "title": "Esaminare le prove del candidato",
-                    "body": "Visualizza insieme i fattori di idoneità, le lacune, la provenienza e la fiducia."
+                    "title": "Rivedi le prove del candidato",
+                    "body": "Vedi insieme fattori di idoneità, lacune, provenienza e fiducia."
                   },
                   {
-                    "title": "Approva il raggio d'azione selezionato",
-                    "body": "Salva la lista dei candidati, rivedi le bozze o approva i messaggi esatti."
+                    "title": "Approva la selezione",
+                    "body": "Salva la rosa dei candidati, rivedi le bozze o approva i messaggi esatti."
                   }
                 ]
               },
-              "approvalTitle": "La Società mantiene il controllo",
-              "approvalBody": "Nessun candidato viene contattato finché un messaggio esaminato non viene esplicitamente approvato."
+              "approvalTitle": "L'Azienda mantiene il controllo",
+              "approvalBody": "Nessun candidato viene contattato finché un messaggio revisionato non è esplicitamente approvato."
             },
             "leads": {
-              "kicker": "Consiglio dei candidati dell'azienda",
+              "kicker": "Bacheca candidati Azienda",
               "headingLines": [
-                "Candidati con prove documentate.",
-                "In forma puoi spiegare."
+                "Candidati con prove reperite.",
+                "Idoneità spiegabile."
               ],
-              "body": "Esaminare insieme l'identità del candidato, le prove pertinenti, l'idoneità al ruolo e lo stato di sensibilizzazione. Le agenzie possono utilizzare lo stesso percorso aziendale per un ruolo cliente.",
-              "boardTitle": "Corrispondenze dei candidati",
+              "body": "Rivedi insieme identità del candidato, prove pertinenti, idoneità al ruolo e stato della proposta. Le agenzie possono usare lo stesso percorso Azienda per un ruolo del cliente.",
+              "boardTitle": "Corrispondenze candidati",
               "liveLabel": "Consapevole del consenso",
               "columns": [
                 "Candidato",
                 "Prove",
-                "Idoneità al ruolo",
+                "Idoneità ruolo",
                 "Stato"
               ],
               "rows": [
                 {
                   "company": "Candidato 014",
-                  "signal": "Profilo attivato",
+                  "signal": "Profilo opt-in",
                   "role": "Backend engineering",
                   "status": "new",
-                  "statusLabel": "Nuova partita"
+                  "statusLabel": "Nuova corrispondenza"
                 },
                 {
                   "company": "Candidato 027",
                   "signal": "CV di proprietà",
                   "role": "Product leadership",
                   "status": "draft-ready",
-                  "statusLabel": "Vestibilità rivista"
+                  "statusLabel": "Corrispondenza verificata"
                 },
                 {
                   "company": "Candidato 031",
-                  "signal": "Evidenze di lavori pubblici",
+                  "signal": "Prove di lavoro pubbliche",
                   "role": "Product design",
                   "status": "approved",
-                  "statusLabel": "Sensibilizzazione approvata"
+                  "statusLabel": "Proposta approvata"
                 },
                 {
                   "company": "Candidato 044",
@@ -609,109 +604,109 @@
                 }
               ],
               "commandTrigger": "/lead",
-              "inputPlaceholder": "Incolla l'URL di una pagina di lavoro pubblica o di una carriera aziendale",
-              "submitLabel": "Trova corrispondenze candidate",
-              "invalidUrlCopy": "Utilizza un lavoro http pubblico o un collegamento alla pagina delle carriere che Lina può verificare.",
-              "loginNotice": "Accedi per continuare questo percorso aziendale con il tuo ruolo privato e i dati del candidato."
+              "inputPlaceholder": "Incolla un URL pubblico di un lavoro o della pagina carriere dell'azienda",
+              "submitLabel": "Trova corrispondenze candidati",
+              "invalidUrlCopy": "Usa un link pubblico http(s) a un lavoro o a una pagina carriere che Lina possa verificare.",
+              "loginNotice": "Accedi per continuare questo percorso Azienda con i tuoi dati privati di ruolo e candidati."
             },
             "pillars": {
               "kicker": "Costruito attorno all'Azienda",
-              "heading": "Ciò che rende compatibile un candidato difendibile",
+              "heading": "Cosa rende una corrispondenza candidata difendibile",
               "items": [
                 {
                   "icon": "search",
                   "title": "Basato sul ruolo",
-                  "body": "Parte da criteri di ruolo attuali invece che da una vaga ricerca di talenti."
+                  "body": "Inizia dai criteri del ruolo attuale invece di una ricerca vaga di talenti."
                 },
                 {
                   "icon": "star",
-                  "title": "Classificato in base alle prove",
-                  "body": "Separa in modo trasparente i criteri soddisfatti, parziali, divario e sconosciuti."
+                  "title": "Classificato per prove",
+                  "body": "Separa in modo trasparente criteri soddisfatti, parziali, mancanti e sconosciuti."
                 },
                 {
                   "icon": "shield-check",
                   "title": "Consapevole del consenso",
-                  "body": "Protegge i profili privati e i dettagli di contatto finché la policy non ne consente la divulgazione."
+                  "body": "Protegge profili privati e dettagli di contatto finché la policy non ne consente la divulgazione."
                 },
                 {
                   "icon": "users",
-                  "title": "Pronto per l'agenzia",
-                  "body": "Le agenzie di reclutamento possono reperire candidati tramite la modalità Azienda per un ruolo cliente denominato."
+                  "title": "Pronto per agenzie",
+                  "body": "Le agenzie di reclutamento possono cercare candidati tramite la modalità Azienda per un ruolo specifico del cliente."
                 },
                 {
                   "icon": "sparkles",
-                  "title": "prima approvazione",
-                  "body": "Mantiene i salvataggi degli elenchi selezionati, le revisioni delle bozze e l'invio sotto il controllo umano."
+                  "title": "Approvazione prima",
+                  "body": "Mantiene salvataggi della rosa dei candidati, revisioni delle bozze e invii sotto controllo umano."
                 }
               ]
             },
             "principles": {
-              "kicker": "Prove del candidato corrette",
-              "heading": "Criteri rilevanti dentro. Caratteristiche protette fuori.",
-              "body": "Lina rende ispezionabile la scoperta dei candidati e la valutazione dell'idoneità senza trasformare l'identità sensibile in un segnale di classificazione.",
+              "kicker": "Prove eque del candidato",
+              "heading": "Criteri pertinenti inclusi. Tratti protetti esclusi.",
+              "body": "Lina rende ispezionabile la scoperta e la valutazione dell'idoneità dei candidati senza trasformare l'identità sensibile in un segnale di ranking.",
               "items": [
                 {
                   "title": "Solo criteri rilevanti per il lavoro",
-                  "body": "I tratti protetti o sensibili non influiscono mai sulla scoperta, sul punteggio o sui consigli.",
+                  "body": "Tratti protetti o sensibili non influenzano mai la scoperta, il punteggio o le raccomandazioni.",
                   "number": "01",
                   "icon": "lock"
                 },
                 {
                   "title": "Provenienza su ogni affermazione",
-                  "body": "Le prove candidate mantengono il loro legittimo contesto di origine privata o pubblica.",
+                  "body": "Le prove del candidato mantengono il loro contesto di origine legittimo, privato o pubblico.",
                   "number": "02",
                   "icon": "search"
                 },
                 {
                   "title": "Nessun contatto indovinato",
-                  "body": "I dettagli di contatto mancanti rimangono non disponibili anziché essere dedotti o arricchiti.",
+                  "body": "I dettagli di contatto mancanti restano non disponibili anziché essere dedotti o arricchiti.",
                   "number": "03",
                   "icon": "check"
                 }
               ]
             },
             "faq": {
-              "kicker": "Domande aziendali",
-              "heading": "Domande dei candidati",
-              "body": "Prove di ruolo strutturate, isolamento dei dati privati e sensibilizzazione dei candidati esaminati.",
+              "kicker": "Domande Azienda",
+              "heading": "Domande candidati",
+              "body": "Prove strutturate del ruolo, isolamento dati privati e proposte candidate revisionate.",
               "items": [
                 {
-                  "question": "Ho bisogno di un profilo di terza agenzia?",
-                  "answer": "No. Utilizza Candidates per la tua azienda o quando un'agenzia rappresenta un'azienda cliente. Jobs è per le persone in cerca di un ruolo."
+                  "question": "Ho bisogno di un terzo profilo agenzia?",
+                  "answer": "No. Usa Candidati per la tua azienda o quando un'agenzia rappresenta un'azienda cliente. Lavori è per persone in cerca di un ruolo."
                 },
                 {
                   "question": "E se sono un'agenzia?",
-                  "answer": "Scegli un cliente finanziato dal feed pubblico, quindi Lina legge la pagina delle carriere di quell'azienda. Ti registri ancora come Candidati."
+                  "answer": "Scegli un cliente finanziato dal feed pubblico, poi Lina legge la pagina carriere di quell'azienda. Ti registri comunque come Candidati."
                 },
                 {
-                  "question": "Quando posso essere presentato a una persona in cerca di lavoro?",
+                  "question": "Quando posso essere presentato a un candidato?",
                   "answer": "Complete Candidates onboarding and opt in as searchable. Then /match proposes one registered job seeker at a time, with contact shared only after both sides opt in."
                 },
                 {
-                  "question": "Posso avvicinarmi alle assunzioni della concorrenza?",
-                  "answer": "Sì, come passaggio successivo facoltativo dopo aver esaminato le assunzioni dei concorrenti pubblici. Puoi anche cercare persone simili che sono pubblicamente disponibili a lavorare."
+                  "question": "Posso contattare assunti della concorrenza?",
+                  "answer": "Sì, come un passo successivo opzionale dopo aver esaminato gli assunti pubblici della concorrenza. Puoi anche cercare persone simili che sono pubblicamente aperte al lavoro."
                 },
                 {
-                  "question": "Lina invia email alle persone per me?",
-                  "answer": "Solo dopo aver esaminato il messaggio esatto e dato l'approvazione esplicita. Il contatto rimane non pubblicato finché entrambe le parti non accettano l'introduzione del Superconnector."
+                  "question": "Lina mi invia email alle persone?",
+                  "answer": "Solo dopo che hai esaminato il messaggio esatto e dato l'approvazione esplicita. Il contatto rimane non pubblicato finché entrambe le parti non accettano un'introduzione tramite Superconnector."
                 }
               ]
             },
             "closing": {
-              "kicker": "Incontra i tuoi candidati corrispondenti",
+              "kicker": "Incontra le tue corrispondenze candidate",
               "headingLines": [
-                "Dai un nome al ruolo.",
-                "Scegli a chi rivolgerti."
+                "Nomina il ruolo.",
+                "Scegli chi contattare."
               ],
-              "body": "Trasforma un ruolo dal vivo nel contesto della concorrenza e in un passaggio successivo rivisto che controlli.",
+              "body": "Trasforma un ruolo attivo in contesto della concorrenza e in un passo successivo revisionato che controlli.",
               "ctaLabel": "Avvia la modalità Azienda",
               "voiceCtaLabel": "Parla con Lina"
             },
             "footer": {
-              "tagline": "Abbinamento dei candidati supportato da prove per le aziende e le agenzie che le rappresentano.",
+              "tagline": "Corrispondenza candidati basata su prove per aziende e le agenzie che le rappresentano.",
               "links": [
                 {
-                  "label": "Viaggio aziendale",
+                  "label": "Percorso Azienda",
                   "target": "workflow"
                 },
                 {
@@ -719,45 +714,45 @@
                   "target": "why-lina"
                 },
                 {
-                  "label": "Domande frequenti sull'azienda",
+                  "label": "FAQ Azienda",
                   "target": "faq"
                 }
               ],
-              "copyright": "© 2026 Lina. L'azienda corrisponde alle prove e all'approvazione umana."
+              "copyright": "© 2026 Lina. Azienda che abbina con prove e approvazione umana."
             },
             "process": {
               "kicker": "Come funziona Candidati",
-              "heading": "Dall'apertura è necessaria una presentazione",
-              "body": "Una conversazione, un breve elenco, quindi un'unica introduzione.",
+              "heading": "Dall'apertura all'unica introduzione",
+              "body": "Una conversazione, una breve lista, poi una singola introduzione.",
               "steps": [
                 {
                   "number": "01",
                   "image": "/landing-pages/lina/lina-how-candidates-careers.png",
-                  "alt": "Un lead di assunzione che indica a Lina il posto vacante da riempire",
-                  "title": "Di' al Lina l'apertura",
-                  "body": "Indica al Lina il ruolo che devi ricoprire. Parte da quella conversazione."
+                  "alt": "Un responsabile delle assunzioni che dice a Lina l'apertura da coprire",
+                  "title": "Dì a Lina l'apertura",
+                  "body": "Dì a Lina il ruolo che devi coprire. Lei parte da quella conversazione."
                 },
                 {
                   "number": "02",
                   "image": "/landing-pages/lina/lina-how-candidates-role.png",
-                  "alt": "Lina e un responsabile dell'assunzione che esamina tre persone",
-                  "title": "Mette in fila le persone",
-                  "body": "Lina elenca alcune persone che hanno svolto questo lavoro, solo da fonti pubbliche."
+                  "alt": "Lina e un responsabile delle assunzioni che esaminano tre persone",
+                  "title": "Lei seleziona le persone",
+                  "body": "Lina propone alcune persone che hanno svolto questo lavoro, solo da fonti pubbliche."
                 },
                 {
                   "number": "03",
                   "image": "/landing-pages/lina/lina-how-candidates-competitors.png",
-                  "alt": "Lina e un responsabile dell'assunzione che sceglie una persona",
-                  "title": "Mantiene una persona",
-                  "body": "L'elenco si restringe all'unica persona che vale la pena incontrare.",
-                  "badge": "Approvato dall'uomo"
+                  "alt": "Lina e un responsabile delle assunzioni che scelgono una persona",
+                  "title": "Lei tiene una persona",
+                  "body": "La lista si restringe alla persona degna di un incontro.",
+                  "badge": "Approvato umanamente"
                 },
                 {
                   "number": "04",
                   "image": "/landing-pages/lina/lina-how-candidates-choice.png",
-                  "alt": "Lina presenta una persona in cerca di lavoro a un potenziale assunto",
-                  "title": "Ti presenta",
-                  "body": "Lina si frappone tra te e quella persona. Una persona approva l'introduzione prima che il contatto venga condiviso."
+                  "alt": "Lina presenta un candidato a un responsabile delle assunzioni",
+                  "title": "Lei ti presenta",
+                  "body": "Lina si frappone tra te e quella persona. Una persona approva la presentazione prima che i contatti vengano condivisi."
                 }
               ]
             }
@@ -785,18 +780,18 @@
           }
         ],
         "navCtaLabel": "Incontra Lina",
-        "eyebrow": "Agente reclutatore 24 ore su 24, 7 giorni su 7",
-        "heading": "motore di reclutamento che",
+        "eyebrow": "Agente di reclutamento AI 24/7",
+        "heading": "Motore di reclutamento che",
         "emphasizedWords": [
           "Mai",
-          "dorme"
+          "Dorme"
         ],
-        "subtitle": "Trasforma i segnali di assunzione pubblica in lead specifici per ruolo e sensibilizzazione pronti per l'approvazione, prima che tutti gli altri coprano l'opportunità.",
+        "subtitle": "Trasforma i segnali di assunzione pubblici in lead specifici per il ruolo e contatti pronti per l'approvazione, prima che tutti gli altri notino l'opportunità.",
         "primaryCtaLabel": "Incontra Lina",
         "voiceCtaLabel": "Parla con Lina",
         "characterImage": "https://raw.githubusercontent.com/vipin-go/lina-landing-page/main/assets/media/lina-mascot.png",
-        "characterAlt": "Lina, agente di reclutamento dell'IA",
-        "statusLabel": "Lina sta funzionando",
+        "characterAlt": "Lina, agente di reclutamento AI",
+        "statusLabel": "Lina è al lavoro",
         "signals": [
           {
             "kind": "news",
@@ -806,11 +801,11 @@
           {
             "kind": "role",
             "title": "6 ruoli aperti trovati",
-            "detail": "Pagina delle carriere · Live"
+            "detail": "Pagina carriere · live"
           },
           {
             "kind": "status",
-            "title": "Pronto per la portata",
+            "title": "Contatto pronto",
             "detail": "In attesa di approvazione"
           }
         ],
@@ -818,65 +813,65 @@
         "secondaryEditionLabel": "Candidati"
       },
       "features": {
-        "kicker": "connessione intelligente",
-        "heading": "Costruito per la velocità e il controllo del reclutatore",
-        "body": "Lina trasforma i segnali pubblici sparsi in un flusso di lavoro organizzato e in primo luogo di approvazione.",
-        "ctaLabel": "Vedi Lina lavorare",
+        "kicker": "Connessione intelligente",
+        "heading": "Costruito per velocità e controllo del recruiter",
+        "body": "Lina trasforma segnali pubblici sparsi in un flusso di lavoro di reclutamento organizzato e basato sull'approvazione.",
+        "ctaLabel": "Guarda Lina all'opera",
         "items": [
           {
             "visualKind": "signals",
-            "title": "Segnali pubblici, un luogo",
-            "body": "Notizie di finanziamento, bacheche di lavoro e pagine di carriera diventano un'unica visione pulita di chi sta assumendo."
+            "title": "Segnali pubblici, un unico posto",
+            "body": "Notizie sui finanziamenti, bacheche di lavoro e pagine di carriera diventano una singola visualizzazione chiara di chi sta assumendo."
           },
           {
             "visualKind": "roles",
             "title": "Precisione a livello di ruolo",
-            "body": "Lina nomina i ruoli dal vivo, dove li ha trovati e perché ogni segnale è importante per la tua scrivania."
+            "body": "Lina individua i ruoli attivi, dove li ha trovati e perché ogni segnale è importante per la tua scrivania."
           },
           {
             "visualKind": "integrations",
-            "title": "Si adatta al tuo giorno esistente",
-            "body": "Gmail e Slack mantengono bozze, avvisi e approvazioni vicine agli strumenti già utilizzati dai reclutatori."
+            "title": "Si adatta alla tua giornata",
+            "body": "Gmail e Slack mantengono bozze, avvisi e approvazioni vicini agli strumenti che i recruiter usano già."
           },
           {
             "visualKind": "approval",
-            "title": "Il controllo non ti lascia mai",
-            "body": "Ogni bozza di sensibilizzazione rimane insendabile fino a quando il reclutatore non lo approva esplicitamente."
+            "title": "Il controllo non ti abbandona mai",
+            "body": "Ogni bozza di contatto rimane non inviabile finché il recruiter non la approva esplicitamente."
           }
         ]
       },
       "workflow": {
-        "kicker": "Sempre acceso, mai sconsiderato",
+        "kicker": "Sempre attiva, mai avventata",
         "headingLines": [
-          "vede ogni segnale.",
-          "risponde in pochi secondi."
+          "Vede ogni segnale.",
+          "Risponde in secondi."
         ],
-        "body": "Lina legge la pagina pubblica, verifica le attuali aperture e prepara il contesto che devi agire, senza saltare la fase di approvazione.",
+        "body": "Lina legge la pagina pubblica, verifica le aperture correnti e prepara il contesto necessario per agire, senza saltare il passaggio di approvazione.",
         "ctaLabel": "Esplora il flusso di lavoro",
-        "monitoringLabel": "Monitoraggio dei segnali pubblici",
+        "monitoringLabel": "Monitoraggio segnali pubblici",
         "activity": [
           {
             "tone": "blue",
             "title": "Segnale di assunzione rilevato",
-            "detail": "Annuncio di serie B",
+            "detail": "Annuncio Serie B",
             "time": "now"
           },
           {
             "tone": "green",
-            "title": "6 Ruoli attuali verificati",
-            "detail": "Ingegneria, prodotto e GTM",
+            "title": "6 ruoli attuali verificati",
+            "detail": "Ingegneria, Prodotto e GTM",
             "time": "2m"
           },
           {
             "tone": "amber",
-            "title": "Bozza di sensibilizzazione preparata",
-            "detail": "Aspettando la tua approvazione",
+            "title": "Bozza di contatto preparata",
+            "detail": "In attesa della tua approvazione",
             "time": "3m"
           },
           {
             "tone": "violet",
-            "title": "Elenco dei lead aggiornato",
-            "detail": "Contrassegnato come nuovo · Non contattato",
+            "title": "Lista lead aggiornata",
+            "detail": "Contrassegnato come nuovo · non contattato",
             "time": "4m"
           }
         ]
@@ -884,8 +879,8 @@
       "comparison": {
         "kicker": "Caos manuale → Chiarezza AI",
         "headingLines": [
-          "automatizzare la ricerca.",
-          "reclamare il reclutatore."
+          "Automatizza la ricerca.",
+          "Riporta il recruiter."
         ],
         "manual": {
           "label": "Processo manuale",
@@ -894,61 +889,61 @@
           "steps": [
             {
               "title": "Trova un segnale",
-              "body": "Cerca a mano notizie di finanziamento, bacheche di lavoro e pagine di carriera."
+              "body": "Cerca manualmente notizie sui finanziamenti, bacheche di lavoro e pagine di carriera."
             },
             {
-              "title": "Raccogli ruoli aperti",
-              "body": "Copia titoli, posizioni e link in un foglio di calcolo."
+              "title": "Raccogli posizioni aperte",
+              "body": "Copia titoli, sedi e link in un foglio di calcolo."
             },
             {
               "title": "Ricerca l'azienda",
-              "body": "capire quale apertura è rilevante e se è ancora viva."
+              "body": "Determina quale posizione è pertinente e se è ancora attiva."
             },
             {
-              "title": "redigere la sensibilizzazione",
-              "body": "Scrivi un messaggio su misura per ogni azienda e ruolo."
+              "title": "Prepara il contatto",
+              "body": "Scrivi un messaggio personalizzato per ogni azienda e ruolo."
             },
             {
-              "title": "Tieni traccia di ogni tocco",
-              "body": "Ricorda chi è stato contattato e quando seguire."
+              "title": "Tieni traccia di ogni contatto",
+              "body": "Ricorda chi è stato contattato e quando fare follow-up."
             }
           ]
         },
         "persona": {
-          "label": "Processo di Lina",
+          "label": "Processo Lina",
           "duration": "3",
           "durationUnit": "Minuti",
           "steps": [
             {
               "title": "Condividi un URL pubblico",
-              "body": "Annuncio di finanziamento, elenco di lavoro o pagina delle carriere."
+              "body": "Annuncio di finanziamento, offerta di lavoro o pagina carriere."
             },
             {
               "title": "Lina verifica il segnale",
-              "body": "Trova ruoli attuali e cita da dove provengono ognuno."
+              "body": "Trova le posizioni attuali e cita da dove provengono."
             },
             {
-              "title": "Rivedi un lead preciso",
-              "body": "Arriva insieme la compagnia, i ruoli, la fonte e la bozza di sensibilizzazione."
+              "title": "Revisiona un lead preciso",
+              "body": "Azienda, ruoli, fonte e bozza di contatto arrivano insieme."
             },
             {
-              "title": "approvare prima dell'invio",
-              "body": "Niente lascia la tua casella di posta finché non lo dici esplicitamente."
+              "title": "Approva prima dell'invio",
+              "body": "Nulla esce dalla tua casella di posta finché non lo dici esplicitamente."
             }
           ]
         },
-        "approvalTitle": "L'approvazione è il guardrail",
-        "approvalBody": "Lina non tratta mai una bozza non approvata come inviabile."
+        "approvalTitle": "L'approvazione è la protezione",
+        "approvalBody": "Lina non considera mai una bozza non approvata come inviabile."
       },
       "leads": {
-        "kicker": "Una fonte di verità",
+        "kicker": "Un'unica fonte di verità",
         "headingLines": [
-          "Smetti di cercare le piste.",
-          "Inizia a lavorare i segnali caldi."
+          "Smetti di cercare lead.",
+          "Inizia a lavorare su segnali caldi."
         ],
-        "body": "Ogni azienda, ruolo, fonte e stato di contatto è chiaro a colpo d'occhio, quindi la tua prossima azione è ovvia.",
+        "body": "Ogni azienda, ruolo, fonte e stato del contatto è chiaro a colpo d'occhio, quindi la tua prossima azione è ovvia.",
         "boardTitle": "Lead di assunzione",
-        "liveLabel": "Vivere",
+        "liveLabel": "Attivo",
         "columns": [
           "Azienda",
           "Segnale",
@@ -957,87 +952,87 @@
         ],
         "rows": [
           {
-            "company": "Laboratori Northstar",
+            "company": "Northstar Labs",
             "signal": "Serie B",
             "role": "Senior Backend Engineer",
             "status": "new"
           },
           {
-            "company": "Domani salute",
-            "signal": "Pagina delle carriere",
+            "company": "Morrow Health",
+            "signal": "Pagina carriere",
             "role": "Head of People",
             "status": "draft-ready"
           },
           {
             "company": "Arcfield",
-            "signal": "Scheda di lavoro",
+            "signal": "Bacheca lavoro",
             "role": "Product Designer",
             "status": "approved"
           },
           {
-            "company": "Ai continuo",
-            "signal": "Notizie sui finanziamenti",
+            "company": "Continuum AI",
+            "signal": "Notizie finanziamenti",
             "role": "Sales Director",
             "status": "monitoring"
           }
         ],
         "commandTrigger": "/lead",
-        "inputPlaceholder": "Incolla un annuncio di finanziamento, un annuncio di lavoro o un URL della pagina delle carriere",
+        "inputPlaceholder": "Incolla un annuncio di finanziamento, un'offerta di lavoro o un URL di pagina carriere",
         "submitLabel": "Trova lead",
-        "invalidUrlCopy": "Quello deve essere un link pubblico http(s) che Lina può leggere, nessun indirizzo privato o interno.",
-        "loginNotice": "Accedi per eseguirlo sui tuoi segnali di assunzione."
+        "invalidUrlCopy": "Deve essere un link pubblico http(s) che Lina possa leggere, nessun indirizzo privato o interno.",
+        "loginNotice": "Accedi per eseguire questo sui tuoi segnali di assunzione."
       },
       "pillars": {
-        "kicker": "Costruito per un reclutamento preciso",
-        "heading": "Core pilastri di Lina",
+        "kicker": "Costruito per un recruiting preciso",
+        "heading": "Pilastri fondamentali di Lina",
         "items": [
           {
             "icon": "search",
-            "title": "sensibile al segnale",
-            "body": "Legge i segnali di assunzione pubblica non appena li condividi."
+            "title": "Consapevole del segnale",
+            "body": "Legge i segnali di assunzione pubblici non appena li condividi."
           },
           {
             "icon": "star",
-            "title": "Ruolo-specifico",
-            "body": "Nomi esatte aperture e conserva sempre la fonte."
+            "title": "Specifico per ruolo",
+            "body": "Identifica le posizioni esatte e preserva sempre la fonte."
           },
           {
             "icon": "shield-check",
-            "title": "prima approvazione",
-            "body": "Tratta ogni bozza non approvata come non email."
+            "title": "Approvazione prima",
+            "body": "Considera ogni bozza non approvata come non inviabile."
           },
           {
             "icon": "users",
-            "title": "Pronto per l'elenco",
-            "body": "Tiene traccia dell'azienda, del ruolo, dello stato e della cronologia dei contatti."
+            "title": "Pronto per la lista",
+            "body": "Traccia azienda, ruolo, stato e cronologia contatti."
           },
           {
             "icon": "sparkles",
-            "title": "sempre guardando",
-            "body": "ti avvisa quando appare una nuova opportunità."
+            "title": "Sempre vigile",
+            "body": "Ti avvisa quando appare una nuova opportunità."
           }
         ]
       },
       "principles": {
         "kicker": "Principi di lavoro integrati",
-        "heading": "Ai-nativo senza perdere il giudizio umano.",
-        "body": "La generazione di lead più veloce è utile solo quando l'output è affidabile. Lina è progettata attorno a prove pubbliche, ruoli precisi e approvazione esplicita.",
+        "heading": "AI-nativa senza perdere il giudizio umano.",
+        "body": "Una generazione di lead più veloce è utile solo se l'output è affidabile. Lina è progettata attorno a prove pubbliche, ruoli precisi e approvazione esplicita.",
         "items": [
           {
-            "title": "Pubblico di progettazione",
-            "body": "Nessun accesso al sito privato e nessuna richiesta per le credenziali del reclutatore.",
+            "title": "Pubblico per design",
+            "body": "Nessun accesso a siti privati e nessuna richiesta di credenziali recruiter.",
             "number": "01",
             "icon": "lock"
           },
           {
-            "title": "Prove prima della sensibilizzazione",
-            "body": "Ogni ruolo è nominato e legato al punto in cui Lina lo ha trovato.",
+            "title": "Prove prima del contatto",
+            "body": "Ogni ruolo è nominato e collegato a dove Lina l'ha trovato.",
             "number": "02",
             "icon": "search"
           },
           {
-            "title": "Onesto sui segnali stantii",
-            "body": "I duplicati, i ruoli scaduti e i segnali deboli vengono segnalati, non abbelliti.",
+            "title": "Onesta sui segnali obsoleti",
+            "body": "Duplicati, ruoli scaduti e segnali deboli vengono segnalati, non abbelliti.",
             "number": "03",
             "icon": "check"
           }
@@ -1045,28 +1040,28 @@
       },
       "faq": {
         "kicker": "Le tue domande, risposte",
-        "heading": "Tutto ciò che i reclutatori chiedono prima che Lina si metta al lavoro.",
-        "body": "guardrail trasparenti. un semplice input. utile contesto di reclutamento in pochi minuti.",
+        "heading": "Tutto ciò che i recruiter chiedono prima che Lina si metta al lavoro.",
+        "body": "Protezioni chiare. Un input semplice. Contesto di recruiting utile in pochi minuti.",
         "items": [
           {
             "question": "Di cosa ha bisogno Lina per iniziare?",
-            "answer": "Incolla un annuncio di finanziamento pubblico, un elenco di bacheche di lavoro o una pagina di carriera aziendale. Lina lavora da quel segnale per trovare l'azienda e i suoi attuali ruoli aperti."
+            "answer": "Incolla un annuncio di finanziamento pubblico, un'offerta di lavoro o una pagina carriere dell'azienda. Lina lavora da quel segnale per trovare l'azienda e le sue attuali posizioni aperte."
           },
           {
-            "question": "Lina accede a LinkedIn o Private Systems?",
-            "answer": "No. Lina legge solo pagine pubbliche e non chiede mai le credenziali del sito. Se una fonte è privata, si ferma e te lo dice."
+            "question": "Lina accede a LinkedIn o a sistemi privati?",
+            "answer": "No. Lina legge solo pagine pubbliche e non chiede mai credenziali di accesso. Se una fonte è privata, si ferma e te lo dice."
           },
           {
-            "question": "Lina può inviare automaticamente la sensibilizzazione?",
-            "answer": "solo dopo l'approvazione. Lina redige il messaggio, ti mostra l'azienda, i ruoli e le fonti e attende un go-ahead esplicito prima che qualsiasi cosa invii."
+            "question": "Lina può inviare contatti automaticamente?",
+            "answer": "Solo dopo l'approvazione. Lina redige il messaggio, ti mostra l'azienda, i ruoli e le fonti, e attende un via libera esplicito prima di inviare qualsiasi cosa."
           },
           {
-            "question": "Cosa succede quando un segnale di lavoro è stantio?",
-            "answer": "Lina lo dice chiaramente. Non inventa aperture e segnala segnali duplicati, stantii o irrilevanti invece di trasformarli in cavi."
+            "question": "Cosa succede quando un segnale di lavoro è obsoleto?",
+            "answer": "Lina lo dice chiaramente. Non inventa aperture e segnala segnali duplicati, obsoleti o irrilevanti invece di trasformarli in lead."
           },
           {
             "question": "Con quali strumenti può lavorare Lina?",
-            "answer": "Il flusso di lavoro configurato supporta Gmail e Slack, quindi le bozze e le notifiche possono adattarsi naturalmente al giorno esistente del reclutatore."
+            "answer": "Il flusso di lavoro configurato supporta Gmail e Slack, quindi bozze e notifiche possono inserirsi naturalmente nella giornata del recruiter."
           }
         ]
       },
@@ -1074,13 +1069,13 @@
         "kicker": "Incontra Lina",
         "headingLines": [
           "Incontra Lina.",
-          "Sta già cacciando."
+          "Sta già cercando."
         ],
-        "body": "Trasforma un annuncio di finanziamento, un elenco di lavoro o una pagina di carriera in un'opportunità di reclutamento precisa.",
+        "body": "Trasforma un annuncio di finanziamento, un'offerta di lavoro o una pagina carriere in una precisa opportunità di recruiting.",
         "ctaLabel": "Inizia con Lina"
       },
       "footer": {
-        "tagline": "Reclutamento nativo dell'IA, con il reclutatore ancora in controllo.",
+        "tagline": "Recruiting AI-native, con il recruiter ancora al comando.",
         "links": [
           {
             "label": "Come funziona",
@@ -1095,41 +1090,41 @@
             "target": "faq"
           }
         ],
-        "copyright": "© 2026 Lina. Costruito per un reclutamento preciso e prima dell'approvazione."
+        "copyright": "© 2026 Lina. Costruito per un recruiting preciso e basato sull'approvazione."
       },
       "process": {
         "kicker": "Come funziona",
-        "heading": "Dal ruolo che desideri a una presentazione",
-        "body": "Una conversazione, un breve elenco, quindi un'unica introduzione.",
+        "heading": "Dal ruolo desiderato a un'introduzione",
+        "body": "Una conversazione, una breve lista, poi una singola introduzione.",
         "steps": [
           {
             "number": "01",
             "image": "/landing-pages/lina/lina-how-jobs-feed.png",
-            "alt": "Una persona in cerca di lavoro che dice a Lina il ruolo che desidera",
-            "title": "Dì a Lina il ruolo",
-            "body": "Siediti con Lina e descrivi il lavoro che desideri. Inizia da quella conversazione, non da una bacheca di lavoro."
+            "alt": "Un candidato che dice a Lina il ruolo che desidera",
+            "title": "Indica a Lina il ruolo",
+            "body": "Parla con Lina e descrivi il lavoro che desideri. Lei parte da quella conversazione, non da una bacheca di annunci."
           },
           {
             "number": "02",
             "image": "/landing-pages/lina/lina-how-jobs-role.png",
-            "alt": "Lina e una persona in cerca di lavoro confrontano tre aziende",
-            "title": "Lei allinea le aziende",
-            "body": "Lina mette sul tavolo alcune società pubbliche in modo che possiate vedere il campo insieme."
+            "alt": "Lina e un candidato confrontano tre aziende",
+            "title": "Lei seleziona le aziende",
+            "body": "Lina presenta alcune aziende pubbliche in modo che tu possa vedere il campo insieme."
           },
           {
             "number": "03",
             "image": "/landing-pages/lina/lina-how-jobs-competitors.png",
-            "alt": "Lina e una persona in cerca di lavoro che sceglie un'azienda",
-            "title": "Tiene una compagnia",
-            "body": "L'elenco si restringe all'unica azienda che merita una presentazione.",
-            "badge": "Approvato dall'uomo"
+            "alt": "Lina e un candidato concordano un'azienda",
+            "title": "Lei tiene un'azienda",
+            "body": "L'elenco si restringe all'unica azienda degna di una presentazione.",
+            "badge": "Approvato umanamente"
           },
           {
             "number": "04",
             "image": "/landing-pages/lina/lina-how-jobs-outreach.png",
-            "alt": "Lina presenta una persona in cerca di lavoro a un potenziale assunto",
-            "title": "Ti presenta",
-            "body": "Lina si frappone tra te e l'azienda. Una persona approva l'introduzione prima che qualsiasi cosa venga condivisa."
+            "alt": "Lina presenta un candidato a un responsabile delle assunzioni",
+            "title": "Lei ti presenta",
+            "body": "Lina si frappone tra te e l'azienda. Una persona approva la presentazione prima che venga condiviso qualsiasi dato."
           }
         ]
       }
@@ -1141,47 +1136,47 @@
       },
       {
         "role": "assistant",
-        "text": "Il WISPR ha raccolto $ 280 milioni. Ho trovato 6 attuali aperture nella pagina delle loro carriere, tra cui ingegneria, prodotto e GTM, e ho citato la fonte per ciascuna."
+        "text": "Wispr ha raccolto $280M. Ho trovato 6 posizioni aperte nella loro pagina carriere, tra cui Engineering, Product e GTM, e ho citato la fonte per ciascuna."
       },
       {
         "role": "user",
-        "text": "Progetto di sensibilizzazione per i due ruoli ingegneristici."
+        "text": "Bozza un outreach per i due ruoli di ingegneria."
       },
       {
         "role": "assistant",
-        "text": "redatto. Nomina entrambi i ruoli e chiede se vogliono che li procuri. Niente invia finché non lo approvi."
+        "text": "Bozza creata. Indica entrambi i ruoli e chiede se desiderano che li proponga. Nulla viene inviato finché non lo approvi."
       }
     ],
     "heroChat": {
-      "statusLabel": "Online · Guardare i segnali pubblici",
-      "inputPlaceholder": "Incolla un annuncio di finanziamento o una pagina di carriera...",
+      "statusLabel": "Online · monitoraggio segnali pubblici",
+      "inputPlaceholder": "Incolla un annuncio di finanziamento o una pagina carriere...",
       "suggestedPrompts": [
         "Trova ruoli da questa notizia di finanziamento",
-        "Cosa puoi vedere in una pagina di carriera?"
+        "Cosa puoi vedere su una pagina carriere?"
       ]
     },
     "roiCalculator": {
       "methodologyVersion": 2,
       "enabled": true,
-      "kicker": "Business impact",
-      "heading": "Prezzi e ROI",
-      "subheading": "Scegli un piano. Scopri la tua previsione.",
-      "disclaimer": "Le stime di piano sono distinte dal ROI misurato, basato solo su esiti accettati e costi registrati comparabili.",
+      "kicker": "Impatto sul business",
+      "heading": "Calcolatore ROI",
+      "subheading": "Una scrivania di recruiting tipica: 24 brief qualificati, già compilati. Questa è ricerca, non placement.",
+      "disclaimer": "Uno scenario costruito da ricerche tipiche sui segnali di assunzione, non da placement o outreach inviato. Una commissione d'agenzia non si presume scomparsa per ogni ruolo.",
       "currency": "EUR",
       "currencyCopy": {
-        "native": "Amounts in {currency}.",
-        "loading": "Checking the local currency. Amounts remain in {currency} until a rate is available.",
-        "unavailable": "A current local exchange rate is unavailable. Amounts remain in {currency}.",
-        "converted": "Amounts converted from {base} to {currency} using the reference rate dated {date}.",
-        "basis": "La conversione della valuta non è una ricerca sui costi locali. Inserisci i tuoi costi locali e le ipotesi di contributo. I cambi di lingua non modificano gli importi."
+        "native": "Importi in {currency}.",
+        "loading": "Verifica della valuta locale. Importi in {currency} finché non è disponibile un tasso.",
+        "unavailable": "Tasso di cambio locale non disponibile. Importi in {currency}.",
+        "converted": "Importi convertiti da {base} a {currency} al tasso di riferimento del {date}.",
+        "basis": "La conversione di valuta non è una ricerca sui costi locali. Inserisci i tuoi costi locali e le tue ipotesi di contributo. Le modifiche linguistiche non cambiano gli importi."
       },
       "costCopy": {
-        "breakdown": "Come viene costruito il costo IA tutto compreso",
-        "perUnit": "{amount} per work unit (average)",
-        "budgetOnly": "Questo è il tuo budget totale. Passa alla ripartizione dei costi per dettagliarli; non è stata ipotizzata alcuna scissione.",
-        "benefitNotice": "Benefici modellati, non oneri. Gli importi barrati rappresentano le spese che prevedi di evitare, non gli sconti sulla fattura dell'AI.",
-        "remainder": "Other included operating costs",
-        "allocation": "Le ore restituite rappresentano capacità, non risparmi automatici. Solo le quote assegnate alle effettive riduzioni di spesa o al contributo aggiuntivo ricevono un valore monetario."
+        "breakdown": "Come viene costruito il costo AI all-in",
+        "perUnit": "{amount} per unità (media)",
+        "budgetOnly": "Questo è il tuo budget totale. Passa a Dettaglio costi per suddividerlo; non è stata assunta alcuna ripartizione.",
+        "benefitNotice": "Benefici modellati, non addebiti. Gli importi barrati sono spese che prevedi di evitare, non sconti sulla fattura AI.",
+        "remainder": "Altri costi operativi inclusi",
+        "allocation": "Le ore restituite sono capacità, non risparmi automatici. Solo le porzioni che assegni a riduzioni di spesa effettive o a contributi aggiuntivi ricevono un valore monetario."
       },
       "locale": "en-GB",
       "inputs": [],
@@ -1202,186 +1197,186 @@
           "customer_price": 29
         },
         "copy": {
-          "navLabel": "Prezzatura",
-          "workloadStep": "Roles and signals",
-          "costStep": "Token usage",
-          "valueStep": "Desk time",
-          "workloadIntro": "Modello di ricerca verificata e preparazione di bozze: non vengono eliminati posizionamenti, contatti inviati o una presunta commissione di agenzia per ogni ruolo.",
-          "costIntro": "Il consumo tipico di token e la tariffa della piattaforma sono precompilati per un utente medio. Modificali se il tuo utilizzo è diverso.",
-          "valueIntro": "Questo è l'output modellato e la capacità per quell'utilizzo tipico. Modifica le ipotesi se non corrispondono al tuo lavoro.",
-          "sampleNotice": "Utilizzo tipico · risultati non osservati",
-          "monthly": "Monthly",
-          "yearly": "Yearly",
-          "next": "Continue",
-          "back": "Back",
-          "reset": "Reset assumptions",
-          "summary": "Your modeled impact",
-          "volume": "Briefs modeled",
-          "grossHours": "Repetitive work reduced",
-          "capacity": "Recruiter hours returned",
-          "retained": "Capacity kept available",
-          "hours": "hours",
-          "days": "days",
+          "navLabel": "Prezzi",
+          "workloadStep": "Ruoli e segnali",
+          "costStep": "Utilizzo token",
+          "valueStep": "Tempo scrivania",
+          "workloadIntro": "Ricerca verificata dal modello e preparazione bozze, non placement, outreach inviato o una presunta commissione d'agenzia eliminata per ogni ruolo.",
+          "costIntro": "Il consumo tipico di token e la commissione della piattaforma sono precompilati per un utente medio. Modificali se il tuo utilizzo è diverso.",
+          "valueIntro": "Questo è l'output modellato e la capacità per tale utilizzo tipico. Modifica le ipotesi se non corrispondono al tuo lavoro.",
+          "sampleNotice": "Utilizzo tipico · non risultati osservati",
+          "monthly": "Mensile",
+          "yearly": "Annuale",
+          "next": "Continua",
+          "back": "Indietro",
+          "reset": "Ripristina ipotesi",
+          "summary": "Il tuo impatto modellato",
+          "volume": "Brief modellati",
+          "grossHours": "Lavoro ripetitivo ridotto",
+          "capacity": "Ore recruiter restituite",
+          "retained": "Capacità mantenuta disponibile",
+          "hours": "ore",
+          "days": "giorni",
           "percent": "%",
-          "minutes": "minutes",
-          "tokens": "tokens",
-          "monthlyTokens": "Monthly tokens",
-          "tokenCost": "Token usage",
-          "packageLabel": "Usage package",
+          "minutes": "minuti",
+          "tokens": "token",
+          "monthlyTokens": "Token mensili",
+          "tokenCost": "Utilizzo token",
+          "packageLabel": "Pacchetto di utilizzo",
           "packageBase": "Base",
-          "packageMedium": "Medium",
-          "packageCustom": "Custom",
-          "reviewMode": "Who handles the review?",
-          "teamReview": "Existing team",
-          "paidReview": "Additional paid reviewer",
-          "reviewNote": "La revisione del team esistente utilizza la capacità restituita. Ulteriori revisioni retribuite sono incluse nei costi operativi e non vengono detratte nuovamente dalla capacità del team.",
-          "totalMode": "Monthly budget",
-          "itemizedMode": "Cost breakdown",
-          "budgetNote": "Il budget deve includere modelli/media, strumenti, infrastrutture, tariffe Gabriel e revisioni aggiuntive a pagamento. Non includere la busta paga invariata come nuova spesa.",
-          "itemizedNote": "L'utilizzo dei token viene calcolato dal volume × token per output. I media, gli strumenti e le infrastrutture extra restano a zero a meno che non si applichino. Le revisioni aggiuntive a pagamento vengono calcolate in base alle ore di revisione e alla relativa tariffa.",
-          "paidReviewCost": "Additional paid review cost",
-          "allInCost": "Operating cost",
-          "missing": "Add your assumptions",
-          "cashValue": "Cash spending avoided",
-          "contribution": "Expected contribution",
-          "expectedLoss": "Expected loss reduction",
-          "riskValue": "Uncertain risk value included",
-          "economicValue": "Modeled economic value",
-          "netBenefit": "Net modeled benefit",
-          "multiple": "Economic return multiple",
-          "notApplicable": "Not applicable",
-          "annual": "Annual view",
+          "packageMedium": "Medio",
+          "packageCustom": "Personalizzato",
+          "reviewMode": "Chi gestisce la revisione?",
+          "teamReview": "Team esistente",
+          "paidReview": "Revisore aggiuntivo a pagamento",
+          "reviewNote": "La revisione del team esistente utilizza la capacità restituita. La revisione aggiuntiva a pagamento è inclusa nei costi operativi, non dedotta nuovamente dalla capacità del team.",
+          "totalMode": "Budget mensile",
+          "itemizedMode": "Ripartizione dei costi",
+          "budgetNote": "Il budget deve includere modelli/media, strumenti, infrastruttura, tariffe Gabriel e revisione aggiuntiva a pagamento. Non includere stipendi invariati come nuove spese.",
+          "itemizedNote": "L'utilizzo dei token viene calcolato da volume × token per output. Media, strumenti e infrastrutture extra rimangono a zero a meno che non si applichino. La revisione aggiuntiva a pagamento viene calcolata in base alle ore di revisione e alla relativa tariffa.",
+          "paidReviewCost": "Costo revisione aggiuntiva a pagamento",
+          "allInCost": "Costo operativo",
+          "missing": "Aggiungi le tue ipotesi",
+          "cashValue": "Spesa in contanti evitata",
+          "contribution": "Contributo previsto",
+          "expectedLoss": "Riduzione delle perdite prevista",
+          "riskValue": "Valore del rischio incerto incluso",
+          "economicValue": "Valore economico modellato",
+          "netBenefit": "Beneficio netto modellato",
+          "multiple": "Moltiplicatore del rendimento economico",
+          "notApplicable": "Non applicabile",
+          "annual": "Vista annuale",
           "annualNote": "Le stesse ipotesi mensili, senza crescita o capitalizzazione. I risparmi sulle assunzioni durano solo per il periodo inserito.",
-          "method": "How this is calculated",
-          "burdenHeading": "Repetitive work reduced",
-          "opportunityHeading": "Capacity for higher-value work",
-          "methodBody": "L’onere operativo rimosso (produttività negativa) restituisce capacità. Il lavoro di valore più elevato (produttività potenziale positiva) crea valore economico solo se tale capacità viene utilizzata. Le ore da sole non sono un risparmio di denaro. Il costo dei token utilizza un mix input/output modellato, non un preventivo del fornitore.",
-          "formulaLabel": "Valore economico ÷ costo operativo = multiplo del rendimento economico. Il beneficio netto sottrae una volta i costi operativi.",
-          "allocationNote": "Ogni ora può essere assegnata una volta. Le ore non assegnate rimangono capacità, senza valore monetario.",
-          "overlapLabel": "Questi vantaggi sono distinti; Ho escluso costi e perdite già conteggiati altrove.",
-          "overlapNote": "Le stime degli errori e dei rischi escludono il risparmio di manodopera e lo stesso incidente non deve comparire in entrambe le categorie. Dal contributo sono esclusi i costi AI, che vengono detratti separatamente.",
-          "hiringLabel": "Questa assunzione è stata effettivamente pianificata e la capacità assegnata può coprire il lavoro.",
-          "reviewedLabel": "Ho rivisto i miei risultati; i risultati non selezionati non hanno alcun valore finanziario in questa stima.",
-          "cycleResult": "Cycle-time improvement",
-          "throughputResult": "Lavoro aggiuntivo supportato dalla capacità e dalla domanda",
+          "method": "Come viene calcolato",
+          "burdenHeading": "Lavoro ripetitivo ridotto",
+          "opportunityHeading": "Capacità per lavoro di maggior valore",
+          "methodBody": "L'onere operativo rimosso (produttività negativa) restituisce capacità. Il lavoro di maggior valore (potenziale produttività positiva) crea valore economico solo se tale capacità viene utilizzata. Le ore da sole non sono risparmi in contanti. Il costo dei token utilizza un mix di input/output modellato, non un preventivo del provider.",
+          "formulaLabel": "Valore economico ÷ costo operativo = moltiplicatore del rendimento economico. Il beneficio netto sottrae il costo operativo una sola volta.",
+          "allocationNote": "Ogni ora può essere allocata una sola volta. Le ore non allocate rimangono capacità, senza valore monetario.",
+          "overlapLabel": "Questi benefici sono distinti; ho escluso costi e perdite già conteggiati altrove.",
+          "overlapNote": "Le stime di errore e rischio escludono i risparmi di manodopera e lo stesso incidente non deve comparire in entrambe le categorie. Il contributo esclude i costi dell'IA, che vengono detratti separatamente.",
+          "hiringLabel": "Questa assunzione era genuinamente pianificata e la capacità allocata può coprire il lavoro.",
+          "reviewedLabel": "Ho esaminato i miei risultati; i risultati non selezionati non hanno valore finanziario in questa stima.",
+          "cycleResult": "Miglioramento del tempo ciclo",
+          "throughputResult": "Lavoro aggiuntivo supportato da capacità e domanda",
           "assumptionsIncomplete": "Completa le ipotesi selezionate per calcolare il valore finanziario.",
-          "allocationError": "Le ore assegnate superano la capacità netta disponibile. Ridurre gli stanziamenti.",
-          "reviewError": "La revisione richiede più tempo della riduzione del lavoro. Con queste ipotesi non è disponibile alcuna capacità positiva.",
-          "cashError": "La spesa evitata non può superare la spesa corrente o avere un valore positivo senza ore assegnate.",
-          "hiringError": "La capacità assegnata deve coprire le ore di noleggio previste. Confermare il noleggio previsto e la sua durata.",
-          "riskError": "La probabilità successiva non può superare la probabilità precedente per una stima di riduzione delle perdite.",
-          "overlapError": "Verificare che i benefici non si sovrappongano prima di includerli nel risultato finanziario.",
-          "boundsError": "Utilizzare valori entro i limiti visualizzati.",
-          "rangeLabel": "Adjust value",
-          "noCurrencyChange": "La lingua cambia la formattazione, non la valuta o i presupposti.",
-          "currentPreparation": "ore di preparazione attuali",
+          "allocationError": "Le ore allocate superano la capacità netta disponibile. Riduci le allocazioni.",
+          "reviewError": "La revisione richiede più tempo del lavoro ridotto. Non è disponibile capacità positiva con queste ipotesi.",
+          "cashError": "La spesa evitata non può superare la spesa corrente o avere valore positivo senza ore allocate.",
+          "hiringError": "La capacità allocata deve coprire le ore di assunzione pianificate. Conferma l'assunzione pianificata e la sua durata.",
+          "riskError": "La probabilità dopo non può superare la probabilità prima per una stima di riduzione delle perdite.",
+          "overlapError": "Conferma che i benefici non si sovrappongano prima di includerli nel risultato finanziario.",
+          "boundsError": "Utilizza valori entro i limiti visualizzati.",
+          "rangeLabel": "Regola valore",
+          "noCurrencyChange": "Le modifiche alla lingua modificano la formattazione, non la tua valuta o le tue ipotesi.",
+          "currentPreparation": "Ore di preparazione correnti",
           "reviewHours": "Ore di revisione umana",
-          "reworkHours": "ore di rilavorazione evitate o aggiuntive",
-          "capacityValue": "Valore di capacità modellato",
+          "reworkHours": "Ore di rilavorazione evitate o aggiunte",
+          "capacityValue": "Valore della capacità modellata",
           "acceptedUnits": "Unità accettate",
-          "attendedUnits": "Unità frequentate",
-          "costPerAttended": "Costo per unità frequentata",
-          "benefitCost": "Vantaggio-Costo multiplo",
-          "firstYearCost": "costo del primo anno",
-          "firstYearRoi": "ROI del primo anno",
-          "paybackOutsideTerm": "non recuperato entro il termine modellato",
+          "attendedUnits": "Unità partecipate",
+          "costPerAttended": "Costo per unità partecipata",
+          "benefitCost": "Moltiplicatore beneficio-costo",
+          "firstYearCost": "Costo primo anno",
+          "firstYearRoi": "ROI primo anno",
+          "paybackOutsideTerm": "Non recuperato entro il termine modellato",
           "months": "months",
-          "customerBenefit": "Vantaggio del cliente modellato",
-          "customerRoi": "ROI del cliente",
-          "payback": "Rimborso a pagamento"
+          "customerBenefit": "Beneficio cliente modellato",
+          "customerRoi": "ROI cliente",
+          "payback": "Recupero commissione di configurazione"
         },
         "fields": {
           "volume": {
-            "label": "Brief di lead qualificati ogni mese",
-            "help": "Conta i brief che esamineresti effettivamente, non tutti i segnali di assunzione pubblici."
+            "label": "Brief qualificati al mese",
+            "help": "Conta i brief che esamineresti effettivamente, non ogni segnale di assunzione pubblico."
           },
           "minutes": {
             "label": "Minuti per ricercare e redigere un brief oggi",
-            "help": "Ricerca pratica e redazione di sensibilizzazione, non tempi di assunzione."
+            "help": "Ricerca pratica e redazione di proposte, non tempo per l'assunzione."
           },
           "automation": {
-            "label": "Quota di quella ricerca Lina gestisce",
-            "help": "Quota illustrativa di ricerca e redazione, non tasso di collocamento."
+            "label": "Quota della ricerca gestita da Lina",
+            "help": "Quota illustrativa di ricerca e redazione, non tasso di posizionamento."
           },
           "review": {
             "label": "Minuti per approvare ogni brief",
-            "help": "Revisione umana prima che qualcuno invii un messaggio."
+            "help": "Revisione umana prima che qualcuno invii proposte."
           },
           "tokens_per_output": {
-            "label": "Tokens per qualified brief",
+            "label": "Token per brief qualificato",
             "help": "Token modellati per verificare un ruolo e redigere un brief pronto per l'approvazione."
           },
           "budget": {
-            "label": "Estimated monthly operating budget",
-            "help": "Includi utilizzo di token, modelli/media, strumenti, infrastruttura, commissioni Gabriel e revisione aggiuntiva a pagamento."
+            "label": "Budget operativo mensile stimato",
+            "help": "Includi utilizzo token, modelli/media, strumenti, infrastruttura, tariffe Gabriel e revisione aggiuntiva a pagamento."
           },
           "model_cost": {
-            "label": "Extra models and media",
-            "help": "Solo immagini, video o altra generazione addebitati separatamente dall'utilizzo del token. Inserisci zero se nessuno."
+            "label": "Modelli e media extra",
+            "help": "Solo generazione di immagini, video o altro addebitata separatamente dall'utilizzo dei token. Inserisci zero se nessuno."
           },
           "tools_cost": {
-            "label": "Tools and integrations",
-            "help": "Sessioni del browser, connettori e altri servizi a consumo. Inserisci zero se nessuno."
+            "label": "Strumenti e integrazioni",
+            "help": "Sessioni browser, connettori e altri servizi misurati. Inserisci zero se nessuno."
           },
           "infrastructure_cost": {
-            "label": "Infrastructure",
-            "help": "Hosting, archiviazione e calcolo incrementali per questo carico di lavoro. Inserisci zero se nessuno."
+            "label": "Infrastruttura",
+            "help": "Hosting incrementale, archiviazione e calcolo per questo carico di lavoro. Inserisci zero se nessuno."
           },
           "platform_cost": {
-            "label": "Gabriel platform fee",
-            "help": "Accesso mensile tipico per questo pacchetto di utilizzo. Si tratta di un'ipotesi modellata, non di un preventivo."
+            "label": "Commissione piattaforma Gabriel",
+            "help": "Accesso mensile tipico per questo pacchetto di utilizzo. Questa è un'ipotesi modellata, non un preventivo."
           },
           "review_rate": {
             "label": "Revisione aggiuntiva a pagamento all'ora",
-            "help": "Spesa effettiva extra per il revisore, non stipendio di un dipendente invariato."
+            "help": "Spesa effettiva per revisore aggiuntivo, non lo stipendio di un dipendente invariato."
           },
           "cash_hours": {
-            "label": "Ore che tolgono il lavoro retribuito",
-            "help": "Assegnare solo il lavoro le cui spese per straordinari, appaltatori o elaborazione verranno effettivamente interrotte."
+            "label": "Ore che eliminano lavoro retribuito",
+            "help": "Assegna solo il lavoro la cui spesa per straordinari, appaltatori o elaborazione si interromperà effettivamente."
           },
           "cash_baseline": {
             "label": "Spesa mensile attuale per quel lavoro",
-            "help": "Il budget di cassa da cui deriverà la riduzione."
+            "help": "Il budget in contanti da cui deriverà la riduzione."
           },
           "cash_avoided": {
-            "label": "La spesa mensile ti fermerebbe",
-            "help": "Un importo esplicito, non le ore moltiplicate per lo stipendio; escludere eventuali risparmi per assunzioni pianificate inseriti separatamente."
+            "label": "Spesa mensile che interromperesti",
+            "help": "Un importo esplicito, non ore moltiplicate per stipendio; escludi qualsiasi risparmio di assunzione pianificato inserito separatamente."
           },
           "higher_value_hours": {
-            "label": "Hours kept for conversations",
-            "help": "Tempo del reclutatore reindirizzato dalla ricerca sul segnale pubblico."
+            "label": "Ore dedicate alle conversazioni",
+            "help": "Tempo del recruiter reindirizzato dalla ricerca di segnali pubblici."
           },
           "contribution_rate": {
-            "label": "Contributo di un'ora di reclutamento",
-            "help": "Valore incrementale del tempo del reclutatore nelle conversazioni dal vivo, non una commissione di agenzia per ruolo."
+            "label": "Contributo di un'ora di recruiting",
+            "help": "Valore incrementale del tempo del recruiter su conversazioni dal vivo, non una commissione di agenzia per ruolo."
           },
           "throughput_hours": {
             "label": "Ore utilizzate per volume aggiuntivo",
-            "help": "Tale stanziamento non può essere utilizzato anche per attività di consulenza o riduzioni di spesa."
+            "help": "Questa allocazione non può essere utilizzata nemmeno per consulenza o riduzioni di spesa."
           },
           "extra_minutes": {
-            "label": "Minuti di squadra per unità aggiuntiva",
-            "help": "Il rimanente sforzo umano, inclusa la revisione, era necessario per fornire un'altra unità."
+            "label": "Minuti del team per unità aggiuntiva",
+            "help": "Lo sforzo umano rimanente, inclusa la revisione, necessario per fornire un'unità in più."
           },
           "demand": {
             "label": "Unità aggiuntive con domanda prevista",
-            "help": "La capacità da sola non è la domanda. Inserisci il lavoro mensile extra che prevedi di svolgere."
+            "help": "La capacità da sola non è domanda. Inserisci il lavoro extra mensile che prevedi di svolgere."
           },
           "unit_margin": {
-            "label": "Contribution per additional unit",
-            "help": "Entrate incrementali meno costi di consegna; I costi operativi dell'IA vengono detratti separatamente."
+            "label": "Contributo per unità aggiuntiva",
+            "help": "Ricavi incrementali meno costi di consegna; i costi operativi dell'IA vengono detratti separatamente."
           },
           "hiring_hours": {
-            "label": "Ore relative all'assunzione prevista",
-            "help": "Assegnare la capacità a un lavoro pianificato specifico, non a una stima generica dell'equivalente a tempo pieno."
+            "label": "Ore che coprono l'assunzione pianificata",
+            "help": "Assegna la capacità a un lavoro pianificato specifico, non a una stima generica di equivalente a tempo pieno."
           },
           "planned_hours": {
-            "label": "Ore mensili coperte dall'assunzione pianificata",
-            "help": "La capacità assegnata deve coprire l'intero carico di lavoro."
+            "label": "Ore mensili che l'assunzione pianificata coprirebbe",
+            "help": "La capacità allocata deve coprire l'intero carico di lavoro."
           },
           "hire_cost": {
-            "label": "Costo di noleggio mensile effettivamente differito",
-            "help": "Utilizzare il costo di un'assunzione realmente pianificata, non lo stipendio di qualcuno già impiegato."
+            "label": "Costo mensile dell'assunzione effettivamente differito",
+            "help": "Utilizza il costo di un'assunzione genuinamente pianificata, non lo stipendio di qualcuno già impiegato."
           },
           "hire_months": {
             "label": "Mesi in cui l'assunzione è differita",
@@ -1389,40 +1384,40 @@
           },
           "incidents": {
             "label": "Errori evitati previsti al mese",
-            "help": "Utilizza il tuo valore di riferimento e la riduzione prevista. Escludere gli incidenti considerati anche come riduzione del rischio."
+            "help": "Usa la tua baseline e la riduzione prevista. Escludi gli incidenti contati anche come riduzione del rischio."
           },
           "incident_cost": {
-            "label": "Incremental cost per error",
-            "help": "Escludere manodopera, rimborsi o altre perdite già incluse altrove."
+            "label": "Costo incrementale per errore",
+            "help": "Escludi manodopera, rimborsi o altre perdite già incluse altrove."
           },
           "probability_before": {
-            "label": "Monthly loss probability before",
+            "label": "Probabilità di perdita mensile prima",
             "help": "La tua stima, non una valutazione del rischio garantita."
           },
           "probability_after": {
-            "label": "Monthly loss probability after",
-            "help": "Utilizzare lo stesso evento e orizzonte temporale mensile come riferimento."
+            "label": "Probabilità di perdita mensile dopo",
+            "help": "Usa lo stesso evento e orizzonte temporale mensile della baseline."
           },
           "loss": {
-            "label": "Esposizione alle perdite per quell'evento",
-            "help": "Escludi gli incidenti dovuti a errori e le spese già conteggiate. Si tratta di un valore atteso incerto, non di denaro risparmiato."
+            "label": "Esposizione alla perdita per quell'evento",
+            "help": "Escludi incidenti di errore e spese già conteggiate. Questo è un valore atteso incerto, non denaro risparmiato."
           },
           "days_before": {
-            "label": "Tempo di ciclo prima, in giorni",
+            "label": "Tempo ciclo prima, in giorni",
             "help": "Tempo trascorso dall'inizio al completamento, separato dallo sforzo pratico."
           },
           "days_after": {
-            "label": "Tempo di ciclo dopo, in giorni",
-            "help": "Indicato solo come modifica operativa, senza presunto valore monetario."
+            "label": "Tempo ciclo dopo, in giorni",
+            "help": "Mostrato solo come cambiamento operativo, senza un valore monetario presunto."
           }
         },
         "burden": [
-          "Ricerca segnali di assunzione e verifica del ruolo",
-          "Qualificazione del lead e redazione di attività di sensibilizzazione"
+          "Ricerca segnali di assunzione e verifica ruoli",
+          "Qualificazione lead e stesura outreach"
         ],
         "opportunity": [
-          "More qualified lead briefs",
-          "Relationship-building and tailored conversations"
+          "Brief di lead più qualificati",
+          "Costruzione di relazioni e conversazioni su misura"
         ],
         "costMode": "itemized",
         "reviewMode": "team",
@@ -1437,20 +1432,20 @@
         },
         "hero": {
           "kind": "volume",
-          "label": "Qualified lead briefs"
+          "label": "Brief di lead qualificati"
         },
         "outcomes": [
           {
             "id": "higher_value",
-            "label": "Keep recruiters on conversations",
-            "help": "Utilizza gli orari restituiti per parlare con i responsabili delle assunzioni e i candidati, non per riesaminare i segnali pubblici."
+            "label": "Mantieni i recruiter in conversazione",
+            "help": "Usa le ore restituite per parlare con i responsabili delle assunzioni e i candidati, non per ricercare nuovamente segnali pubblici."
           }
         ],
         "tabs": [
           {
             "id": "roles",
-            "label": "Roles and signals",
-            "intro": "Quanti brief qualificati un tipico reclutatore effettivamente completa e la revisione ancora necessaria.",
+            "label": "Ruoli e segnali",
+            "intro": "Quanti brief qualificati un recruiter tipico completa effettivamente e la revisione ancora richiesta.",
             "fields": [
               "volume",
               "minutes",
@@ -1462,8 +1457,8 @@
           },
           {
             "id": "tokens",
-            "label": "Token usage",
-            "intro": "Gettoni per ricercare e redigere un brief, più la parcella di Gabriel.",
+            "label": "Utilizzo token",
+            "intro": "Token per ricercare e redigere un brief, più la commissione Gabriel.",
             "fields": [
               "tokens_per_output",
               "platform_cost",
@@ -1473,18 +1468,47 @@
           },
           {
             "id": "desk",
-            "label": "Desk time",
-            "intro": "Ore restituite per le conversazioni. Questo non è un posizionamento o una rinuncia alla commissione di agenzia.",
+            "label": "Tempo scrivania",
+            "intro": "Ore restituite per conversazioni. Questa non è una commissione di agenzia né un incarico evitato.",
             "fields": [],
             "showPackage": true,
             "showOutcomes": true
           }
-        ]
+        ],
+        "usagePackages": {
+          "base": {
+            "volume": 12,
+            "tokensPerOutput": 20000,
+            "platform_cost": 990,
+            "minutes": 90,
+            "automation": 50,
+            "review": 10,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 7,
+            "contribution_rate": 300
+          },
+          "medium": {
+            "volume": 24,
+            "tokensPerOutput": 20000,
+            "platform_cost": 1500,
+            "minutes": 90,
+            "automation": 50,
+            "review": 10,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 14,
+            "contribution_rate": 300
+          }
+        },
+        "defaultPackage": "medium"
       },
       "cta": {
-        "primaryLabel": "Talk with Lina",
+        "primaryLabel": "Parla con Lina",
         "primaryTarget": "contact",
-        "secondaryLabel": "See how it works",
+        "secondaryLabel": "Vedi come funziona",
         "privacyNote": "I tuoi dati rimangono privati. Le ore sono capacità. Gli importi finanziari sono stime modellate, non risultati osservati.",
         "secondaryTarget": "how-it-works"
       },
@@ -1492,47 +1516,47 @@
         "schemaVersion": 1,
         "defaultProfileId": "recruiter",
         "copy": {
-          "navLabel": "Prezzatura",
+          "navLabel": "Prezzi",
           "heading": "Prezzi e ROI",
-          "intro": "Scegli un piano. Scopri la tua previsione.",
+          "intro": "Scegli un piano. Vedi la tua previsione.",
           "monthly": "Mese",
-          "weekly": "Sett.",
-          "daily": "Dì",
-          "cost": "Paghi",
+          "weekly": "Settimana",
+          "daily": "Giorno",
+          "cost": "Tu paghi",
           "benefit": "Ritorno stimato",
-          "net": "Utile",
+          "net": "Guadagno netto",
           "roi": "ROI stimato",
-          "timeBenefit": "Valore stimato tempo",
-          "timeRoi": "ROI valore tempo",
-          "timeBack": "Ore recuperate",
+          "timeBenefit": "ROI del valore temporale",
+          "timeRoi": "ROI del valore temporale",
+          "timeBack": "Ore restituite",
           "missing": "Previsione non disponibile",
-          "noRatio": "Not applicable",
-          "method": "Metodo di calcolo",
+          "noRatio": "Non applicabile",
+          "method": "Come viene calcolato",
           "reset": "Azzera",
           "audience": "Pubblico",
           "includedVat": "IVA inclusa",
           "excludedVat": "IVA esclusa",
           "perMonth": "al mese",
-          "equivalents": "Addebito mensile. Cifre giornaliere e settimanali medie, non addebiti o rendimenti garantiti.",
-          "timeNote": "Il valore previsto del tempo indica capacità recuperata, non denaro ricevuto né una riduzione dei costi salariali. I minuti netti includono verifica e approvazione.",
-          "estimateNote": "Le stime di piano sono distinte dal ROI misurato, basato solo su esiti accettati e costi registrati comparabili.",
-          "limitNote": "Per uso extra o lavori su preventivo, contattaci. La stima copre solo il piano incluso.",
-          "timeFormula": "Valore previsto del tempo = lavoro incluso × minuti netti recuperati prefissati ÷ 60 × valore orario di riferimento.",
-          "profitFormula": "Margine = sessioni di raccomandazione idonee × aumento conversioni ÷ 100 × profitto per ordine aggiuntivo.",
+          "equivalents": "Fatturato mensile. Le cifre giornaliere e settimanali sono medie, non costi giornalieri o settimanali o rendimenti garantiti.",
+          "timeNote": "Il valore temporale previsto è la capacità restituita, non il denaro ricevuto o una riduzione del personale. I minuti netti includono controllo e approvazione.",
+          "estimateNote": "Le stime di pianificazione sono separate dal ROI misurato. Solo i risultati accettati e i costi registrati comparabili supportano i rendimenti misurati.",
+          "limitNote": "Per un maggiore utilizzo o lavori quotati separatamente, contattaci. Questa stima copre solo il piano incluso.",
+          "timeFormula": "Valore temporale previsto = lavoro incluso × minuti netti fissi restituiti ÷ 60 × valore orario di riferimento.",
+          "profitFormula": "Profitto di contribuzione = sessioni di raccomandazione idonee × aumento della conversione ÷ 100 × profitto per ordine aggiuntivo.",
           "proceedsFormula": "Ricavi incrementali = lotti o ritiri × (ricavi netti dopo − ricavi netti prima).",
-          "roiFormula": "Netto = beneficio − costo abbonamento app. ROI = netto ÷ costo abbonamento app × 100. Piani gratuiti senza ROI %."
+          "roiFormula": "Netto = beneficio − costo abbonamento app. ROI = netto ÷ costo abbonamento app × 100. I piani gratuiti non hanno percentuale ROI."
         },
         "profiles": [
           {
             "id": "recruiter",
-            "label": "Reclutatore",
+            "label": "Recruiter",
             "model": "time_value",
             "unitsPerWorkload": 1,
             "inputs": [
               {
                 "id": "units",
-                "label": "Schede reclutatore al mese",
-                "help": "La previsione presuppone l'uso della quota mensile inclusa. I livelli superiori proposti aumentano insieme capacità e prezzo.",
+                "label": "Brief recruiter al mese",
+                "help": "La previsione presuppone l'utilizzo della dotazione mensile inclusa. Livelli di bozza superiori aumentano capacità e prezzo insieme.",
                 "defaultValue": 20,
                 "min": 0,
                 "max": 20,
@@ -1541,8 +1565,8 @@
               },
               {
                 "id": "minutes_saved",
-                "label": "Minuti salvati",
-                "help": "Previsione prefissata al netto di preparazione, verifica, approvazione e rilavorazione; non un risparmio misurato.",
+                "label": "Minuti risparmiati",
+                "help": "Previsione fissa dopo preparazione, controllo, approvazione e rilavorazione; non un risparmio misurato.",
                 "defaultValue": 12,
                 "min": -1440,
                 "max": 1440,
@@ -1552,7 +1576,7 @@
               {
                 "id": "hourly_value",
                 "label": "Valore orario",
-                "help": "Valutazione di riferimento fissa della capacità recuperata; non denaro ricevuto né una riduzione dello stipendio.",
+                "help": "Valutazione di riferimento fissa della capacità restituita; non denaro ricevuto o riduzione dello stipendio.",
                 "defaultValue": 34.9,
                 "min": 0,
                 "max": 1000,
@@ -1563,27 +1587,27 @@
             "offer": {
               "monthlyPrice": 29,
               "basis": "fixed",
-              "unit": "Reclutatore",
+              "unit": "Recruiter",
               "vatIncluded": false,
               "includedUnits": 20,
-              "allowance": "20 schede lead",
-              "extras": "Uso extra e servizi professionali hanno preventivi separati.",
+              "allowance": "20 brief di lead",
+              "extras": "Utilizzo aggiuntivo e servizi professionali sono quotati separatamente.",
               "free": {
                 "includedUnits": 1,
-                "allowance": "Gratis · 1 brief sui lead"
+                "allowance": "Gratuito · 1 brief di lead"
               },
               "trialDays": 7,
-              "trialLabel": "Prova di 7 giorni · poi tariffa mensile"
+              "trialLabel": "Prova di 7 giorni · prezzo mensile successivo"
             },
             "assumptions": [
-              "Previsione aggiornata al 2026-10-13. Uso completo della quota inclusa, lavoro disponibile e scenario di capacità lineare 1×/2×/3×; nessuna domanda aggiuntiva garantita.",
-              "Tempi di lavoro ipotizzati dagli autori: 60 minuti manuali contro 48 minuti umani assistiti per unità di lavoro, inclusi verifica, approvazione e rilavorazione. I 12 minuti netti (20%) sono uno scenario, non prestazioni osservate della persona.",
-              "Lo scenario di riduzione del tempo del 20% si basa su ricerche su attività intellettuali assistite dall'IA. I risultati non dimostrano risparmi per questa persona o per ogni attività: https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
-              "La capacità aziendale recuperata è valutata a €34.90/ora, il costo orario del lavoro di riferimento per l'intera economia UE nel 2025. Non è una tariffa specifica della professione né un risparmio salariale: https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260331-2",
-              "Tutti i valori sono previsioni. Sono esclusi l'impegno di configurazione, il tempo di apprendimento ed eventuali servizi aggiuntivi; i benefici netti effettivi possono essere inferiori o negativi. Non viene monetizzata alcuna vendita, assunzione, finanziamento, risultato di apprendimento o esito sociale.",
-              "L'accesso gratuito si rinnova ogni mese con la quota base indicata. Sono esclusi contenuti multimediali premium, integrazioni e utilizzi extra. I livelli a pagamento prevedono una prova di sette giorni; l'uso durante la prova è limitato a una quota base gratuita, non a un'ulteriore quota mensile completa. I prezzi indicati sono ricorrenti dopo la prova. Si tratta di proposte d'offerta definite dagli autori; il calcolatore non attiva diritti d'uso né modifica la fatturazione."
+              "Revisione previsione 2026-10-13. Utilizzo mensile completo incluso, lavoro disponibile e uno scenario di capacità lineare 1×/2×/3×; nessuna domanda aggiuntiva è garantita.",
+              "Budget attività autorizzato: 60 minuti manuali contro 48 minuti umani assistiti per unità di lavoro, inclusi controllo, approvazione e rilavorazione. I 12 minuti netti (20%) sono uno scenario, non prestazioni osservate della persona.",
+              "Lo scenario di riduzione del tempo del 20% si basa sulla ricerca sui compiti di conoscenza assistiti dall'IA. I suoi risultati non stabiliscono risparmi per questa persona o per ogni compito: https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
+              "La capacità aziendale restituita è valutata a 34,90 €/ora, il riferimento del costo del lavoro orario dell'intera economia UE per il 2025. Non è una tariffa specifica per professione o un risparmio salariale: https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260331-2",
+              "Tutte le cifre sono previsioni. Sforzo di configurazione, tempo di apprendimento e servizi aggiuntivi sono esclusi; i rendimenti netti effettivi possono essere inferiori o negativi. Nessuna vendita, collocamento, finanziamento, risultato di apprendimento o esito sociale è monetizzato.",
+              "L'accesso gratuito si rinnova mensilmente con la dotazione di base visualizzata. Media premium, integrazioni e utilizzo extra sono esclusi. I livelli a pagamento hanno una prova di sette giorni; l'utilizzo della prova è limitato a una dotazione gratuita di base, non a una dotazione mensile completa aggiuntiva. I prezzi visualizzati sono prezzi ricorrenti dopo la prova. Queste sono proposte di offerta autorizzate; il calcolatore non fornisce diritti o modifica la fatturazione."
             ],
-            "loop": "Segnale di assunzione o candidatura → prepara scheda con fonti → reclutatore rivede → registra scheda accettata e assunzione verificata da terzi.",
+            "loop": "Segnale di assunzione o candidato → preparare un brief di origine → il recruiter esamina → registrare il brief accettato e il posizionamento confermato in modo indipendente.",
             "ctaLabel": "Prova la demo",
             "ctaTarget": "meet"
           },
@@ -1595,8 +1619,8 @@
             "inputs": [
               {
                 "id": "units",
-                "label": "Schede ruoli al mese",
-                "help": "La previsione presuppone l'uso della quota mensile inclusa. I livelli superiori proposti aumentano insieme capacità e prezzo.",
+                "label": "Brief di ruolo al mese",
+                "help": "La previsione presuppone l'utilizzo della dotazione mensile inclusa. Livelli di bozza superiori aumentano capacità e prezzo insieme.",
                 "defaultValue": 10,
                 "min": 0,
                 "max": 10,
@@ -1605,8 +1629,8 @@
               },
               {
                 "id": "minutes_saved",
-                "label": "Minuti salvati",
-                "help": "Previsione prefissata al netto di preparazione, verifica, approvazione e rilavorazione; non un risparmio misurato.",
+                "label": "Minuti risparmiati",
+                "help": "Previsione fissa dopo preparazione, controllo, approvazione e rilavorazione; non un risparmio misurato.",
                 "defaultValue": 6,
                 "min": -1440,
                 "max": 1440,
@@ -1616,7 +1640,7 @@
               {
                 "id": "hourly_value",
                 "label": "Valore orario",
-                "help": "Valutazione di riferimento fissa della capacità recuperata; non denaro ricevuto né una riduzione dello stipendio.",
+                "help": "Valutazione di riferimento fissa della capacità restituita; non denaro ricevuto o riduzione dello stipendio.",
                 "defaultValue": 14.99,
                 "min": 0,
                 "max": 1000,
@@ -1630,29 +1654,344 @@
               "unit": "Candidato",
               "vatIncluded": true,
               "includedUnits": 10,
-              "allowance": "10 schede ruoli / 5 bozze di candidatura",
-              "extras": "Uso extra e servizi professionali hanno preventivi separati.",
+              "allowance": "10 brief di ruolo / 5 bozze di candidatura",
+              "extras": "Utilizzo aggiuntivo e servizi professionali sono quotati separatamente.",
               "free": {
                 "includedUnits": 1,
-                "allowance": "Gratis · 1 brief sul ruolo / 1 bozza di candidatura"
+                "allowance": "Gratuito · 1 brief di ruolo / 1 bozza di candidatura"
               },
               "trialDays": 7,
-              "trialLabel": "Prova di 7 giorni · poi tariffa mensile"
+              "trialLabel": "Prova di 7 giorni · prezzo mensile successivo"
             },
             "assumptions": [
-              "Previsione aggiornata al 2026-10-13. Uso completo della quota inclusa, lavoro disponibile e scenario di capacità lineare 1×/2×/3×; nessuna domanda aggiuntiva garantita.",
-              "Tempi di lavoro ipotizzati dagli autori: 30 minuti manuali contro 24 minuti umani assistiti per unità di lavoro, inclusi verifica, approvazione e rilavorazione. I 6 minuti netti (20%) sono uno scenario, non prestazioni osservate della persona.",
-              "Lo scenario di riduzione del tempo del 20% si basa su ricerche su attività intellettuali assistite dall'IA. I risultati non dimostrano risparmi per questa persona o per ogni attività: https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
-              "Il tempo personale è valutato a €14.99/ora, usando il salario minimo lordo olandese per adulti in vigore da luglio 2026 come riferimento puramente illustrativo. Non è una disponibilità a pagare misurata né una stima salariale internazionale: https://www.government.nl/themes/work/minimum-wage/minimum-wage-amounts",
-              "Tutti i valori sono previsioni. Sono esclusi l'impegno di configurazione, il tempo di apprendimento ed eventuali servizi aggiuntivi; i benefici netti effettivi possono essere inferiori o negativi. Non viene monetizzata alcuna vendita, assunzione, finanziamento, risultato di apprendimento o esito sociale.",
-              "L'accesso gratuito si rinnova ogni mese con la quota base indicata. Sono esclusi contenuti multimediali premium, integrazioni e utilizzi extra. I livelli a pagamento prevedono una prova di sette giorni; l'uso durante la prova è limitato a una quota base gratuita, non a un'ulteriore quota mensile completa. I prezzi indicati sono ricorrenti dopo la prova. Si tratta di proposte d'offerta definite dagli autori; il calcolatore non attiva diritti d'uso né modifica la fatturazione."
+              "Revisione previsione 2026-10-13. Utilizzo mensile completo incluso, lavoro disponibile e uno scenario di capacità lineare 1×/2×/3×; nessuna domanda aggiuntiva è garantita.",
+              "Budget attività autorizzato: 30 minuti manuali contro 24 minuti umani assistiti per unità di lavoro, inclusi controllo, approvazione e rilavorazione. I 6 minuti netti (20%) sono uno scenario, non prestazioni osservate della persona.",
+              "Lo scenario di riduzione del tempo del 20% si basa sulla ricerca sui compiti di conoscenza assistiti dall'IA. I suoi risultati non stabiliscono risparmi per questa persona o per ogni compito: https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
+              "Il tempo personale è valutato a 14,99 €/ora, utilizzando il salario minimo lordo olandese per adulti in vigore da luglio 2026 come solo riferimento illustrativo. Non è una disponibilità misurata a pagare o una stima salariale internazionale: https://www.government.nl/themes/work/minimum-wage/minimum-wage-amounts",
+              "Tutte le cifre sono previsioni. Sforzo di configurazione, tempo di apprendimento e servizi aggiuntivi sono esclusi; i rendimenti netti effettivi possono essere inferiori o negativi. Nessuna vendita, collocamento, finanziamento, risultato di apprendimento o esito sociale è monetizzato.",
+              "L'accesso gratuito si rinnova mensilmente con la dotazione di base visualizzata. Media premium, integrazioni e utilizzo extra sono esclusi. I livelli a pagamento hanno una prova di sette giorni; l'utilizzo della prova è limitato a una dotazione gratuita di base, non a una dotazione mensile completa aggiuntiva. I prezzi visualizzati sono prezzi ricorrenti dopo la prova. Queste sono proposte di offerta autorizzate; il calcolatore non fornisce diritti o modifica la fatturazione."
             ],
-            "loop": "Ruolo idoneo segnalato → prepara scheda ruolo o bozza di candidatura → candidato rivede → registra bozza accettata e colloquio confermato.",
+            "loop": "Segnale di ruolo idoneo → preparare un brief di ruolo o una bozza di candidatura → il candidato esamina → registrare la bozza accettata e il colloquio confermato.",
             "ctaLabel": "Prova la demo",
             "ctaTarget": "meet"
           }
         ]
       }
+    },
+    "platform": {
+      "kicker": "La squadra di uccelli",
+      "heading": "Piccoli specialisti. Presentazioni ponderate.",
+      "body": "I Six Birds ricercano, spiegano e preparano i passaggi per Lina. Gli strumenti sono facoltativi; i badge non danno accesso agli account né consenso o permesso di inviare.",
+      "narrative": [
+        "Lina inizia con",
+        " segnali pubblici,",
+        " verifica ruoli,",
+        " valutando il fit,",
+        " preparare una bozza,",
+        " predisporre un passaggio approvato e",
+        "tenere private le presentazioni. Le persone decidono come procedere."
+      ],
+      "items": [
+        {
+          "image": "/assets/studio-agents/birds/scout.webp",
+          "alt": "Scout · Segnali pubblici",
+          "title": "Scout · Segnali pubblici",
+          "body": "Verifica annunci di lavoro e segnali aziendali pubblici con Exa, LinkedIn e Indeed. Mantieni visibili le fonti e le incertezze; le prove pubbliche non autorizzano a contattare.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/birds/finch.webp",
+          "alt": "Finch · Prove sul ruolo",
+          "title": "Finch · Prove sul ruolo",
+          "body": "Esamina i ruoli scelti in Greenhouse, Ashby, BambooHR o Workable. Verifica che siano attuali prima di proporre una selezione; l’accesso agli ATS privati richiede il tuo account.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/birds/wren.webp",
+          "alt": "Wren · Idoneità",
+          "title": "Wren · Idoneità",
+          "body": "Usa prove approvate da Apollo, Clay o LinkedIn per spiegare l’idoneità. Segnala le lacune per la revisione. Non dedurre tratti sensibili né decidere assunzioni.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/birds/quill.webp",
+          "alt": "Quill · Bozze revisionate",
+          "title": "Quill · Bozze revisionate",
+          "body": "Prepara un riepilogo di idoneità e un messaggio per Gmail o Outlook. La bozza non invia nulla: prima dell’invio, una persona approva affermazioni, destinatario e testo.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/birds/swift.webp",
+          "alt": "Swift · Passaggio",
+          "title": "Swift · Passaggio",
+          "body": "Prepara un messaggio o un passaggio a Calendly nell’account scelto. Prima di inviare o condividere serve l’approvazione umana prevista. Gli orari proposti non sono prenotazioni.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/birds/dove.webp",
+          "alt": "Dove · Presentazioni riservate",
+          "title": "Dove · Presentazioni riservate",
+          "body": "Concorda i criteri di presentazione e spiega un possibile abbinamento. Condividi identità, recapiti o un passaggio a Calendly solo dopo il consenso richiesto e l'approvazione umana.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "howItWorks": {
+      "kicker": "Come collaborano gli Uccelli",
+      "heading": "Prove, revisione, poi decisione umana.",
+      "body": "Mantieni la fonte originale, spiega la proposta e chiedi prima di condividere. Lavori e Candidati mantengono le rispettive regole di raccolta e privacy.",
+      "agentsLabel": "Gli specialisti",
+      "applicationsLabel": "Strumenti opzionali",
+      "teamPlacement": "steps",
+      "steps": [
+        {
+          "title": "Verifica le prove.",
+          "body": "Scout trova segnali pubblici. Finch verifica i ruoli scelti. Fonti e incognite restano associate; non si presume l’accesso ad account o ATS privati.",
+          "icon": "search",
+          "agents": [
+            {
+              "name": "Scout",
+              "image": "/assets/studio-agents/birds/scout.webp",
+              "task": "Verifica annunci di lavoro e segnali aziendali pubblici con Exa, LinkedIn e Indeed. Mantieni visibili le fonti e le incertezze; le prove pubbliche non autorizzano a contattare.",
+              "apps": [
+                {
+                  "name": "Exa",
+                  "image": "/assets/connector-apps/exa.svg"
+                },
+                {
+                  "name": "LinkedIn",
+                  "image": "/assets/domain-integrations/linkedin.png"
+                },
+                {
+                  "name": "Indeed",
+                  "image": "/assets/connector-apps/indeed.png"
+                }
+              ]
+            },
+            {
+              "name": "Finch",
+              "image": "/assets/studio-agents/birds/finch.webp",
+              "task": "Esamina i ruoli scelti in Greenhouse, Ashby, BambooHR o Workable. Verifica che siano attuali prima di proporre una selezione; l’accesso agli ATS privati richiede il tuo account.",
+              "apps": [
+                {
+                  "name": "Greenhouse",
+                  "image": "/assets/domain-integrations/greenhouse.svg"
+                },
+                {
+                  "name": "Ashby",
+                  "image": "/assets/domain-integrations/ashby.png"
+                },
+                {
+                  "name": "BambooHR",
+                  "image": "/assets/domain-integrations/bamboohr.png"
+                },
+                {
+                  "name": "Workable",
+                  "image": "/assets/connector-apps/workable.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Valuta la compatibilità.",
+          "body": "Wren verifica il contesto approvato; Dove registra i criteri di presentazione. Una persona esamina la proposta. Non dedurre dati sensibili né automatizzare decisioni di assunzione.",
+          "icon": "users",
+          "agents": [
+            {
+              "name": "Wren",
+              "image": "/assets/studio-agents/birds/wren.webp",
+              "task": "Usa prove approvate da Apollo, Clay o LinkedIn per spiegare l’idoneità. Segnala le lacune per la revisione. Non dedurre tratti sensibili né decidere assunzioni.",
+              "apps": [
+                {
+                  "name": "Apollo",
+                  "image": "/assets/connector-apps/apollo.svg"
+                },
+                {
+                  "name": "Clay",
+                  "image": "/assets/connector-apps/clay_mcp.svg"
+                },
+                {
+                  "name": "LinkedIn",
+                  "image": "/assets/domain-integrations/linkedin.png"
+                }
+              ]
+            },
+            {
+              "name": "Dove",
+              "image": "/assets/studio-agents/birds/dove.webp",
+              "task": "Concorda i criteri di presentazione e spiega un possibile abbinamento. Condividi identità, recapiti o un passaggio a Calendly solo dopo il consenso richiesto e l'approvazione umana.",
+              "apps": [
+                {
+                  "name": "Calendly",
+                  "image": "/assets/connector-apps/calendly.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Rivedi la bozza.",
+          "body": "Quill prepara riepilogo e messaggio. Una persona verifica affermazioni, destinatario e testo. La bozza non si invia.",
+          "icon": "chat",
+          "agents": [
+            {
+              "name": "Quill",
+              "image": "/assets/studio-agents/birds/quill.webp",
+              "task": "Prepara un riepilogo di idoneità e un messaggio per Gmail o Outlook. La bozza non invia nulla: prima dell’invio, una persona approva affermazioni, destinatario e testo.",
+              "apps": [
+                {
+                  "name": "Gmail",
+                  "image": "/assets/domain-integrations/gmail.svg"
+                },
+                {
+                  "name": "Outlook",
+                  "image": "/assets/connector-apps/outlook.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Approva la presentazione.",
+          "body": "Swift prepara il passaggio scelto. Dove rende visibili i limiti del consenso. Per inviare, condividere identità o confermare una prenotazione serve l’adeguata approvazione umana.",
+          "icon": "shield-check",
+          "agents": [
+            {
+              "name": "Swift",
+              "image": "/assets/studio-agents/birds/swift.webp",
+              "task": "Prepara un messaggio o un passaggio a Calendly nell’account scelto. Prima di inviare o condividere serve l’approvazione umana prevista. Gli orari proposti non sono prenotazioni.",
+              "apps": [
+                {
+                  "name": "Gmail",
+                  "image": "/assets/domain-integrations/gmail.svg"
+                },
+                {
+                  "name": "Outlook",
+                  "image": "/assets/connector-apps/outlook.svg"
+                },
+                {
+                  "name": "Calendly",
+                  "image": "/assets/connector-apps/calendly.svg"
+                }
+              ]
+            },
+            {
+              "name": "Dove",
+              "image": "/assets/studio-agents/birds/dove.webp",
+              "task": "Concorda i criteri di presentazione e spiega un possibile abbinamento. Condividi identità, recapiti o un passaggio a Calendly solo dopo il consenso richiesto e l'approvazione umana.",
+              "apps": [
+                {
+                  "name": "Calendly",
+                  "image": "/assets/connector-apps/calendly.svg"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   },
   "translationIndex": [
@@ -7658,7 +7997,7 @@
         "roiCalculator",
         "heading"
       ],
-      "sourceHash": "f605f95a678fe3249ebf6201cbc21b86ea72d7f4bc395cab6e017b8b91a674d6"
+      "sourceHash": "c63420eca3f95b8917c99f3a5cf72f000ab237bc6c658765b2176ebdd7b311be"
     },
     {
       "path": [
@@ -7666,7 +8005,7 @@
         "roiCalculator",
         "subheading"
       ],
-      "sourceHash": "7e0335f15435324d6c9561bc41d72ac01fac940e282a3812a2a08f88ca4dd0d8"
+      "sourceHash": "b3ed131f5cdd0787424fdad3bc83b2714e1be396e33bfd80474ecb87f247c78b"
     },
     {
       "path": [
@@ -7674,7 +8013,43 @@
         "roiCalculator",
         "disclaimer"
       ],
-      "sourceHash": "28bd6e46023484d9a6b075ba5e7539842d6a2e920782ed0979f21366d56ae02f"
+      "sourceHash": "f1fb09fc1f4704807e2f2744c77be3aa5e85410187a88017ae3163f2a70516e8"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "native"
+      ],
+      "sourceHash": "cd2604270cd9656f4abdccbee7bf11038b88a1ae5a8657f9933a807fdcdff8bf"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "loading"
+      ],
+      "sourceHash": "efc980d9dce429c644a6dce658df91cdacbff328ea38504d8ce80bfe9b76b32d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "unavailable"
+      ],
+      "sourceHash": "b01a152edb76137a0a16fe29cc942fa282d98fbdc4123b830397f9fde7f85095"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "converted"
+      ],
+      "sourceHash": "450c38574200c1402496596e9f8177d31fd0e64cf58d9468c350eb3ba2c60d10"
     },
     {
       "path": [
@@ -7693,6 +8068,15 @@
         "breakdown"
       ],
       "sourceHash": "895373aa73d1d5e90f508f353e090c0f393107e6048b39988897eb9bfbbe1bb1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "costCopy",
+        "perUnit"
+      ],
+      "sourceHash": "33a7392ed7a854ce80cfe00cf67970a5e6cf1ee5b928d58568c72903f5def993"
     },
     {
       "path": [
@@ -10223,7 +10607,800 @@
         "ctaLabel"
       ],
       "sourceHash": "6e5fe4ca7c07142fa81eef400c342dea7f8ba0422aa331c3880e6604db8d52a7"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "kicker"
+      ],
+      "sourceHash": "ef4c984f2f63ae6765e2d444884f364ebfed34b4a28d0ba7c470727ecbd2fc51"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "heading"
+      ],
+      "sourceHash": "0295a67c439b40554dc51173a3e9aefc1b4dc0744ee84ea02781d0c9d0c2dbb3"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "body"
+      ],
+      "sourceHash": "3f3f455c3e3ab03fa742635a96a293041781b3e921a445ebfb59cadc4c460775"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        0
+      ],
+      "sourceHash": "99a2ee8f43b4a0b37b97dc402e0d45a5e30148cb99b9bd37fd8637b2e7673149"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        1
+      ],
+      "sourceHash": "a1b8062f89e127ac1f2b1475d80c5be5e017eede2f9d70a9dac650604f907939"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        2
+      ],
+      "sourceHash": "0863687ffff34dfa86fcd7273d4ed04b695e674aa96ceb2e6118348edc0de99c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        3
+      ],
+      "sourceHash": "564c96b8f0a08e94f1bf0aaea66839adcc5110319445421582d348bee4192f70"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        4
+      ],
+      "sourceHash": "e94ac27abf454668ccb7e03dfd11ee48296ed3916b4fae35eccd50b8b30259b2"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        5
+      ],
+      "sourceHash": "93741c5ace6be7e181e12c806ad3cc0a7386aa5c1c4316eda13a3582aa78497d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        6
+      ],
+      "sourceHash": "9901738611bdab3cc05c24a67d5e1e93e7028e5c1f65355e9d80a9386c5e2820"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "alt"
+      ],
+      "sourceHash": "97877bbd7d3d7db339676a556b0aa1d0dea3429a996e95c7e21d7b3acd29be47"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "title"
+      ],
+      "sourceHash": "97877bbd7d3d7db339676a556b0aa1d0dea3429a996e95c7e21d7b3acd29be47"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "body"
+      ],
+      "sourceHash": "12412fcc2b6889bc3f578285181806a7d298e760c96871b48d886ce6c26e05f7"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "alt"
+      ],
+      "sourceHash": "33bd01878453075d455c33907f5e4e7ecedae162bd675ec24eadc53966c18aaf"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "title"
+      ],
+      "sourceHash": "33bd01878453075d455c33907f5e4e7ecedae162bd675ec24eadc53966c18aaf"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "body"
+      ],
+      "sourceHash": "0759b5429df42217ba14e4f24762817fb52c35c40a5fcdbb8f8dbde37f608308"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "alt"
+      ],
+      "sourceHash": "9fdb9e5d59219baa73f1e140ee496714c238f94996e44ce721eea85d66a3a84a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "title"
+      ],
+      "sourceHash": "9fdb9e5d59219baa73f1e140ee496714c238f94996e44ce721eea85d66a3a84a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "body"
+      ],
+      "sourceHash": "687e67cce442b1549142b8e6b81428787f6ff4ca1218cfbcead8c1991a506e42"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "alt"
+      ],
+      "sourceHash": "57d8c9fcf043e10c947fd053f216bfb06a6afb231f64495b218c34cc4486a8f1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "title"
+      ],
+      "sourceHash": "57d8c9fcf043e10c947fd053f216bfb06a6afb231f64495b218c34cc4486a8f1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "body"
+      ],
+      "sourceHash": "ba2abb7d815087afc728c12a787644c5ac1b136c1819d5070efd180e788f1ac0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "alt"
+      ],
+      "sourceHash": "6f6a35b17376a013c28274b46ea0efdc3b753940959bda5ce39b980ae70feb67"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "title"
+      ],
+      "sourceHash": "6f6a35b17376a013c28274b46ea0efdc3b753940959bda5ce39b980ae70feb67"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "body"
+      ],
+      "sourceHash": "e5bd507262a556e4de5ab568e63d4a84a7b80fd5dec721b19790ebe8e271c1e6"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        5,
+        "alt"
+      ],
+      "sourceHash": "bab6320b16389e16ae90a287ef9a865e017d9f1e68cbdb6dce94acfa916a9267"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        5,
+        "title"
+      ],
+      "sourceHash": "bab6320b16389e16ae90a287ef9a865e017d9f1e68cbdb6dce94acfa916a9267"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        5,
+        "body"
+      ],
+      "sourceHash": "e437fb19b9754eb7c867a71c7f6584b0c53d75991009ee64560cf39b4bd1c9e1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "kicker"
+      ],
+      "sourceHash": "2babb43f5791884696b7857e3cb99e78f4edbc69a70cf01fba0b1d459033b691"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "heading"
+      ],
+      "sourceHash": "fd7e653281f6f8754c817ff92bf7cb4829c71d9b884b76ca6ac1cc0b2e708c23"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "body"
+      ],
+      "sourceHash": "227e8d4b0e214c634a35dbb58915c5660decb09c48ae04cc4fd16a9ec2d10660"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "agentsLabel"
+      ],
+      "sourceHash": "1c96910684d81134ba577379520d4686a51b7006d7e7c5cbb0fd5743da3170ec"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "applicationsLabel"
+      ],
+      "sourceHash": "6ac9a69f50a3bb969db578d5874f076ca7de6111f4b7972bf1f2561d4f765d4e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "title"
+      ],
+      "sourceHash": "02087d8aac62b21e3443768acefb070888fbf9273935984afaf053e2ba16b06d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "body"
+      ],
+      "sourceHash": "2f4758712224e8cad376697c2e8903068d3c9192da69981c1144f0d717024655"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "8a1db462be7537747b0f0b48edd1ca94fc9d079a08308fc7eb73959990c9f63a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "12412fcc2b6889bc3f578285181806a7d298e760c96871b48d886ce6c26e05f7"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "9e2fea6e3b9a5ac5c5e7a6403550f3bcbb9fe336c1aa5147ec7877dcc2d40e35"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "dd84425b72da12c6c828339ce814342daceac705b50d42e377e1acebf8f2320b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "apps",
+        2,
+        "name"
+      ],
+      "sourceHash": "7f6369c6738dd23a16f5b1d6e724fcb7b2609e49481baa13a95b764e687550ca"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "name"
+      ],
+      "sourceHash": "5ada766f6da1f6b8daf75f4b372db6315bab1321ecb6aa7fec32b1ad98ab5d93"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "task"
+      ],
+      "sourceHash": "0759b5429df42217ba14e4f24762817fb52c35c40a5fcdbb8f8dbde37f608308"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "d5150bb6c5de17cbd7ec80ac70f0938c5e4bcc1820aee57694a8786ce7065fec"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "0a1c8fde28ed94e1eefa22f68d048df3f6241db980a50cf904c634f6a1c841e3"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        2,
+        "name"
+      ],
+      "sourceHash": "60fb8c468fbae3f81a5365b69e9771a6716adf7d771abcf4098215053897f886"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        3,
+        "name"
+      ],
+      "sourceHash": "92d3da386db87472d2ba1d72c18a27787c1b4897a2bf20519d2516bf392ba650"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "title"
+      ],
+      "sourceHash": "c21089bc778f36080fde455b517f441bd473b775c894d04fbf4e398508faec1d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "body"
+      ],
+      "sourceHash": "537d0f62a0d8b5eec98d024b4fe75711bcad1c1b4407af54da6cfc12ae81201b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "c4dffe13abf13a47014ab17f9097d9b8680715e65e13557af28b5f8527963a55"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "687e67cce442b1549142b8e6b81428787f6ff4ca1218cfbcead8c1991a506e42"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "5cd51939cf68c432557f497537dc9636ce6fc6e9a515db81ebaea064d5f4eb10"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "05947b7bdbad0f301c8086a325985c41961fa6c762799f8659f64740683736de"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "apps",
+        2,
+        "name"
+      ],
+      "sourceHash": "dd84425b72da12c6c828339ce814342daceac705b50d42e377e1acebf8f2320b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        1,
+        "name"
+      ],
+      "sourceHash": "1c6671e36bf469bdd191ceddb47b9194d4697264040737259975a23eb88316fb"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        1,
+        "task"
+      ],
+      "sourceHash": "e437fb19b9754eb7c867a71c7f6584b0c53d75991009ee64560cf39b4bd1c9e1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        1,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "f7b8dd5ece8815a6c0ba49f6f568eae92cfb752307d531496633e22277321be1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "title"
+      ],
+      "sourceHash": "ea7ee4a2a4b104b9385aab9ca777bb5c792c2c8ca73f3ff095df2f2734e5e947"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "body"
+      ],
+      "sourceHash": "7bd7164ed0ee8ad7c97923aa3cd44cfb050367a88073cbaf9e9d01ca124414fa"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "8ead7a2567d2a4b1bb9179b4c5a2e6d5c0f79797880d173b1a4aa0433e97ee9a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "ba2abb7d815087afc728c12a787644c5ac1b136c1819d5070efd180e788f1ac0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "d19a15c70437ed6ea0e4bd1bce2cb335edaf30e47c44bb1b195937dda84ce65f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "709be924400857c9537a1f1377b05e038633bc91e391591dfef5a32c0bb1dada"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "title"
+      ],
+      "sourceHash": "c39b524fc6d0d785113f9beb894acc2cbd42d4e9e01ac7fbd2dd69754a821e45"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "body"
+      ],
+      "sourceHash": "27a153d758e2c73181c41ae1bea36e4b63a6f1f59934df1a635432b02fa819a0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "ae8ed2743925477eafad0dfdb0d0832702634da4dc6ec1aefa4f3a61953e93f0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "e5bd507262a556e4de5ab568e63d4a84a7b80fd5dec721b19790ebe8e271c1e6"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "d19a15c70437ed6ea0e4bd1bce2cb335edaf30e47c44bb1b195937dda84ce65f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "709be924400857c9537a1f1377b05e038633bc91e391591dfef5a32c0bb1dada"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "apps",
+        2,
+        "name"
+      ],
+      "sourceHash": "f7b8dd5ece8815a6c0ba49f6f568eae92cfb752307d531496633e22277321be1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        1,
+        "name"
+      ],
+      "sourceHash": "1c6671e36bf469bdd191ceddb47b9194d4697264040737259975a23eb88316fb"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        1,
+        "task"
+      ],
+      "sourceHash": "e437fb19b9754eb7c867a71c7f6584b0c53d75991009ee64560cf39b4bd1c9e1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        1,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "f7b8dd5ece8815a6c0ba49f6f568eae92cfb752307d531496633e22277321be1"
     }
   ],
-  "generatedAt": "2026-10-13T14:20:18.677Z"
+  "generatedAt": "2026-12-11T11:13:58.953Z"
 }

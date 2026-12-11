@@ -2,13 +2,8 @@
   "schemaVersion": 2,
   "language": "sv",
   "regionKey": null,
-  "sourceRevision": "270d58b5aea29715eac06d27854b4f70f5f8b00569cff10d890c3411010a5157",
+  "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
   "landingPage": {
-    "capabilityPreview": {
-      "enabled": true,
-      "commandId": "lead",
-      "presentation": "journey"
-    },
     "design": {
       "variant": "recruiting-operations",
       "defaultThemeMode": "light",
@@ -1164,20 +1159,20 @@
       "methodologyVersion": 2,
       "enabled": true,
       "kicker": "Business impact",
-      "heading": "Priser och ROI",
-      "subheading": "Välj ett abonnemang. Se din prognos.",
-      "disclaimer": "Planeringsestimat är skilda från uppmätt ROI. Bara godtagna utfall och jämförbara bokförda kostnader stöder uppmätt avkastning.",
+      "heading": "ROI-kalkylator",
+      "subheading": "En vanlig rekryteringsvy: 24 kvalificerade profiler, redan tillsatta. Research, inte tillsättningar.",
+      "disclaimer": "Ett scenario utifrån typisk research om rekryteringssignaler, inte tillsättningar eller skickade utskick. Ingen byråavgift antas försvinna för alla roller.",
       "currency": "EUR",
       "currencyCopy": {
-        "native": "Amounts in {currency}.",
-        "loading": "Checking the local currency. Amounts remain in {currency} until a rate is available.",
-        "unavailable": "A current local exchange rate is unavailable. Amounts remain in {currency}.",
-        "converted": "Amounts converted from {base} to {currency} using the reference rate dated {date}.",
+        "native": "Belopp i {currency}.",
+        "loading": "Kontrollerar lokal valuta. Beloppen är i {currency} tills en kurs finns.",
+        "unavailable": "Aktuell lokal växelkurs saknas. Beloppen förblir i {currency}.",
+        "converted": "Belopp omräknade från {base} till {currency} enligt referenskursen daterad {date}.",
         "basis": "Valutaomvandling är inte lokal kostnadsundersökning. Enter your own local costs and contribution assumptions. Språkändringar ändrar inte mängder."
       },
       "costCopy": {
         "breakdown": "Så beräknas total AI-kostnad",
-        "perUnit": "{amount} per work unit (average)",
+        "perUnit": "{amount} per arbetsenhet (snitt)",
         "budgetOnly": "Detta är din totala budget. Byt till kostnadsfördelning för att specificera den; ingen splittring har antagits.",
         "benefitNotice": "Modellerade förmåner, inte avgifter. Överkorsade belopp är utgifter du förväntar dig att undvika, inte rabatter på AI-notan.",
         "remainder": "Other included operating costs",
@@ -1479,7 +1474,36 @@
             "showPackage": true,
             "showOutcomes": true
           }
-        ]
+        ],
+        "usagePackages": {
+          "base": {
+            "volume": 12,
+            "tokensPerOutput": 20000,
+            "platform_cost": 990,
+            "minutes": 90,
+            "automation": 50,
+            "review": 10,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 7,
+            "contribution_rate": 300
+          },
+          "medium": {
+            "volume": 24,
+            "tokensPerOutput": 20000,
+            "platform_cost": 1500,
+            "minutes": 90,
+            "automation": 50,
+            "review": 10,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 14,
+            "contribution_rate": 300
+          }
+        },
+        "defaultPackage": "medium"
       },
       "cta": {
         "primaryLabel": "Talk with Lina",
@@ -1653,6 +1677,321 @@
           }
         ]
       }
+    },
+    "platform": {
+      "kicker": "Pappersfåglarna",
+      "heading": "Små specialister. Genomtänkta introduktioner.",
+      "body": "Sex fåglar undersöker, förklarar och förbereder steg åt Lina. Verktyg är valfria; märken ger ingen kontoåtkomst, inget samtycke eller sändningstillstånd.",
+      "narrative": [
+        "Lina börjar med",
+        "granskar publika signaler,",
+        " verifierar roller,",
+        "bedömer passform,",
+        " förbereder utkast,",
+        " att ordna en godkänd överlämning, och",
+        " hålla introduktioner privata. Människor avgör nästa steg."
+      ],
+      "items": [
+        {
+          "image": "/assets/studio-agents/birds/scout.webp",
+          "alt": "Scout · Signaler",
+          "title": "Scout · Signaler",
+          "body": "Kontrollera offentliga signaler om rekrytering och företag med Exa, LinkedIn och Indeed. Visa källänkar och osäkerhet; offentliga belägg ger inte tillstånd att kontakta någon.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/birds/finch.webp",
+          "alt": "Finch · Rollunderlag",
+          "title": "Finch · Rollunderlag",
+          "body": "Granska valda rollposter från Greenhouse, Ashby, BambooHR eller Workable. Kontrollera att rollen är aktuell innan du föreslår en kortlista; privat ATS-åtkomst kräver ditt konto.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/birds/wren.webp",
+          "alt": "Wren · Matchning",
+          "title": "Wren · Matchning",
+          "body": "Förklara möjlig matchning med godkända Apollo-, Clay- eller LinkedIn-belägg. Låt en människa granska luckor. Härled inga känsliga drag; fatta inga anställningsbeslut.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/birds/quill.webp",
+          "alt": "Quill · Granskade utkast",
+          "title": "Quill · Granskade utkast",
+          "body": "Skriv en matchningssammanfattning och ett Gmail- eller Outlook-meddelande. Utkast skickas inte. En person godkänner påståenden, mottagare och formulering före sändning.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/birds/swift.webp",
+          "alt": "Swift · Överlämning",
+          "title": "Swift · Överlämning",
+          "body": "Förbered ett meddelande eller en Calendly-överlämning i valt konto. Mänskligt godkännande krävs före sändning eller delning. Föreslagna tider är inga bokningar.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/birds/dove.webp",
+          "alt": "Dove · Privata introduktioner",
+          "title": "Dove · Privata introduktioner",
+          "body": "Enas om introduktionskriterier och förklara en matchning. Dela identiteter, kontaktuppgifter eller Calendly-överlämning endast med nödvändigt samtycke och mänskligt godkännande.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "howItWorks": {
+      "kicker": "Så samarbetar fåglarna",
+      "heading": "Belägg, granskning, sedan mänskligt beslut.",
+      "body": "Behåll originalkällan, förklara förslaget och fråga innan du delar. Jobs och Candidates behåller sina befintliga separata regler för intag och integritet.",
+      "agentsLabel": "Specialisterna",
+      "applicationsLabel": "Valfria anslutningsverktyg",
+      "teamPlacement": "steps",
+      "steps": [
+        {
+          "title": "Verifiera underlaget.",
+          "body": "Scout hittar offentliga signaler. Finch granskar valda roller. Behåll källor och oklarheter; anta ingen kontoåtkomst eller privat ATS-åtkomst.",
+          "icon": "search",
+          "agents": [
+            {
+              "name": "Scout",
+              "image": "/assets/studio-agents/birds/scout.webp",
+              "task": "Kontrollera offentliga signaler om rekrytering och företag med Exa, LinkedIn och Indeed. Visa källänkar och osäkerhet; offentliga belägg ger inte tillstånd att kontakta någon.",
+              "apps": [
+                {
+                  "name": "Exa",
+                  "image": "/assets/connector-apps/exa.svg"
+                },
+                {
+                  "name": "LinkedIn",
+                  "image": "/assets/domain-integrations/linkedin.png"
+                },
+                {
+                  "name": "Indeed",
+                  "image": "/assets/connector-apps/indeed.png"
+                }
+              ]
+            },
+            {
+              "name": "Finch",
+              "image": "/assets/studio-agents/birds/finch.webp",
+              "task": "Granska valda rollposter från Greenhouse, Ashby, BambooHR eller Workable. Kontrollera att rollen är aktuell innan du föreslår en kortlista; privat ATS-åtkomst kräver ditt konto.",
+              "apps": [
+                {
+                  "name": "Greenhouse",
+                  "image": "/assets/domain-integrations/greenhouse.svg"
+                },
+                {
+                  "name": "Ashby",
+                  "image": "/assets/domain-integrations/ashby.png"
+                },
+                {
+                  "name": "BambooHR",
+                  "image": "/assets/domain-integrations/bamboohr.png"
+                },
+                {
+                  "name": "Workable",
+                  "image": "/assets/connector-apps/workable.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Förklara möjlig passform.",
+          "body": "Wren granskar godkänd kontext. Dove dokumenterar introduktionskriterier. En person granskar förslaget; inga känsliga egenskaper härleds och inga rekryteringsbeslut automatiseras.",
+          "icon": "users",
+          "agents": [
+            {
+              "name": "Wren",
+              "image": "/assets/studio-agents/birds/wren.webp",
+              "task": "Förklara möjlig matchning med godkända Apollo-, Clay- eller LinkedIn-belägg. Låt en människa granska luckor. Härled inga känsliga drag; fatta inga anställningsbeslut.",
+              "apps": [
+                {
+                  "name": "Apollo",
+                  "image": "/assets/connector-apps/apollo.svg"
+                },
+                {
+                  "name": "Clay",
+                  "image": "/assets/connector-apps/clay_mcp.svg"
+                },
+                {
+                  "name": "LinkedIn",
+                  "image": "/assets/domain-integrations/linkedin.png"
+                }
+              ]
+            },
+            {
+              "name": "Dove",
+              "image": "/assets/studio-agents/birds/dove.webp",
+              "task": "Enas om introduktionskriterier och förklara en matchning. Dela identiteter, kontaktuppgifter eller Calendly-överlämning endast med nödvändigt samtycke och mänskligt godkännande.",
+              "apps": [
+                {
+                  "name": "Calendly",
+                  "image": "/assets/connector-apps/calendly.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Granska utkastet.",
+          "body": "Quill skriver matchningssammanfattning och meddelande. En person granskar påståenden, mottagare och formulering. Utkast skickas aldrig.",
+          "icon": "chat",
+          "agents": [
+            {
+              "name": "Quill",
+              "image": "/assets/studio-agents/birds/quill.webp",
+              "task": "Skriv en matchningssammanfattning och ett Gmail- eller Outlook-meddelande. Utkast skickas inte. En person godkänner påståenden, mottagare och formulering före sändning.",
+              "apps": [
+                {
+                  "name": "Gmail",
+                  "image": "/assets/domain-integrations/gmail.svg"
+                },
+                {
+                  "name": "Outlook",
+                  "image": "/assets/connector-apps/outlook.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Godkänn introduktionen.",
+          "body": "Swift förbereder den valda överlämningen. Dove tydliggör samtyckesgränser. Att skicka, dela identiteter eller bekräfta en bokning kräver lämpligt mänskligt godkännande.",
+          "icon": "shield-check",
+          "agents": [
+            {
+              "name": "Swift",
+              "image": "/assets/studio-agents/birds/swift.webp",
+              "task": "Förbered ett meddelande eller en Calendly-överlämning i valt konto. Mänskligt godkännande krävs före sändning eller delning. Föreslagna tider är inga bokningar.",
+              "apps": [
+                {
+                  "name": "Gmail",
+                  "image": "/assets/domain-integrations/gmail.svg"
+                },
+                {
+                  "name": "Outlook",
+                  "image": "/assets/connector-apps/outlook.svg"
+                },
+                {
+                  "name": "Calendly",
+                  "image": "/assets/connector-apps/calendly.svg"
+                }
+              ]
+            },
+            {
+              "name": "Dove",
+              "image": "/assets/studio-agents/birds/dove.webp",
+              "task": "Enas om introduktionskriterier och förklara en matchning. Dela identiteter, kontaktuppgifter eller Calendly-överlämning endast med nödvändigt samtycke och mänskligt godkännande.",
+              "apps": [
+                {
+                  "name": "Calendly",
+                  "image": "/assets/connector-apps/calendly.svg"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   },
   "translationIndex": [
@@ -7658,7 +7997,7 @@
         "roiCalculator",
         "heading"
       ],
-      "sourceHash": "f605f95a678fe3249ebf6201cbc21b86ea72d7f4bc395cab6e017b8b91a674d6"
+      "sourceHash": "c63420eca3f95b8917c99f3a5cf72f000ab237bc6c658765b2176ebdd7b311be"
     },
     {
       "path": [
@@ -7666,7 +8005,7 @@
         "roiCalculator",
         "subheading"
       ],
-      "sourceHash": "7e0335f15435324d6c9561bc41d72ac01fac940e282a3812a2a08f88ca4dd0d8"
+      "sourceHash": "b3ed131f5cdd0787424fdad3bc83b2714e1be396e33bfd80474ecb87f247c78b"
     },
     {
       "path": [
@@ -7674,7 +8013,43 @@
         "roiCalculator",
         "disclaimer"
       ],
-      "sourceHash": "28bd6e46023484d9a6b075ba5e7539842d6a2e920782ed0979f21366d56ae02f"
+      "sourceHash": "f1fb09fc1f4704807e2f2744c77be3aa5e85410187a88017ae3163f2a70516e8"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "native"
+      ],
+      "sourceHash": "cd2604270cd9656f4abdccbee7bf11038b88a1ae5a8657f9933a807fdcdff8bf"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "loading"
+      ],
+      "sourceHash": "efc980d9dce429c644a6dce658df91cdacbff328ea38504d8ce80bfe9b76b32d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "unavailable"
+      ],
+      "sourceHash": "b01a152edb76137a0a16fe29cc942fa282d98fbdc4123b830397f9fde7f85095"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "converted"
+      ],
+      "sourceHash": "450c38574200c1402496596e9f8177d31fd0e64cf58d9468c350eb3ba2c60d10"
     },
     {
       "path": [
@@ -7693,6 +8068,15 @@
         "breakdown"
       ],
       "sourceHash": "895373aa73d1d5e90f508f353e090c0f393107e6048b39988897eb9bfbbe1bb1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "costCopy",
+        "perUnit"
+      ],
+      "sourceHash": "33a7392ed7a854ce80cfe00cf67970a5e6cf1ee5b928d58568c72903f5def993"
     },
     {
       "path": [
@@ -10223,7 +10607,800 @@
         "ctaLabel"
       ],
       "sourceHash": "6e5fe4ca7c07142fa81eef400c342dea7f8ba0422aa331c3880e6604db8d52a7"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "kicker"
+      ],
+      "sourceHash": "ef4c984f2f63ae6765e2d444884f364ebfed34b4a28d0ba7c470727ecbd2fc51"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "heading"
+      ],
+      "sourceHash": "0295a67c439b40554dc51173a3e9aefc1b4dc0744ee84ea02781d0c9d0c2dbb3"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "body"
+      ],
+      "sourceHash": "3f3f455c3e3ab03fa742635a96a293041781b3e921a445ebfb59cadc4c460775"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        0
+      ],
+      "sourceHash": "99a2ee8f43b4a0b37b97dc402e0d45a5e30148cb99b9bd37fd8637b2e7673149"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        1
+      ],
+      "sourceHash": "a1b8062f89e127ac1f2b1475d80c5be5e017eede2f9d70a9dac650604f907939"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        2
+      ],
+      "sourceHash": "0863687ffff34dfa86fcd7273d4ed04b695e674aa96ceb2e6118348edc0de99c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        3
+      ],
+      "sourceHash": "564c96b8f0a08e94f1bf0aaea66839adcc5110319445421582d348bee4192f70"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        4
+      ],
+      "sourceHash": "e94ac27abf454668ccb7e03dfd11ee48296ed3916b4fae35eccd50b8b30259b2"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        5
+      ],
+      "sourceHash": "93741c5ace6be7e181e12c806ad3cc0a7386aa5c1c4316eda13a3582aa78497d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        6
+      ],
+      "sourceHash": "9901738611bdab3cc05c24a67d5e1e93e7028e5c1f65355e9d80a9386c5e2820"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "alt"
+      ],
+      "sourceHash": "97877bbd7d3d7db339676a556b0aa1d0dea3429a996e95c7e21d7b3acd29be47"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "title"
+      ],
+      "sourceHash": "97877bbd7d3d7db339676a556b0aa1d0dea3429a996e95c7e21d7b3acd29be47"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "body"
+      ],
+      "sourceHash": "12412fcc2b6889bc3f578285181806a7d298e760c96871b48d886ce6c26e05f7"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "alt"
+      ],
+      "sourceHash": "33bd01878453075d455c33907f5e4e7ecedae162bd675ec24eadc53966c18aaf"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "title"
+      ],
+      "sourceHash": "33bd01878453075d455c33907f5e4e7ecedae162bd675ec24eadc53966c18aaf"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "body"
+      ],
+      "sourceHash": "0759b5429df42217ba14e4f24762817fb52c35c40a5fcdbb8f8dbde37f608308"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "alt"
+      ],
+      "sourceHash": "9fdb9e5d59219baa73f1e140ee496714c238f94996e44ce721eea85d66a3a84a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "title"
+      ],
+      "sourceHash": "9fdb9e5d59219baa73f1e140ee496714c238f94996e44ce721eea85d66a3a84a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "body"
+      ],
+      "sourceHash": "687e67cce442b1549142b8e6b81428787f6ff4ca1218cfbcead8c1991a506e42"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "alt"
+      ],
+      "sourceHash": "57d8c9fcf043e10c947fd053f216bfb06a6afb231f64495b218c34cc4486a8f1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "title"
+      ],
+      "sourceHash": "57d8c9fcf043e10c947fd053f216bfb06a6afb231f64495b218c34cc4486a8f1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "body"
+      ],
+      "sourceHash": "ba2abb7d815087afc728c12a787644c5ac1b136c1819d5070efd180e788f1ac0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "alt"
+      ],
+      "sourceHash": "6f6a35b17376a013c28274b46ea0efdc3b753940959bda5ce39b980ae70feb67"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "title"
+      ],
+      "sourceHash": "6f6a35b17376a013c28274b46ea0efdc3b753940959bda5ce39b980ae70feb67"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "body"
+      ],
+      "sourceHash": "e5bd507262a556e4de5ab568e63d4a84a7b80fd5dec721b19790ebe8e271c1e6"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        5,
+        "alt"
+      ],
+      "sourceHash": "bab6320b16389e16ae90a287ef9a865e017d9f1e68cbdb6dce94acfa916a9267"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        5,
+        "title"
+      ],
+      "sourceHash": "bab6320b16389e16ae90a287ef9a865e017d9f1e68cbdb6dce94acfa916a9267"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        5,
+        "body"
+      ],
+      "sourceHash": "e437fb19b9754eb7c867a71c7f6584b0c53d75991009ee64560cf39b4bd1c9e1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "kicker"
+      ],
+      "sourceHash": "2babb43f5791884696b7857e3cb99e78f4edbc69a70cf01fba0b1d459033b691"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "heading"
+      ],
+      "sourceHash": "fd7e653281f6f8754c817ff92bf7cb4829c71d9b884b76ca6ac1cc0b2e708c23"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "body"
+      ],
+      "sourceHash": "227e8d4b0e214c634a35dbb58915c5660decb09c48ae04cc4fd16a9ec2d10660"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "agentsLabel"
+      ],
+      "sourceHash": "1c96910684d81134ba577379520d4686a51b7006d7e7c5cbb0fd5743da3170ec"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "applicationsLabel"
+      ],
+      "sourceHash": "6ac9a69f50a3bb969db578d5874f076ca7de6111f4b7972bf1f2561d4f765d4e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "title"
+      ],
+      "sourceHash": "02087d8aac62b21e3443768acefb070888fbf9273935984afaf053e2ba16b06d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "body"
+      ],
+      "sourceHash": "2f4758712224e8cad376697c2e8903068d3c9192da69981c1144f0d717024655"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "8a1db462be7537747b0f0b48edd1ca94fc9d079a08308fc7eb73959990c9f63a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "12412fcc2b6889bc3f578285181806a7d298e760c96871b48d886ce6c26e05f7"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "9e2fea6e3b9a5ac5c5e7a6403550f3bcbb9fe336c1aa5147ec7877dcc2d40e35"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "dd84425b72da12c6c828339ce814342daceac705b50d42e377e1acebf8f2320b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "apps",
+        2,
+        "name"
+      ],
+      "sourceHash": "7f6369c6738dd23a16f5b1d6e724fcb7b2609e49481baa13a95b764e687550ca"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "name"
+      ],
+      "sourceHash": "5ada766f6da1f6b8daf75f4b372db6315bab1321ecb6aa7fec32b1ad98ab5d93"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "task"
+      ],
+      "sourceHash": "0759b5429df42217ba14e4f24762817fb52c35c40a5fcdbb8f8dbde37f608308"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "d5150bb6c5de17cbd7ec80ac70f0938c5e4bcc1820aee57694a8786ce7065fec"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "0a1c8fde28ed94e1eefa22f68d048df3f6241db980a50cf904c634f6a1c841e3"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        2,
+        "name"
+      ],
+      "sourceHash": "60fb8c468fbae3f81a5365b69e9771a6716adf7d771abcf4098215053897f886"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        3,
+        "name"
+      ],
+      "sourceHash": "92d3da386db87472d2ba1d72c18a27787c1b4897a2bf20519d2516bf392ba650"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "title"
+      ],
+      "sourceHash": "c21089bc778f36080fde455b517f441bd473b775c894d04fbf4e398508faec1d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "body"
+      ],
+      "sourceHash": "537d0f62a0d8b5eec98d024b4fe75711bcad1c1b4407af54da6cfc12ae81201b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "c4dffe13abf13a47014ab17f9097d9b8680715e65e13557af28b5f8527963a55"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "687e67cce442b1549142b8e6b81428787f6ff4ca1218cfbcead8c1991a506e42"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "5cd51939cf68c432557f497537dc9636ce6fc6e9a515db81ebaea064d5f4eb10"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "05947b7bdbad0f301c8086a325985c41961fa6c762799f8659f64740683736de"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "apps",
+        2,
+        "name"
+      ],
+      "sourceHash": "dd84425b72da12c6c828339ce814342daceac705b50d42e377e1acebf8f2320b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        1,
+        "name"
+      ],
+      "sourceHash": "1c6671e36bf469bdd191ceddb47b9194d4697264040737259975a23eb88316fb"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        1,
+        "task"
+      ],
+      "sourceHash": "e437fb19b9754eb7c867a71c7f6584b0c53d75991009ee64560cf39b4bd1c9e1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        1,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "f7b8dd5ece8815a6c0ba49f6f568eae92cfb752307d531496633e22277321be1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "title"
+      ],
+      "sourceHash": "ea7ee4a2a4b104b9385aab9ca777bb5c792c2c8ca73f3ff095df2f2734e5e947"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "body"
+      ],
+      "sourceHash": "7bd7164ed0ee8ad7c97923aa3cd44cfb050367a88073cbaf9e9d01ca124414fa"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "8ead7a2567d2a4b1bb9179b4c5a2e6d5c0f79797880d173b1a4aa0433e97ee9a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "ba2abb7d815087afc728c12a787644c5ac1b136c1819d5070efd180e788f1ac0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "d19a15c70437ed6ea0e4bd1bce2cb335edaf30e47c44bb1b195937dda84ce65f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "709be924400857c9537a1f1377b05e038633bc91e391591dfef5a32c0bb1dada"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "title"
+      ],
+      "sourceHash": "c39b524fc6d0d785113f9beb894acc2cbd42d4e9e01ac7fbd2dd69754a821e45"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "body"
+      ],
+      "sourceHash": "27a153d758e2c73181c41ae1bea36e4b63a6f1f59934df1a635432b02fa819a0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "ae8ed2743925477eafad0dfdb0d0832702634da4dc6ec1aefa4f3a61953e93f0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "e5bd507262a556e4de5ab568e63d4a84a7b80fd5dec721b19790ebe8e271c1e6"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "d19a15c70437ed6ea0e4bd1bce2cb335edaf30e47c44bb1b195937dda84ce65f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "709be924400857c9537a1f1377b05e038633bc91e391591dfef5a32c0bb1dada"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "apps",
+        2,
+        "name"
+      ],
+      "sourceHash": "f7b8dd5ece8815a6c0ba49f6f568eae92cfb752307d531496633e22277321be1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        1,
+        "name"
+      ],
+      "sourceHash": "1c6671e36bf469bdd191ceddb47b9194d4697264040737259975a23eb88316fb"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        1,
+        "task"
+      ],
+      "sourceHash": "e437fb19b9754eb7c867a71c7f6584b0c53d75991009ee64560cf39b4bd1c9e1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        1,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "f7b8dd5ece8815a6c0ba49f6f568eae92cfb752307d531496633e22277321be1"
     }
   ],
-  "generatedAt": "2026-10-13T14:20:18.677Z"
+  "generatedAt": "2026-12-11T11:13:58.953Z"
 }

@@ -2,13 +2,8 @@
   "schemaVersion": 2,
   "language": "nl",
   "regionKey": null,
-  "sourceRevision": "270d58b5aea29715eac06d27854b4f70f5f8b00569cff10d890c3411010a5157",
+  "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
   "landingPage": {
-    "capabilityPreview": {
-      "enabled": true,
-      "commandId": "lead",
-      "presentation": "journey"
-    },
     "design": {
       "variant": "recruiting-operations",
       "defaultThemeMode": "light",
@@ -44,20 +39,20 @@
     "heroCharacterImage": "https://raw.githubusercontent.com/vipin-go/lina-landing-page/main/assets/media/lina-mascot.png",
     "headline": "Recruitmentmotor die nooit slaapt",
     "subheadline": "Verander openbare wervingssignalen in functie-specifieke leads en goedkeuringsklare outreach, voordat iedereen de kans ziet.",
-    "ctaLabel": "Maak kennis met Lina",
+    "ctaLabel": "Ontmoet Lina",
     "recruitingOperations": {
       "profileContent": [
         {
           "profileModeId": "job-seeker",
           "content": {
             "hero": {
-              "eyebrow": "Banenmatchmaker",
+              "eyebrow": "Matchmaker voor banen",
               "heading": "Vind de functie bij een bedrijf dat",
               "emphasizedWords": [
                 "Past",
-                "Jij"
+                "Bij jou"
               ],
-              "subtitle": "Kies een recent gefinancierd bedrijf, kijk wie concurrenten voor die functie hebben aangenomen en neem contact op met het bedrijf met beoordeelde outreach. Bureaus kunnen een kandidaat vertegenwoordigen zonder een derde profiel.",
+              "subtitle": "Kies een recent gefinancierd bedrijf, kijk wie concurrenten voor die functie hebben aangenomen en neem contact op met beoordeelde outreach. Bureaus kunnen een kandidaat vertegenwoordigen zonder een derde profiel.",
               "primaryCtaLabel": "Vind mijn volgende bedrijf",
               "voiceCtaLabel": "Praat met Lina",
               "statusLabel": "Online · kandidaten matchen met bedrijven",
@@ -70,15 +65,15 @@
                 {
                   "kind": "role",
                   "title": "Relevante functies gevonden",
-                  "detail": "Carrièrespagina's · live"
+                  "detail": "Carrièrepagina's · live"
                 },
                 {
                   "kind": "status",
-                  "title": "Passendheid beoordeling klaar",
+                  "title": "Passingsbeoordeling klaar",
                   "detail": "Wachten op uw beoordeling"
                 }
               ],
-              "heroLeadOpeningReply": "Deel een openbare financieringsaankondiging, bedrijfspagina, carrièrespagina, vacature-URL of eigen CV. Ik vind en leg de sterkste bedrijfs- en functiecombinaties voor dit kandidaatprofiel uit.",
+              "heroLeadOpeningReply": "Deel een openbare financieringsaankondiging, bedrijfspagina, carrièrepagina, vacature-URL of eigen CV. Ik vind en leg de sterkste bedrijfs- en functiecombinaties voor dit kandidaatprofiel uit.",
               "editionLabel": "Vacatures",
               "secondaryEditionLabel": "Kandidaten"
             },
@@ -91,17 +86,17 @@
                 {
                   "visualKind": "signals",
                   "title": "Zie wie er echt aanneemt",
-                  "body": "Financieringsnieuws, carrièrespagina's en openbare vacaturebanken onthullen bedrijven met huidige, door bronnen ondersteunde vraag."
+                  "body": "Financieringsnieuws, carrièrepagina's en openbare vacaturebanken onthullen bedrijven met huidige, door bronnen ondersteunde vraag."
                 },
                 {
                   "visualKind": "roles",
                   "title": "Match de juiste functies",
-                  "body": "Lina vergelijkt functievereisten met het kandidaatprofiel en legt bewezen sterke punten, hiaten en betrouwbaarheid uit."
+                  "body": "Lina vergelijkt functievereisten met het kandidaatprofiel en legt bewezen sterke punten, hiaten en vertrouwen uit."
                 },
                 {
                   "visualKind": "integrations",
-                  "title": "Breng uw eigen CV mee",
-                  "body": "Gebruik een eigen CV of professioneel profiel om waarheidsgetrouw, functie-op-maat gemaakt materiaal te creëren zonder iemand anders te kopiëren."
+                  "title": "Neem uw eigen CV mee",
+                  "body": "Gebruik een eigen CV of professioneel profiel om waarheidsgetrouw, op de functie afgestemd materiaal te maken zonder iemand anders te kopiëren."
                 },
                 {
                   "visualKind": "approval",
@@ -116,9 +111,9 @@
                 "Kies het bedrijf.",
                 "Bereik het met bewijs."
               ],
-              "body": "Kies een gefinancierd bedrijf, bevestig de functie, bestudeer concurrentenwervingen als benchmarkbewijs, stuur vervolgens beoordeelde outreach naar het doelbedrijf.",
+              "body": "Kies een gefinancierd bedrijf, bevestig de functie, bestudeer concurrentie-aanwervingen als benchmarkbewijs, stuur vervolgens beoordeelde outreach naar het doelbedrijf.",
               "ctaLabel": "Ontdek de kandidaatreis",
-              "monitoringLabel": "Bedrijven en functies matchen",
+              "monitoringLabel": "Matching bedrijven en functies",
               "activity": [
                 {
                   "tone": "blue",
@@ -134,7 +129,7 @@
                 },
                 {
                   "tone": "amber",
-                  "title": "Kandidaatgeschiktheid beoordeeld",
+                  "title": "Kandidaat-fit beoordeeld",
                   "detail": "Sterke punten, hiaten en dekking",
                   "time": "3m"
                 },
@@ -147,78 +142,78 @@
               ]
             },
             "comparison": {
-              "kicker": "Sollicitatiejacht → op bewijs gebaseerde matching",
+              "kicker": "Vacaturejacht → bewijsgestuurde matching",
               "headingLines": [
                 "Stop met raden waar u moet solliciteren.",
-                "Begin met geverifieerde geschiktheid."
+                "Begin met geverifieerde fit."
               ],
               "manual": {
-                "label": "Handmatige kandidaatzoektocht",
+                "label": "Handmatige kandidaatzoekopdracht",
                 "duration": "8+",
                 "durationUnit": "Uren",
                 "steps": [
                   {
-                    "title": "Bedrijfsnieuws bekijken",
+                    "title": "Bekijk bedrijfnieuws",
                     "body": "Zoek naar financierings- en wervingssignalen in openbare bronnen."
                   },
                   {
-                    "title": "Elke carrièrespagina openen",
+                    "title": "Open elke carrièrepagina",
                     "body": "Controleer of relevante functies actueel en legitiem zijn."
                   },
                   {
-                    "title": "De vereisten interpreteren",
-                    "body": "Bedenk welk bewijs in uw achtergrond daadwerkelijk overeenkomt met de functie."
+                    "title": "Interpreteer de vereisten",
+                    "body": "Bepaal welk bewijs in uw achtergrond daadwerkelijk overeenkomt met de functie."
                   },
                   {
                     "title": "Herschrijf uw materiaal",
-                    "body": "Maak een waarheidsgetrouw CV en bericht op maat zonder ervaring te overdrijven."
+                    "body": "Pas een waarheidsgetrouw CV en bericht aan zonder ervaring te overdrijven."
                   },
                   {
-                    "title": "Elke kans bijhouden",
-                    "body": "Onthoud bronnen, geschiktheidsgaten, concepten en opvolgstatus."
+                    "title": "Houd elke kans bij",
+                    "body": "Onthoud bronnen, passingshiaten, concepten en opvolgstatus."
                   }
                 ]
               },
               "persona": {
-                "label": "Lina kandidaatreis",
+                "label": "Lina kandidaat-reis",
                 "duration": "3",
                 "durationUnit": "Minuten",
                 "steps": [
                   {
-                    "title": "Eén openbaar signaal delen",
-                    "body": "Begin met een bedrijf, carrièrespagina, vacature-URL of bronnenlijst."
+                    "title": "Deel één openbaar signaal",
+                    "body": "Start vanaf een bedrijf, carrièrepagina, vacature-URL of bronnenlijst."
                   },
                   {
-                    "title": "Lina verifieert de live vraag",
+                    "title": "Lina verifieert live vraag",
                     "body": "Huidige functies en hun bronbewijs worden gecontroleerd."
                   },
                   {
-                    "title": "Geschiktheid en hiaten beoordelen",
-                    "body": "Bekijk transparante bewijsdekking voordat u een functie kiest."
+                    "title": "Beoordeel fit en hiaten",
+                    "body": "Zie transparant bewijsdekking voordat u een functie kiest."
                   },
                   {
                     "title": "Keur de volgende stap goed",
-                    "body": "Herzie of keur het waarheidsgetrouwe CV en concept van de introductie goed."
+                    "body": "Herzie of keur het waarheidsgetrouwe CV en conceptintroductie goed."
                   }
                 ]
               },
               "approvalTitle": "De kandidaat behoudt de controle",
-              "approvalBody": "Er wordt geen sollicitatie of bericht automatisch verzonden."
+              "approvalBody": "Geen enkele sollicitatie of bericht wordt automatisch ingediend."
             },
             "leads": {
-              "kicker": "Kandidaten-opportunitybord",
+              "kicker": "Kandidaatkansenbord",
               "headingLines": [
                 "Bedrijven met echte signalen.",
-                "Functies met verklaarbare match."
+                "Functies met uitlegbare fit."
               ],
-              "body": "Bekijk samen het bedrijf, het openbare signaal, de live functie en de huidige matchstatus. Bureaus kunnen dezelfde reis herhalen voor elke vertegenwoordigde kandidaat.",
+              "body": "Bekijk samen het bedrijf, publieke signaal, live functie en huidige fit-status. Bureaus kunnen dezelfde cyclus herhalen voor elke vertegenwoordigde kandidaat.",
               "boardTitle": "Bedrijfsmatch",
               "liveLabel": "Onderbouwd",
               "columns": [
                 "Bedrijf",
                 "Wervingssignaal",
                 "Openstaande functie",
-                "Matchstatus"
+                "Fit-status"
               ],
               "rows": [
                 {
@@ -233,7 +228,7 @@
                   "signal": "Carrièrepagina",
                   "role": "Product Lead",
                   "status": "draft-ready",
-                  "statusLabel": "Geschiktheid beoordeeld"
+                  "statusLabel": "Fit beoordeeld"
                 },
                 {
                   "company": "Arcfield",
@@ -251,24 +246,24 @@
                 }
               ],
               "commandTrigger": "/lead",
-              "inputPlaceholder": "Plak een URL van een openbaar bedrijf, carrièrepagina, vacature of wervingssignaal",
-              "submitLabel": "Vind bedrijfsmatch",
-              "invalidUrlCopy": "Gebruik een openbare http(s) link van een bedrijf, carrièrepagina, vacature of signaal die Lina kan verifiëren.",
-              "loginNotice": "Meld u aan om deze Kandidatenreis met uw privéprofiel voort te zetten."
+              "inputPlaceholder": "Plak een URL van een publiek bedrijf, carrièrepagina, vacature of wervingssignaal",
+              "submitLabel": "Bedrijfsmatch vinden",
+              "invalidUrlCopy": "Gebruik een publieke http(s) link van een bedrijf, carrièrepagina, vacature of signaal die Lina kan verifiëren.",
+              "loginNotice": "Meld u aan om deze kandidaatreis voort te zetten met uw privéprofiel."
             },
             "pillars": {
-              "kicker": "Gebouwd rond de Kandidaat",
+              "kicker": "Gebouwd rond de kandidaat",
               "heading": "Wat een nuttige bedrijfsmatch maakt",
               "items": [
                 {
                   "icon": "search",
-                  "title": "Ondersteund door signalen",
+                  "title": "Signaal-onderbouwd",
                   "body": "Begint met bewijs dat een bedrijf en functie echt actief zijn."
                 },
                 {
                   "icon": "star",
-                  "title": "Match verklaard",
-                  "body": "Toont sterke punten, hiaten, onbekenden en bewijsdekking afzonderlijk."
+                  "title": "Fit-verklaard",
+                  "body": "Toont sterktes, hiaten, onbekenden en bewijsdekking afzonderlijk."
                 },
                 {
                   "icon": "shield-check",
@@ -278,63 +273,63 @@
                 {
                   "icon": "users",
                   "title": "Klaar voor bureaus",
-                  "body": "Wervingsbureaus kunnen meerdere kandidaten vertegenwoordigen en beoordelen via de Kandidatenmodus."
+                  "body": "Wervingsbureaus kunnen meerdere kandidaten vertegenwoordigen en beoordelen via de kandidaatmodus."
                 },
                 {
                   "icon": "sparkles",
                   "title": "Eerst beoordelen",
-                  "body": "Houdt elk opgeslagen concept en elke verzonden actie onder menselijke controle."
+                  "body": "Houdt elk opgeslagen concept en verzonden actie onder menselijke controle."
                 }
               ]
             },
             "principles": {
               "kicker": "Kandidaatveiligheid en bewijs",
-              "heading": "Match op professioneel bewijs, nooit op beschermde kenmerken.",
-              "body": "Lina houdt kandidaatmatching gegrond in relevant werkbewijs en openbare functievereisten.",
+              "heading": "Match op professioneel bewijs, nooit beschermde kenmerken.",
+              "body": "Lina houdt kandidaatmatching gegrond in relevant werkbewijs en publieke functievereisten.",
               "items": [
                 {
                   "title": "Alleen professioneel bewijs",
-                  "body": "Beschermde of gevoelige kenmerken komen nooit voor in ontdekking, scoring of aanbevelingen.",
+                  "body": "Beschermde of gevoelige kenmerken komen nooit in ontdekking, scoring of aanbevelingen.",
                   "number": "01",
                   "icon": "lock"
                 },
                 {
                   "title": "Vertrouwen is zichtbaar",
-                  "body": "Sparser bewijs wordt als voorlopig gemarkeerd in plaats van als zekerheid gepresenteerd.",
+                  "body": "Sporadisch bewijs wordt als voorlopig gemarkeerd in plaats van als zekerheid gepresenteerd.",
                   "number": "02",
                   "icon": "search"
                 },
                 {
                   "title": "Geen automatische sollicitaties",
-                  "body": "Lina bereidt beoordeeld materiaal voor en vult of verzendt nooit een sollicitatie.",
+                  "body": "Lina bereidt beoordeeld materiaal voor en vult of dient nooit een vacature in.",
                   "number": "03",
                   "icon": "check"
                 }
               ]
             },
             "faq": {
-              "kicker": "Kandidaatvragen",
-              "heading": "Vacaturevragen",
-              "body": "Openbare signalen, privéprofielbewijs en een goedkeuringsgerichte volgende stap.",
+              "kicker": "Vragen van kandidaten",
+              "heading": "Vragen over vacatures",
+              "body": "Publieke signalen, privéprofielbewijs en een goedkeuringsgerichte volgende stap.",
               "items": [
                 {
                   "question": "Is dit mijn profiel of een bureaubriefing?",
-                  "answer": "Geef aan of dit uw eigen kandidatenprofiel is of dat een bureau een kandidaat vertegenwoordigt. Dit is een representatievraag, geen derde Lina-profiel."
+                  "answer": "Geef aan of dit uw eigen kandidaatprofiel is of dat u een kandidaat vertegenwoordigt. Dit is een representatievraag, geen derde Lina-profiel."
                 },
                 {
-                  "question": "Kopieert Lina iemands CV?",
-                  "answer": "Nee. Concurrentie-aanwervingen zijn openbaar benchmarkbewijs. Lina kopieert niet het CV van een ander, leidt geen privécontacten af of solliciteert automatisch."
+                  "question": "Kopieert Lina iemands cv?",
+                  "answer": "Nee. Concurrentie-aanwervingen zijn publiek benchmarkbewijs. Lina kopieert geen cv's van anderen, leidt geen privécontacten af of solliciteert automatisch."
                 },
                 {
-                  "question": "Wanneer kan ik worden voorgesteld aan een bedrijf?",
+                  "question": "Wanneer kan ik bij een bedrijf worden geïntroduceerd?",
                   "answer": "Complete Jobs onboarding and opt in as searchable. Then /match proposes one registered company at a time. Contact is shared only after both sides opt in."
                 },
                 {
-                  "question": "Wat gebruikt de feed voor gefinancierde bedrijven?",
-                  "answer": "Openbare financieringsaankondigingen, officiële bedrijfspagina's en wervingssignalen. Lina schraapt geen profielen achter een login."
+                  "question": "Wat gebruikt de feed van gefinancierde bedrijven?",
+                  "answer": "Publieke financieringsaankondigingen, officiële bedrijfspagina's en wervingssignalen. Lina schraapt geen profielen achter login-poorten."
                 },
                 {
-                  "question": "Wordt de outreach automatisch verzonden?",
+                  "question": "Wordt outreach automatisch verzonden?",
                   "answer": "Nee. U beoordeelt het concept, meldt u aan en geeft expliciete goedkeuring voordat iets als concept wordt opgeslagen of verzonden."
                 }
               ]
@@ -345,15 +340,15 @@
                 "Kies het bedrijf.",
                 "Verzenden alleen met goedkeuring."
               ],
-              "body": "Verander een openbaar financieringssignaal in een functie, concurrentiecontext en outreach die u beheert.",
-              "ctaLabel": "Start Kandidatenmodus",
+              "body": "Verander een publiek financieringssignaal in een functie, concurrentiecontext en outreach die u beheert.",
+              "ctaLabel": "Start kandidaatmodus",
               "voiceCtaLabel": "Praat met Lina"
             },
             "footer": {
-              "tagline": "Onderbouwde bedrijfsmatching voor kandidaten en de bureaus die hen vertegenwoordigen.",
+              "tagline": "Onderbouwd bedrijf matchen voor kandidaten en de bureaus die hen vertegenwoordigen.",
               "links": [
                 {
-                  "label": "Kandidatenreis",
+                  "label": "Kandidaatreis",
                   "target": "workflow"
                 },
                 {
@@ -361,38 +356,38 @@
                   "target": "why-lina"
                 },
                 {
-                  "label": "Kandidaat FAQ",
+                  "label": "Veelgestelde vragen kandidaat",
                   "target": "faq"
                 }
               ],
               "copyright": "© 2026 Lina. Kandidaatmatching met bewijs en menselijke goedkeuring."
             },
             "process": {
-              "kicker": "Hoe Vacatures werkt",
+              "kicker": "Hoe Jobs werkt",
               "heading": "Van de gewenste functie tot één introductie",
-              "body": "Eén gesprek, een korte lijst, dan een enkele introductie.",
+              "body": "Eén gesprek, een korte lijst, dan één introductie.",
               "steps": [
                 {
                   "number": "01",
                   "image": "/landing-pages/lina/lina-how-jobs-feed.png",
-                  "alt": "Een werkzoekende die Lina vertelt welke functie hij/zij wil",
+                  "alt": "Een werkzoekende die Lina vertelt welke functie hij wil",
                   "title": "Vertel Lina de functie",
-                  "body": "Ga met Lina zitten en beschrijf het werk dat je wilt. Ze begint vanuit dat gesprek, niet vanaf een vacaturebank."
+                  "body": "Ga bij Lina zitten en beschrijf het werk dat je wilt. Zij begint vanuit dat gesprek, niet een vacaturebank."
                 },
                 {
                   "number": "02",
                   "image": "/landing-pages/lina/lina-how-jobs-role.png",
-                  "alt": "Lina en een werkzoekende die drie bedrijven vergelijken",
-                  "title": "Ze stelt bedrijven op een rij",
-                  "body": "Lina legt een paar openbare bedrijven op tafel zodat je samen het veld kunt bekijken."
+                  "alt": "Lina en een werkzoekende vergelijken drie bedrijven",
+                  "title": "Ze stelt bedrijven voor",
+                  "body": "Lina legt een paar publieke bedrijven op tafel zodat je het veld samen kunt zien."
                 },
                 {
                   "number": "03",
                   "image": "/landing-pages/lina/lina-how-jobs-competitors.png",
-                  "alt": "Lina en een werkzoekende die één bedrijf kiezen",
+                  "alt": "Lina en een werkzoekende kiezen één bedrijf",
                   "title": "Ze houdt één bedrijf over",
-                  "body": "De lijst wordt ingekrompen tot het ene bedrijf dat een introductie waard is.",
-                  "badge": "Mens keurt goed"
+                  "body": "De lijst wordt ingekort tot het ene bedrijf dat een introductie waard is.",
+                  "badge": "Menselijk goedgekeurd"
                 },
                 {
                   "number": "04",
@@ -409,26 +404,26 @@
           "profileModeId": "employer",
           "content": {
             "hero": {
-              "eyebrow": "Kandidaat-matchmaker",
-              "heading": "Vind de persoon die uw bedrijf",
+              "eyebrow": "Kandidaten matchmaker",
+              "heading": "Vind de persoon die jouw bedrijf",
               "emphasizedWords": [
                 "Zoekt",
                 "Volgende"
               ],
-              "subtitle": "Wijs naar de carrièrepagina, kijk wie concurrenten hebben aangenomen, benader die mensen of vergelijkbare mensen die openstaan voor werk. Bureaus vertegenwoordigen een cliëntbedrijf met dit profiel.",
+              "subtitle": "Wijs naar de carrièrepagina, kijk wie concurrenten hebben aangenomen, benader die mensen of vergelijkbare mensen die openstaan voor werk. Bureaus vertegenwoordigen een cliëntbedrijf in dit profiel.",
               "primaryCtaLabel": "Vind passende kandidaten",
               "voiceCtaLabel": "Praat met Lina",
               "statusLabel": "Online · bedrijven koppelen aan kandidaten",
               "signals": [
                 {
                   "kind": "news",
-                  "title": "Rolvereisten geverifieerd",
+                  "title": "Functievereisten geverifieerd",
                   "detail": "Publieke bron gecontroleerd"
                 },
                 {
                   "kind": "role",
                   "title": "Kandidaatbewijs gevonden",
-                  "detail": "Bronnen met toestemming en publieke bronnen"
+                  "detail": "Opt-in en publieke bronnen"
                 },
                 {
                   "kind": "status",
@@ -436,69 +431,69 @@
                   "detail": "Wachten op uw beoordeling"
                 }
               ],
-              "heroLeadOpeningReply": "Deel een publieke vacature-URL, de carrièrepagina van een bedrijf, of een gestructureerde rolbron. Ik zal de vereisten extraheren en verklaarbare kandidaatmatches voor dit bedrijfsprofiel vinden.",
+              "heroLeadOpeningReply": "Deel een publieke vacature-URL, carrièrepagina van een bedrijf of gestructureerde functiesource. Ik extraheer de vereisten en vind verklaarbare kandidaatmatches voor dit bedrijfsprofiel.",
               "editionLabel": "Vacatures",
               "secondaryEditionLabel": "Kandidaten"
             },
             "features": {
-              "kicker": "Bedrijf-naar-kandidaat-matching",
+              "kicker": "Bedrijf-naar-kandidaat matching",
               "heading": "Help een bedrijf een persoon te vinden",
-              "body": "Lina leest de carrièrepagina of een gefinancierde cliënt, bevestigt de in te vullen rol, en laat u concurrenten of vergelijkbare mensen kiezen die publiekelijk openstaan voor werk.",
-              "ctaLabel": "Bedrijfs-matching bekijken",
+              "body": "Lina leest de carrièrepagina of een gefinancierde cliënt, bevestigt de in te vullen functie en laat je concurrentie-aannames of vergelijkbare personen kiezen die publiekelijk openstaan voor werk.",
+              "ctaLabel": "Bekijk bedrijfsmatches",
               "items": [
                 {
                   "visualKind": "signals",
-                  "title": "Begin met een echte rol",
-                  "body": "Lina extraheert vereiste en voorkeursvereisten uit een publieke vacature- of carrièrebron."
+                  "title": "Begin met een echte functie",
+                  "body": "Lina extraheert vereiste en voorkeursvereisten uit een publieke functie- of carrièrebron."
                 },
                 {
                   "visualKind": "roles",
-                  "title": "Relevante kandidaten vinden",
-                  "body": "Doorzoek Lina-profielen met toestemming, verbonden bedrijfsgegevens en legitiem publiek professioneel bewijs."
+                  "title": "Vind relevante kandidaten",
+                  "body": "Zoek in opt-in Lina-profielen, verbonden bedrijfsgegevens en legitiem publiek professioneel bewijs."
                 },
                 {
                   "visualKind": "integrations",
                   "title": "Vergelijk bewijs eerlijk",
-                  "body": "Elke korte lijst verklaart gematchte criteria, hiaten, onbekenden, herkomst en betrouwbaarheid."
+                  "body": "Elke shortlist verklaart gematchte criteria, hiaten, onbekenden, herkomst en betrouwbaarheid."
                 },
                 {
                   "visualKind": "approval",
-                  "title": "Keur zelf het contact goed",
-                  "body": "Lina stelt concepten voor kandidaat-outreach op, maar stuurt of onthult nooit privécontactgegevens zonder toestemming."
+                  "title": "Keur outreach zelf goed",
+                  "body": "Lina stelt kandidaat-outreach op, maar stuurt of onthult nooit privécontactgegevens zonder toestemming."
                 }
               ]
             },
             "workflow": {
-              "kicker": "Rollen worden kandidaat-shortlists",
+              "kicker": "Functies worden kandidaat shortlists",
               "headingLines": [
-                "Noem de rol.",
+                "Noem de functie.",
                 "Kies de zoekopdracht."
               ],
-              "body": "Eigen bedrijf: deel de carrièrepagina. Bureau: kies eerst een gefinancierde cliënt. Bevestig vervolgens de rol, bekijk concurrenten en kies wie u wilt benaderen.",
-              "ctaLabel": "Ontdek de reis van het bedrijf",
-              "monitoringLabel": "Passende kandidaten voor de rol",
+              "body": "Eigen bedrijf: deel de carrièrepagina. Bureau: kies eerst een gefinancierde cliënt. Bevestig vervolgens de functie, bekijk concurrentie-aannames en kies wie je wilt benaderen.",
+              "ctaLabel": "Ontdek de bedrijfsreis",
+              "monitoringLabel": "Kandidaten matchen met de functie",
               "activity": [
                 {
                   "tone": "blue",
-                  "title": "Rolbron geverifieerd",
+                  "title": "Functiebron geverifieerd",
                   "detail": "Vereiste criteria geëxtraheerd",
                   "time": "now"
                 },
                 {
                   "tone": "green",
                   "title": "Kandidaatbewijs gevonden",
-                  "detail": "Privé- en publieke bronnen gecontroleerd",
+                  "detail": "Privé en publieke bronnen gecontroleerd",
                   "time": "2m"
                 },
                 {
                   "tone": "amber",
-                  "title": "Fit-ranked shortlist gebouwd",
+                  "title": "Fit-gerangschikte shortlist gebouwd",
                   "detail": "Hiaten en betrouwbaarheid inbegrepen",
                   "time": "3m"
                 },
                 {
                   "tone": "violet",
-                  "title": "Concepten voor outreach klaar",
+                  "title": "Outreach-concepten klaar",
                   "detail": "Wachten op expliciete goedkeuring",
                   "time": "4m"
                 }
@@ -508,7 +503,7 @@
               "kicker": "Sourcing ruis → verklaarbare shortlist",
               "headingLines": [
                 "Stop met blind screenen.",
-                "Begin met gesourced bewijs."
+                "Begin met gevonden bewijs."
               ],
               "manual": {
                 "label": "Handmatige bedrijfszoekopdracht",
@@ -516,82 +511,82 @@
                 "durationUnit": "Uren",
                 "steps": [
                   {
-                    "title": "Herschrijf de rolbeschrijving",
+                    "title": "Herschrijf de functiebeschrijving",
                     "body": "Scheid essentiële vereisten van voorkeuren met de hand."
                   },
                   {
                     "title": "Doorzoek gefragmenteerde bronnen",
-                    "body": "Zoek in interne gegevens en publieke professionele pagina's."
+                    "body": "Kijk in interne gegevens en publieke professionele pagina's."
                   },
                   {
                     "title": "Vergelijk elk profiel",
-                    "body": "Breng bewijs in kaart voor de rol zonder een consistente scoringsbasis."
+                    "body": "Breng bewijs in kaart voor de functie zonder een consistente scoringsbasis."
                   },
                   {
                     "title": "Bereid de shortlist voor",
-                    "body": "Vat sterke punten, hiaten en herkomst samen voor elke kandidaat."
+                    "body": "Vat sterke punten, hiaten en herkomst voor elke kandidaat samen."
                   },
                   {
-                    "title": "Stel outreach op en volg deze op",
-                    "body": "Schrijf berichten en onthoud goedkeuringen en leveringsstatus."
+                    "title": "Stel outreach op en volg",
+                    "body": "Schrijf berichten en onthoud goedkeuringen en de leveringsstatus."
                   }
                 ]
               },
               "persona": {
-                "label": "Lina reis van het bedrijf",
+                "label": "Lina bedrijfsreis",
                 "duration": "3",
                 "durationUnit": "Minuten",
                 "steps": [
                   {
-                    "title": "Deel de publieke rol",
-                    "body": "Begin met een vacature-URL, een carrièrepagina of een gestructureerde openbare bron."
+                    "title": "Deel de publieke functie",
+                    "body": "Begin met een vacature-URL, carrièrepagina of gestructureerde publieke bron."
                   },
                   {
                     "title": "Lina structureert vereisten",
-                    "body": "Must-have en voorkeurscriteria blijven gescheiden."
+                    "body": "Essentiële en gewenste criteria blijven gescheiden."
                   },
                   {
                     "title": "Beoordeel kandidaatbewijs",
                     "body": "Bekijk geschiktheidsfactoren, hiaten, herkomst en vertrouwen samen."
                   },
                   {
-                    "title": "Keur geselecteerde outreach goed",
-                    "body": "Sla de shortlist op, reviseer concepten of keur exacte berichten goed."
+                    "title": "Selectieve outreach goedkeuren",
+                    "body": "Bewaar de shortlist, reviseer concepten of keur exacte berichten goed."
                   }
                 ]
               },
-              "approvalTitle": "Het Bedrijf behoudt de controle",
+              "approvalTitle": "Het Bedrijf behoudt controle",
               "approvalBody": "Geen enkele kandidaat wordt gecontacteerd totdat een beoordeeld bericht expliciet is goedgekeurd."
             },
             "leads": {
-              "kicker": "Bedrijfskandidatenbord",
+              "kicker": "Bedrijfs-kandidatenbord",
               "headingLines": [
                 "Kandidaten met gevonden bewijs.",
                 "Geschiktheid die u kunt uitleggen."
               ],
-              "body": "Beoordeel de identiteit van de kandidaat, relevant bewijs, rolgeschiktheid en de status van de outreach samen. Bureaus kunnen dezelfde Bedrijfsreis gebruiken voor een klantrol.",
+              "body": "Beoordeel samen de identiteit van de kandidaat, relevant bewijs, functiegeschiktheid en outreach-status. Bureaus kunnen dezelfde Bedrijfsreis gebruiken voor een klantfunctie.",
               "boardTitle": "Kandidaatmatches",
               "liveLabel": "Toestemmingsbewust",
               "columns": [
                 "Kandidaat",
                 "Bewijs",
-                "Rolgeschiktheid",
+                "Functiegeschiktheid",
                 "Status"
               ],
               "rows": [
                 {
                   "company": "Kandidaat 014",
-                  "signal": "Profiel waarvoor toestemming is gegeven",
+                  "signal": "Profiel met opt-in",
                   "role": "Backend engineering",
                   "status": "new",
                   "statusLabel": "Nieuwe match"
                 },
                 {
                   "company": "Kandidaat 027",
-                  "signal": "CV in bezit",
+                  "signal": "Eigen CV",
                   "role": "Product leadership",
                   "status": "draft-ready",
-                  "statusLabel": "Geschiktheid beoordeeld"
+                  "statusLabel": "Fit beoordeeld"
                 },
                 {
                   "company": "Kandidaat 031",
@@ -609,10 +604,10 @@
                 }
               ],
               "commandTrigger": "/lead",
-              "inputPlaceholder": "Plak een URL van een openbare vacature of carrièrepagina",
+              "inputPlaceholder": "Plak een openbare vacature-URL of URL van de carrièrepagina van een bedrijf",
               "submitLabel": "Vind kandidaatmatches",
               "invalidUrlCopy": "Gebruik een openbare http(s) vacature- of carrièrepagina-link die Lina kan verifiëren.",
-              "loginNotice": "Meld u aan om deze Bedrijfsreis voort te zetten met uw privérol en kandidaatgegevens."
+              "loginNotice": "Meld u aan om deze Bedrijfsreis voort te zetten met uw privéfunctie- en kandidaatgegevens."
             },
             "pillars": {
               "kicker": "Gebouwd rond het Bedrijf",
@@ -620,8 +615,8 @@
               "items": [
                 {
                   "icon": "search",
-                  "title": "Rol-gegrond",
-                  "body": "Begint met de huidige rolcriteria in plaats van een vage talentzoektocht."
+                  "title": "Functie-gebaseerd",
+                  "body": "Begint vanuit huidige functiecriteria in plaats van een vage zoektocht naar talent."
                 },
                 {
                   "icon": "star",
@@ -636,19 +631,19 @@
                 {
                   "icon": "users",
                   "title": "Klaar voor bureaus",
-                  "body": "Wervingsbureaus kunnen kandidaten via de Bedrijfsmodus zoeken voor een benoemde klantrol."
+                  "body": "Wervingsbureaus kunnen kandidaten via de Bedrijfsmodus zoeken voor een benoemde klantfunctie."
                 },
                 {
                   "icon": "sparkles",
                   "title": "Eerst goedkeuren",
-                  "body": "Houdt het opslaan van shortlists, het reviseren van concepten en het verzenden onder menselijke controle."
+                  "body": "Houdt shortlist-saves, conceptrevisies en verzending onder menselijke controle."
                 }
               ]
             },
             "principles": {
               "kicker": "Eerlijk kandidaatbewijs",
               "heading": "Relevante criteria erin. Beschermde kenmerken eruit.",
-              "body": "Lina maakt kandidaatontdekking en geschiktheidsbeoordeling inspecteerbaar zonder gevoelige identiteit te veranderen in een rangschikking.",
+              "body": "Lina maakt kandidaatontdekking en geschiktheidsbeoordeling inspecteerbaar zonder gevoelige identiteit te veranderen in een rangschikkingssignaal.",
               "items": [
                 {
                   "title": "Alleen functie-relevante criteria",
@@ -673,11 +668,11 @@
             "faq": {
               "kicker": "Bedrijfsvragen",
               "heading": "Vragen van kandidaten",
-              "body": "Gestructureerd rolbewijs, isolatie van privégegevens en beoordeelde kandidaat-outreach.",
+              "body": "Gestructureerd functiebewijs, isolatie van privégegevens en beoordeelde kandidaat-outreach.",
               "items": [
                 {
                   "question": "Heb ik een derde bureauprofiel nodig?",
-                  "answer": "Nee. Gebruik Kandidaten voor uw eigen bedrijf of wanneer een bureau een klantbedrijf vertegenwoordigt. Vacatures zijn voor mensen die op zoek zijn naar een baan."
+                  "answer": "Nee. Gebruik Kandidaten voor uw eigen bedrijf of wanneer een bureau een klantbedrijf vertegenwoordigt. Vacatures zijn voor mensen die op zoek zijn naar een functie."
                 },
                 {
                   "question": "Wat als ik een bureau ben?",
@@ -689,29 +684,29 @@
                 },
                 {
                   "question": "Kan ik concurrenten benaderen?",
-                  "answer": "Ja, als een optionele volgende stap nadat u openbare concurrenten hebt beoordeeld. U kunt ook zoeken naar vergelijkbare mensen die publiekelijk openstaan voor werk."
+                  "answer": "Ja, als een optionele volgende stap nadat u openbare concurrenten hebt beoordeeld. U kunt ook zoeken naar vergelijkbare personen die publiekelijk openstaan voor werk."
                 },
                 {
-                  "question": "Stuurt Lina mensen een e-mail voor mij?",
-                  "answer": "Alleen nadat u het exacte bericht hebt beoordeeld en expliciete goedkeuring hebt gegeven. Contact blijft niet-gepubliceerd totdat beide partijen zich aanmelden voor een Superconnector-introductie."
+                  "question": "Mailt Lina mensen voor mij?",
+                  "answer": "Alleen nadat u het exacte bericht hebt beoordeeld en expliciete goedkeuring hebt gegeven. Contact blijft niet-gepubliceerd totdat beide partijen zich aanmelden bij een Superconnector-introductie."
                 }
               ]
             },
             "closing": {
               "kicker": "Ontmoet uw kandidaatmatches",
               "headingLines": [
-                "Noem de rol.",
+                "Noem de functie.",
                 "Kies wie u wilt benaderen."
               ],
-              "body": "Verander een live rol in concurrentiecontext en een beoordeelde volgende stap die u beheert.",
+              "body": "Verander een live functie in concurrentiecontext en een beoordeelde volgende stap die u beheert.",
               "ctaLabel": "Start Bedrijfsmodus",
               "voiceCtaLabel": "Praat met Lina"
             },
             "footer": {
-              "tagline": "Bewezen kandidaatmatching voor bedrijven en de bureaus die hen vertegenwoordigen.",
+              "tagline": "Op bewijs gebaseerde kandidaatmatching voor bedrijven en de bureaus die hen vertegenwoordigen.",
               "links": [
                 {
-                  "label": "Bedrijfstraject",
+                  "label": "Bedrijfsreis",
                   "target": "workflow"
                 },
                 {
@@ -723,41 +718,41 @@
                   "target": "faq"
                 }
               ],
-              "copyright": "© 2026 Lina. Bedrijfmatching met bewijs en menselijke goedkeuring."
+              "copyright": "© 2026 Lina. Bedrijf dat overeenkomt met bewijs en menselijke goedkeuring."
             },
             "process": {
               "kicker": "Hoe Kandidaten werkt",
-              "heading": "Van de vacature die je nodig hebt tot één introductie",
-              "body": "Eén gesprek, een korte lijst, dan een enkele introductie.",
+              "heading": "Van de vacature tot één introductie",
+              "body": "Eén gesprek, een korte lijst, dan één introductie.",
               "steps": [
                 {
                   "number": "01",
                   "image": "/landing-pages/lina/lina-how-candidates-careers.png",
-                  "alt": "Een hiring lead die Lina de vacature vertelt die ze moeten invullen",
+                  "alt": "Een leidinggevende die Lina vertelt over de vacature die ze moeten invullen",
                   "title": "Vertel Lina de vacature",
-                  "body": "Vertel Lina de functie die je moet invullen. Ze begint vanuit dat gesprek."
+                  "body": "Vertel Lina de functie die u moet invullen. Ze begint met dat gesprek."
                 },
                 {
                   "number": "02",
                   "image": "/landing-pages/lina/lina-how-candidates-role.png",
-                  "alt": "Lina en een hiring lead die drie mensen beoordelen",
-                  "title": "Ze stelt mensen op een rij",
-                  "body": "Lina stelt een paar mensen op een rij die dit werk hebben gedaan, alleen uit openbare bronnen."
+                  "alt": "Lina en een leidinggevende die drie personen beoordelen",
+                  "title": "Ze stelt personen voor",
+                  "body": "Lina stelt een paar personen voor die dit werk hebben gedaan, alleen uit openbare bronnen."
                 },
                 {
                   "number": "03",
                   "image": "/landing-pages/lina/lina-how-candidates-competitors.png",
-                  "alt": "Lina en een hiring lead die één persoon kiezen",
+                  "alt": "Lina en een leidinggevende die één persoon kiezen",
                   "title": "Ze houdt één persoon over",
-                  "body": "De lijst wordt ingekort tot de ene persoon die het waard is om te ontmoeten.",
-                  "badge": "Mens keurt goed"
+                  "body": "De lijst wordt ingekort tot de persoon die het waard is om te ontmoeten.",
+                  "badge": "Menselijk goedgekeurd"
                 },
                 {
                   "number": "04",
                   "image": "/landing-pages/lina/lina-how-candidates-choice.png",
                   "alt": "Lina introduceert een werkzoekende bij een leidinggevende",
                   "title": "Ze introduceert je",
-                  "body": "Lina staat tussen jou en die persoon. Een persoon keurt de introductie goed voordat contact wordt gedeeld."
+                  "body": "Lina staat tussen u en die persoon. Een persoon keurt de introductie goed voordat contact wordt gedeeld."
                 }
               ]
             }
@@ -772,7 +767,7 @@
             "target": "workflow"
           },
           {
-            "label": "Scenario's",
+            "label": "Gebruiksscenario's",
             "target": "use-cases"
           },
           {
@@ -784,18 +779,18 @@
             "target": "faq"
           }
         ],
-        "navCtaLabel": "Maak kennis met Lina",
+        "navCtaLabel": "Ontmoet Lina",
         "eyebrow": "24/7 AI Recruiter Agent",
-        "heading": "Recruiting Engine die",
+        "heading": "Recruitingsysteem dat",
         "emphasizedWords": [
           "Nooit",
           "Slaapt"
         ],
         "subtitle": "Verander openbare wervingssignalen in functie-specifieke leads en goedkeuringsklare outreach, voordat iedereen de kans ziet.",
-        "primaryCtaLabel": "Maak kennis met Lina",
+        "primaryCtaLabel": "Ontmoet Lina",
         "voiceCtaLabel": "Praat met Lina",
         "characterImage": "https://raw.githubusercontent.com/vipin-go/lina-landing-page/main/assets/media/lina-mascot.png",
-        "characterAlt": "Lina, AI recruiting agent",
+        "characterAlt": "Lina, AI-recruteringsagent",
         "statusLabel": "Lina is aan het werk",
         "signals": [
           {
@@ -810,8 +805,8 @@
           },
           {
             "kind": "status",
-            "title": "Outreach klaar",
-            "detail": "Wachten op goedkeuring"
+            "title": "Outreach gereed",
+            "detail": "Wacht op goedkeuring"
           }
         ],
         "editionLabel": "Vacatures",
@@ -819,29 +814,29 @@
       },
       "features": {
         "kicker": "Intelligente verbinding",
-        "heading": "Gebouwd voor recruiter snelheid en controle",
-        "body": "Lina verandert verspreide openbare signalen in een georganiseerde, eerst-goedkeurings wervingsworkflow.",
+        "heading": "Gebouwd voor recruitersnelheid en controle",
+        "body": "Lina transformeert verspreide openbare signalen in een georganiseerde, eerst-goedkeurende wervingsworkflow.",
         "ctaLabel": "Zie Lina aan het werk",
         "items": [
           {
             "visualKind": "signals",
             "title": "Openbare signalen, één plek",
-            "body": "Financieringsnieuws, vacaturebanken en carrièrepagina's worden één overzichtelijk beeld van wie aan het werven is."
+            "body": "Financieringsnieuws, vacaturesites en carrièrepagina's worden één overzichtelijk beeld van wie aan het werven is."
           },
           {
             "visualKind": "roles",
-            "title": "Functie-niveau precisie",
-            "body": "Lina benoemt live functies, waar ze die heeft gevonden, en waarom elk signaal ertoe doet voor jouw afdeling."
+            "title": "Functie-precisie",
+            "body": "Lina benoemt live functies, waar ze die vond, en waarom elk signaal ertoe doet voor uw afdeling."
           },
           {
             "visualKind": "integrations",
-            "title": "Past in je bestaande dag",
+            "title": "Past in uw bestaande dag",
             "body": "Gmail en Slack houden concepten, meldingen en goedkeuringen dicht bij de tools die recruiters al gebruiken."
           },
           {
             "visualKind": "approval",
-            "title": "Controle verlaat je nooit",
-            "body": "Elk outreachconcept blijft onverzonden totdat de recruiter het expliciet goedkeurt."
+            "title": "Controle verlaat u nooit",
+            "body": "Elk outreach-concept blijft onverzonden totdat de recruiter het expliciet goedkeurt."
           }
         ]
       },
@@ -851,14 +846,14 @@
           "Ziet elk signaal.",
           "Reageert in seconden."
         ],
-        "body": "Lina leest de openbare pagina, verifieert huidige vacatures en bereidt de context voor die je nodig hebt om te handelen, zonder de goedkeuringsstap over te slaan.",
+        "body": "Lina leest de openbare pagina, verifieert huidige vacatures en bereidt de context voor die u nodig hebt om te handelen, zonder de goedkeuringsstap over te slaan.",
         "ctaLabel": "Verken de workflow",
-        "monitoringLabel": "Openbare signalen monitoren",
+        "monitoringLabel": "Monitoren van openbare signalen",
         "activity": [
           {
             "tone": "blue",
             "title": "Wervingssignaal gedetecteerd",
-            "detail": "Serie B aankondiging",
+            "detail": "Serie B-aankondiging",
             "time": "now"
           },
           {
@@ -869,8 +864,8 @@
           },
           {
             "tone": "amber",
-            "title": "Outreachconcept voorbereid",
-            "detail": "Wacht op jouw goedkeuring",
+            "title": "Outreach-concept voorbereid",
+            "detail": "Wacht op uw goedkeuring",
             "time": "3m"
           },
           {
@@ -882,10 +877,10 @@
         ]
       },
       "comparison": {
-        "kicker": "Handmatige chaos → AI duidelijkheid",
+        "kicker": "Handmatige chaos → AI-duidelijkheid",
         "headingLines": [
           "Automatiseer het onderzoek.",
-          "Herover de recruiter."
+          "Herstel de recruiter."
         ],
         "manual": {
           "label": "Handmatig proces",
@@ -894,10 +889,10 @@
           "steps": [
             {
               "title": "Vind een signaal",
-              "body": "Doorzoek handmatig financieringsnieuws, vacaturebanken en carrièrepagina's."
+              "body": "Zoek handmatig naar financieringsnieuws, vacaturebanken en carrièrepagina's."
             },
             {
-              "title": "Verzamel openstaande functies",
+              "title": "Verzamel openstaande vacatures",
               "body": "Kopieer titels, locaties en links naar een spreadsheet."
             },
             {
@@ -906,7 +901,7 @@
             },
             {
               "title": "Stel het bericht op",
-              "body": "Schrijf een gepersonaliseerd bericht voor elk bedrijf en elke functie."
+              "body": "Schrijf een bericht op maat voor elk bedrijf en elke functie."
             },
             {
               "title": "Houd elk contact bij",
@@ -921,15 +916,15 @@
           "steps": [
             {
               "title": "Deel één openbare URL",
-              "body": "Financieringsaankondiging, vacature of carrièrepagina."
+              "body": "Aankondiging van financiering, vacature of carrièrepagina."
             },
             {
               "title": "Lina verifieert het signaal",
               "body": "Ze vindt actuele vacatures en vermeldt waar elke vandaan komt."
             },
             {
-              "title": "Beoordeel een nauwkeurige lead",
-              "body": "Bedrijf, vacatures, bron en conceptbericht komen samen aan."
+              "title": "Beoordeel een specifieke lead",
+              "body": "Bedrijf, vacatures, bron en conceptbericht komen samen."
             },
             {
               "title": "Goedkeuren voor verzending",
@@ -937,13 +932,13 @@
             }
           ]
         },
-        "approvalTitle": "Goedkeuring is de vangnet",
+        "approvalTitle": "Goedkeuring is de vangrail",
         "approvalBody": "Lina behandelt een niet-goedgekeurd concept nooit als verzendbaar."
       },
       "leads": {
         "kicker": "Eén bron van waarheid",
         "headingLines": [
-          "Stop met het najagen van leads.",
+          "Stop met zoeken naar leads.",
           "Begin met het bewerken van warme signalen."
         ],
         "body": "Elk bedrijf, elke functie, elke bron en elke contactstatus is in één oogopslag duidelijk, zodat uw volgende actie voor de hand ligt.",
@@ -983,12 +978,12 @@
         ],
         "commandTrigger": "/lead",
         "inputPlaceholder": "Plak een URL van een financieringsaankondiging, vacature of carrièrepagina",
-        "submitLabel": "Find leads",
+        "submitLabel": "Vind leads",
         "invalidUrlCopy": "Dit moet een openbare http(s)-link zijn die Lina kan lezen, geen privé- of interne adressen.",
         "loginNotice": "Meld u aan om dit op uw eigen wervingssignalen uit te voeren."
       },
       "pillars": {
-        "kicker": "Gebouwd voor nauwkeurige werving",
+        "kicker": "Gebouwd voor precieze werving",
         "heading": "Kernpijlers van Lina",
         "items": [
           {
@@ -999,12 +994,12 @@
           {
             "icon": "star",
             "title": "Functiespecifiek",
-            "body": "Noemt exacte vacatures en behoudt altijd de bron."
+            "body": "Identificeert exacte vacatures en behoudt altijd de bron."
           },
           {
             "icon": "shield-check",
             "title": "Eerst goedkeuren",
-            "body": "Behandelt elk niet-goedgekeurd concept als onverzendbaar."
+            "body": "Behandelt elk niet-goedgekeurd concept als niet-verzendbaar."
           },
           {
             "icon": "users",
@@ -1014,30 +1009,30 @@
           {
             "icon": "sparkles",
             "title": "Altijd aan het kijken",
-            "body": "Stelt u op de hoogte wanneer er een nieuwe kans verschijnt."
+            "body": "Brengt u op de hoogte wanneer er een nieuwe kans verschijnt."
           }
         ]
       },
       "principles": {
         "kicker": "Ingebouwde werkprincipes",
         "heading": "AI-native zonder menselijk oordeel te verliezen.",
-        "body": "Snellere leadgeneratie is alleen nuttig als de output betrouwbaar is. Lina is ontworpen rond openbaar bewijs, nauwkeurige functies en expliciete goedkeuring.",
+        "body": "Snellere leadgeneratie is alleen nuttig als de output betrouwbaar is. Lina is ontworpen rond openbaar bewijs, specifieke functies en expliciete goedkeuring.",
         "items": [
           {
-            "title": "Publiek by design",
-            "body": "Geen privé-site-aanmeldingen en geen verzoeken om recruiter-credentials.",
+            "title": "Ontworpen voor openbaarheid",
+            "body": "Geen inloggegevens voor privéwebsites en geen verzoeken om recruiter-credentials.",
             "number": "01",
             "icon": "lock"
           },
           {
-            "title": "Bewijs voor outreach",
-            "body": "Elke functie is benoemd en gekoppeld aan waar Lina deze heeft gevonden.",
+            "title": "Bewijs vóór outreach",
+            "body": "Elke functie wordt benoemd en teruggekoppeld naar waar Lina deze heeft gevonden.",
             "number": "02",
             "icon": "search"
           },
           {
             "title": "Eerlijk over verouderde signalen",
-            "body": "Duplicaten, verlopen functies en zwakke signalen worden gemarkeerd, niet opgepoetst.",
+            "body": "Duplicaten, verlopen vacatures en zwakke signalen worden gemarkeerd, niet opgepoetst.",
             "number": "03",
             "icon": "check"
           }
@@ -1046,23 +1041,23 @@
       "faq": {
         "kicker": "Uw vragen, beantwoord",
         "heading": "Alles wat recruiters vragen voordat Lina aan de slag gaat.",
-        "body": "Duidelijke vangnetten. Een eenvoudige invoer. Nuttige wervingscontext in minuten.",
+        "body": "Duidelijke vangrails. Een eenvoudige invoer. Nuttige wervingscontext in minuten.",
         "items": [
           {
             "question": "Wat heeft Lina nodig om te beginnen?",
-            "answer": "Plak een openbare financieringsaankondiging, vacature op een vacaturebank of carrièrepagina van een bedrijf. Lina werkt vanuit dat signaal om het bedrijf en zijn huidige openstaande functies te vinden."
+            "answer": "Plak een openbare URL van een financieringsaankondiging, vacaturebank of carrièrepagina van een bedrijf. Lina gebruikt dat signaal om het bedrijf en de huidige openstaande vacatures te vinden."
           },
           {
             "question": "Logt Lina in op LinkedIn of privé-systemen?",
-            "answer": "Nee. Lina leest alleen openbare pagina's en vraagt nooit om site-credentials. Als een bron privé is, stopt ze en vertelt ze u dat."
+            "answer": "Nee. Lina leest alleen openbare pagina's en vraagt nooit om site-credentials. Als een bron privé is, stopt ze en informeert ze u."
           },
           {
-            "question": "Kan Lina automatisch outreach versturen?",
-            "answer": "Alleen na goedkeuring. Lina stelt het bericht op, toont u het bedrijf, de functies en de bronnen, en wacht op een expliciete goedkeuring voordat er iets wordt verzonden."
+            "question": "Kan Lina automatisch outreach verzenden?",
+            "answer": "Alleen na goedkeuring. Lina stelt het bericht op, toont u het bedrijf, de vacatures en de bronnen, en wacht op een expliciete goedkeuring voordat er iets wordt verzonden."
           },
           {
             "question": "Wat gebeurt er als een vacaturesignaal verouderd is?",
-            "answer": "Lina zegt het ronduit. Ze verzint geen vacatures en markeert dubbele, verouderde of irrelevante signalen in plaats van er leads van te maken."
+            "answer": "Lina zegt het rechttoe rechtaan. Ze verzint geen openingen en markeert dubbele, verouderde of irrelevante signalen in plaats van ze om te zetten in leads."
           },
           {
             "question": "Met welke tools kan Lina werken?",
@@ -1071,7 +1066,7 @@
         ]
       },
       "closing": {
-        "kicker": "Maak kennis met Lina",
+        "kicker": "Ontmoet Lina",
         "headingLines": [
           "Maak kennis met Lina.",
           "Ze is al aan het jagen."
@@ -1095,34 +1090,34 @@
             "target": "faq"
           }
         ],
-        "copyright": "© 2026 Lina. Gebouwd voor precieze, eerst-goedkeuring werving."
+        "copyright": "© 2026 Lina. Gebouwd voor precieze, goedkeuringsgerichte werving."
       },
       "process": {
         "kicker": "Hoe het werkt",
         "heading": "Van de gewenste functie tot één introductie",
-        "body": "Eén gesprek, een korte lijst, dan een enkele introductie.",
+        "body": "Eén gesprek, een korte lijst, dan één introductie.",
         "steps": [
           {
             "number": "01",
             "image": "/landing-pages/lina/lina-how-jobs-feed.png",
-            "alt": "Een werkzoekende die Lina vertelt welke functie hij/zij wil",
+            "alt": "Een werkzoekende die Lina vertelt welke functie hij wil",
             "title": "Vertel Lina de functie",
-            "body": "Ga met Lina zitten en beschrijf het werk dat je wilt. Ze begint vanuit dat gesprek, niet vanaf een vacaturebank."
+            "body": "Ga bij Lina zitten en beschrijf het werk dat je wilt. Zij begint vanuit dat gesprek, niet een vacaturebank."
           },
           {
             "number": "02",
             "image": "/landing-pages/lina/lina-how-jobs-role.png",
-            "alt": "Lina en een werkzoekende die drie bedrijven vergelijken",
-            "title": "Ze stelt bedrijven op een rij",
-            "body": "Lina legt een paar openbare bedrijven op tafel zodat je samen het veld kunt bekijken."
+            "alt": "Lina en een werkzoekende vergelijken drie bedrijven",
+            "title": "Ze stelt bedrijven voor",
+            "body": "Lina legt een paar publieke bedrijven op tafel zodat je het veld samen kunt zien."
           },
           {
             "number": "03",
             "image": "/landing-pages/lina/lina-how-jobs-competitors.png",
-            "alt": "Lina en een werkzoekende die één bedrijf kiezen",
+            "alt": "Lina en een werkzoekende kiezen één bedrijf",
             "title": "Ze houdt één bedrijf over",
-            "body": "De lijst wordt ingekrompen tot het ene bedrijf dat een introductie waard is.",
-            "badge": "Mens keurt goed"
+            "body": "De lijst wordt ingekort tot het ene bedrijf dat een introductie waard is.",
+            "badge": "Menselijk goedgekeurd"
           },
           {
             "number": "04",
@@ -1141,7 +1136,7 @@
       },
       {
         "role": "assistant",
-        "text": "Wispr haalde $280M op. Ik vond 6 huidige vacatures op hun carrièrepagina, waaronder Engineering, Product en GTM, en citeerde de bron voor elk."
+        "text": "Wispr haalde $280M op. Ik vond 6 actuele vacatures op hun carrièrepagina, waaronder Engineering, Product en GTM, en citeerde de bron voor elk."
       },
       {
         "role": "user",
@@ -1149,12 +1144,12 @@
       },
       {
         "role": "assistant",
-        "text": "Opgesteld. Het noemt beide functies en vraagt of ze willen dat ik ze ga sourcen. Niets wordt verzonden totdat u het goedkeurt."
+        "text": "Opgesteld. Het noemt beide functies en vraagt of ze willen dat ik ze vind. Niets wordt verzonden totdat u het goedkeurt."
       }
     ],
     "heroChat": {
-      "statusLabel": "Online · publieke signalen volgen",
-      "inputPlaceholder": "Plak een financieringsaankondiging of carrièrepagina…",
+      "statusLabel": "Online · openbare signalen volgen",
+      "inputPlaceholder": "Plak een financieringsaankondiging of carrièrepagina...",
       "suggestedPrompts": [
         "Vind functies uit dit financieringsnieuws",
         "Wat kun je zien op een carrièrepagina?"
@@ -1164,24 +1159,24 @@
       "methodologyVersion": 2,
       "enabled": true,
       "kicker": "Zakelijke impact",
-      "heading": "Prijzen en ROI",
-      "subheading": "Kies een abonnement. Bekijk je prognose.",
-      "disclaimer": "Planramingen staan los van gemeten ROI. Alleen aanvaarde resultaten en vergelijkbare vastgelegde kosten onderbouwen gemeten rendement.",
+      "heading": "ROI-calculator",
+      "subheading": "Een typisch wervingsbureau: 24 gekwalificeerde briefs, al ingevuld. Dit is onderzoek, geen plaatsingen.",
+      "disclaimer": "Een scenario opgebouwd uit typisch onderzoek naar wervingssignalen, geen plaatsingen of verzonden outreach. Een bureaukosten worden niet verondersteld te verdwijnen voor elke rol.",
       "currency": "EUR",
       "currencyCopy": {
-        "native": "Amounts in {currency}.",
-        "loading": "Checking the local currency. Amounts remain in {currency} until a rate is available.",
-        "unavailable": "A current local exchange rate is unavailable. Amounts remain in {currency}.",
-        "converted": "Amounts converted from {base} to {currency} using the reference rate dated {date}.",
+        "native": "Bedragen in {currency}.",
+        "loading": "Valuta controleren. Bedragen blijven in {currency} tot er een koers beschikbaar is.",
+        "unavailable": "Actuele lokale wisselkoers niet beschikbaar. Bedragen blijven in {currency}.",
+        "converted": "Bedragen omgerekend van {base} naar {currency} tegen de referentiekoers van {date}.",
         "basis": "Valutaconversie is geen onderzoek naar lokale kosten. Voer uw eigen lokale kosten en bijdrageaannames in. Taalwijzigingen veranderen de bedragen niet."
       },
       "costCopy": {
-        "breakdown": "Hoe de all-in AI-kosten zijn opgebouwd",
-        "perUnit": "{amount} per work unit (average)",
+        "breakdown": "Hoe de all-in AI-kosten worden opgebouwd",
+        "perUnit": "Gemiddeld {amount} per werkeenheid",
         "budgetOnly": "Dit is uw totale budget. Schakel over naar Kostenoverzicht om het te specificeren; er is geen verdeling aangenomen.",
-        "benefitNotice": "Gemodelleerde voordelen, geen kosten. Doorgehaalde bedragen zijn uitgaven die u verwacht te vermijden, geen kortingen op de AI-rekening.",
-        "remainder": "Andere inbegrepen operationele kosten",
-        "allocation": "Teruggegeven uren zijn capaciteit, geen automatische besparingen. Alleen de delen die u toewijst aan daadwerkelijke kostenreducties of extra bijdragen krijgen een geldelijke waarde."
+        "benefitNotice": "Gemodelleerde voordelen, geen kosten. Doorgehaalde bedragen zijn uitgaven die u verwacht te vermijden, geen kortingen op de AI-factuur.",
+        "remainder": "Andere inbegrepen bedrijfskosten",
+        "allocation": "Teruggegeven uren zijn capaciteit, geen automatische besparingen. Alleen de delen die u toewijst aan daadwerkelijke uitgavendalingen of extra bijdragen krijgen een geldwaarde."
       },
       "locale": "en-GB",
       "inputs": [],
@@ -1205,8 +1200,8 @@
           "navLabel": "Prijzen",
           "workloadStep": "Rollen en signalen",
           "costStep": "Tokengebruik",
-          "valueStep": "Desk time",
-          "workloadIntro": "Model-geverifieerd onderzoek en conceptvoorbereiding - geen plaatsingen, verzonden outreach, of een aangenomen bureauvergoeding die voor elke functie wordt geëlimineerd.",
+          "valueStep": "Bureaubladtijd",
+          "workloadIntro": "Model geverifieerd onderzoek en conceptvoorbereiding - geen plaatsingen, verzonden outreach of een veronderstelde bureaukosten die voor elke rol worden geëlimineerd.",
           "costIntro": "Typisch tokenverbruik en de platformkosten zijn vooraf ingevuld voor een gemiddelde gebruiker. Bewerk ze als uw gebruik afwijkt.",
           "valueIntro": "Dit is de gemodelleerde output en capaciteit voor dat typische gebruik. Bewerk de aannames als ze niet overeenkomen met uw werk.",
           "sampleNotice": "Typisch gebruik · geen waargenomen resultaten",
@@ -1219,7 +1214,7 @@
           "volume": "Gemodelleerde briefs",
           "grossHours": "Repetitief werk verminderd",
           "capacity": "Teruggegeven recruiteruren",
-          "retained": "Beschikbaar gehouden capaciteit",
+          "retained": "Beschikbare capaciteit",
           "hours": "uren",
           "days": "dagen",
           "percent": "%",
@@ -1234,13 +1229,13 @@
           "reviewMode": "Wie handelt de beoordeling af?",
           "teamReview": "Bestaand team",
           "paidReview": "Extra betaalde beoordelaar",
-          "reviewNote": "Beoordeling door bestaand team gebruikt de terugverdiende capaciteit. Extra betaalde beoordeling is inbegrepen in de operationele kosten, wordt niet nogmaals afgetrokken van de teamcapaciteit.",
+          "reviewNote": "Beoordeling door bestaand team gebruikt de terugverdiende capaciteit. Extra betaalde beoordeling is inbegrepen in de bedrijfskosten, niet nogmaals afgetrokken van de teamcapaciteit.",
           "totalMode": "Maandelijks budget",
           "itemizedMode": "Kostenoverzicht",
-          "budgetNote": "Het budget moet modellen/media, tools, infrastructuur, Gabriel-kosten en extra betaalde beoordeling bevatten. Onveranderde salarisadministratie niet meerekenen als nieuwe uitgaven.",
-          "itemizedNote": "Tokengebruik wordt berekend op basis van volume × tokens per output. Extra media, tools en infrastructuur blijven op nul, tenzij van toepassing. Extra betaalde beoordeling wordt berekend op basis van beoordelingsuren en het tarief.",
+          "budgetNote": "Het budget moet modellen/media, tools, infrastructuur, Gabriel-kosten en extra betaalde beoordeling omvatten. Onveranderd salaris niet als nieuwe uitgave opnemen.",
+          "itemizedNote": "Tokengebruik wordt berekend uit volume × tokens per output. Extra media, tools en infrastructuur blijven op nul, tenzij van toepassing. Extra betaalde beoordeling wordt berekend uit beoordelingsuren en het tarief.",
           "paidReviewCost": "Kosten voor extra betaalde beoordeling",
-          "allInCost": "Operationele kosten",
+          "allInCost": "Bedrijfskosten",
           "missing": "Voeg uw aannames toe",
           "cashValue": "Vermeden contante uitgaven",
           "contribution": "Verwachte bijdrage",
@@ -1255,32 +1250,32 @@
           "method": "Hoe dit wordt berekend",
           "burdenHeading": "Repetitief werk verminderd",
           "opportunityHeading": "Capaciteit voor werk van hogere waarde",
-          "methodBody": "Operationele lasten verwijderd (negatieve productiviteit) leveren capaciteit op. Werk van hogere waarde (potentiële positieve productiviteit) creëert economische waarde alleen als die capaciteit wordt benut. Alleen uren zijn geen contante besparingen. Tokenkosten gebruiken een gemodelleerde input/output-mix, geen offerte van een provider.",
-          "formulaLabel": "Economische waarde ÷ operationele kosten = economische rendementsmultiple. Netto voordeel minus operationele kosten eenmalig.",
-          "allocationNote": "Elk uur kan eenmaal worden toegewezen. Niet-toegewezen uren blijven capaciteit, zonder geldelijke waarde.",
-          "overlapLabel": "Deze voordelen zijn afzonderlijk; ik heb kosten en verliezen uitgesloten die al elders zijn meegeteld.",
-          "overlapNote": "Fout- en risico-schattingen sluiten arbeidsbesparingen uit en hetzelfde incident mag niet in beide categorieën voorkomen. Bijdrage sluit AI-kosten uit, die afzonderlijk worden afgetrokken.",
+          "methodBody": "Verwijderde operationele last (negatieve productiviteit) levert capaciteit op. Werk van hogere waarde (potentiële positieve productiviteit) creëert economische waarde alleen als die capaciteit wordt gebruikt. Alleen uren zijn geen contante besparingen. Tokenkosten gebruiken een gemodelleerde input/output-mix, geen leveranciersofferte.",
+          "formulaLabel": "Economische waarde ÷ bedrijfskosten = economische rendementsmultiple. Netto voordeel minus bedrijfskosten eenmalig.",
+          "allocationNote": "Elk uur kan eenmaal worden toegewezen. Niet-toegewezen uren blijven capaciteit, zonder geldwaarde.",
+          "overlapLabel": "Deze voordelen zijn afzonderlijk; ik heb kosten en verliezen die al elders zijn geteld, uitgesloten.",
+          "overlapNote": "Fout- en risico-schattingen sluiten arbeidsbesparingen uit en hetzelfde incident mag niet in beide categorieën voorkomen. Bijdrage sluit AI-kosten uit, die apart worden afgetrokken.",
           "hiringLabel": "Deze aanwerving was echt gepland en de toegewezen capaciteit kan het werk dekken.",
           "reviewedLabel": "Ik heb mijn resultaten beoordeeld; niet-geselecteerde resultaten hebben geen financiële waarde in deze schatting.",
-          "cycleResult": "Verbetering van cyclustijd",
-          "throughputResult": "Aanvullend werk ondersteund door capaciteit en vraag",
+          "cycleResult": "Verbetering cyclustijd",
+          "throughputResult": "Extra werk ondersteund door capaciteit en vraag",
           "assumptionsIncomplete": "Voltooi de geselecteerde aannames om de financiële waarde te berekenen.",
           "allocationError": "Toegewezen uren overschrijden de netto beschikbare capaciteit. Verminder de toewijzingen.",
           "reviewError": "Beoordeling kost meer tijd dan het verminderde werk. Er is geen positieve capaciteit beschikbaar bij deze aannames.",
-          "cashError": "Vermeden uitgaven kunnen geen uitgaven overschrijden of een positieve waarde hebben zonder toegewezen uren.",
+          "cashError": "Vermeden uitgaven kunnen geen huidige uitgaven overschrijden of een positieve waarde hebben zonder toegewezen uren.",
           "hiringError": "Toegewezen capaciteit moet de geplande aanstellingsuren dekken. Bevestig de geplande aanstelling en de duur ervan.",
-          "riskError": "De kans na kan niet groter zijn dan de kans voor een schatting van verliesvermindering.",
+          "riskError": "De waarschijnlijkheid na kan niet de waarschijnlijkheid voor een verliesreductieschatting overschrijden.",
           "overlapError": "Bevestig dat de voordelen elkaar niet overlappen voordat u ze opneemt in het financiële resultaat.",
           "boundsError": "Gebruik waarden binnen de weergegeven limieten.",
           "rangeLabel": "Waarde aanpassen",
           "noCurrencyChange": "Taal verandert de opmaak, niet uw valuta of aannames.",
           "currentPreparation": "Huidige voorbereidingsuren",
           "reviewHours": "Uren menselijke beoordeling",
-          "reworkHours": "Vermeden of toegevoegde rework-uren",
+          "reworkHours": "Vermeden of toegevoegde herwerkte uren",
           "capacityValue": "Gemodelleerde capaciteitswaarde",
           "acceptedUnits": "Geaccepteerde eenheden",
-          "attendedUnits": "Bezochte eenheden",
-          "costPerAttended": "Kosten per bezochte eenheid",
+          "attendedUnits": "Bijgewoonde eenheden",
+          "costPerAttended": "Kosten per bijgewoonde eenheid",
           "benefitCost": "Voordeel-kosten multiple",
           "firstYearCost": "Eerstejaars kosten",
           "firstYearRoi": "Eerstejaars ROI",
@@ -1288,16 +1283,16 @@
           "months": "months",
           "customerBenefit": "Gemodelleerd klantvoordeel",
           "customerRoi": "Klant ROI",
-          "payback": "Terugverdientijd van setup-kosten"
+          "payback": "Terugverdientijd instelkosten"
         },
         "fields": {
           "volume": {
             "label": "Gekwalificeerde lead-briefings per maand",
-            "help": "Tel het aantal briefings dat u daadwerkelijk zou beoordelen, niet elk openbaar signaal voor werving."
+            "help": "Tel de briefings die u daadwerkelijk zou beoordelen, niet elk openbaar signaal voor aanwerving."
           },
           "minutes": {
-            "label": "Minuten om één briefing te onderzoeken en op te stellen vandaag",
-            "help": "Hands-on onderzoek en opstellen van outreach, geen tijd-tot-aanwerving."
+            "label": "Minuten om vandaag één briefing te onderzoeken en op te stellen",
+            "help": "Praktijkgericht onderzoek en opstellen van outreach, geen tijd tot aanwerving."
           },
           "automation": {
             "label": "Aandeel van dat onderzoek dat Lina afhandelt",
@@ -1309,7 +1304,7 @@
           },
           "tokens_per_output": {
             "label": "Tokens per gekwalificeerde briefing",
-            "help": "Gemodelleerde tokens om een functie te verifiëren en één goedkeuringsklare briefing op te stellen."
+            "help": "Gemodelleerde tokens om een rol te verifiëren en één goedkeuringsklare briefing op te stellen."
           },
           "budget": {
             "label": "Geschat maandelijks operationeel budget",
@@ -1317,7 +1312,7 @@
           },
           "model_cost": {
             "label": "Extra modellen en media",
-            "help": "Alleen afbeeldingen, video's of andere generatie die apart van tokengebruik worden gefactureerd. Voer nul in als er geen zijn."
+            "help": "Alleen beeld-, video- of andere generatie die apart van tokengebruik wordt gefactureerd. Voer nul in als er geen zijn."
           },
           "tools_cost": {
             "label": "Tools en integraties",
@@ -1325,39 +1320,39 @@
           },
           "infrastructure_cost": {
             "label": "Infrastructuur",
-            "help": "Incrementele hosting, opslag en rekenkracht voor deze workload. Voer nul in indien van toepassing."
+            "help": "Incrementele hosting, opslag en rekenkracht voor deze workload. Voer nul in als er geen zijn."
           },
           "platform_cost": {
             "label": "Gabriel platformkosten",
-            "help": "Typisch maandelijks gebruik voor dit gebruikspakket. Dit is een gemodelleerde aanname, geen prijsopgave."
+            "help": "Typische maandelijkse toegang voor dit gebruikspakket. Dit is een aanname, geen prijsopgave."
           },
           "review_rate": {
             "label": "Extra betaalde beoordeling per uur",
-            "help": "Werkelijke extra kosten voor reviewers, niet het salaris van een ongewijzigde werknemer."
+            "help": "Werkelijke extra kosten voor beoordelaars, niet het salaris van een ongewijzigde werknemer."
           },
           "cash_hours": {
             "label": "Uren die betaald werk besparen",
-            "help": "Wijs alleen werk toe waarvan de overwerk-, contractanten- of verwerkingskosten daadwerkelijk stoppen."
+            "help": "Wijs alleen werk toe waarvan de overuren, contractanten of verwerkingskosten daadwerkelijk stoppen."
           },
           "cash_baseline": {
             "label": "Huidige maandelijkse uitgaven aan dat werk",
-            "help": "Het cashbudget waaruit de reductie zal komen."
+            "help": "Het geldbudget waaruit de reductie zal komen."
           },
           "cash_avoided": {
             "label": "Maandelijkse uitgaven die u zou stoppen",
-            "help": "Eén expliciet bedrag, geen uren vermenigvuldigd met salaris; sluit besparingen op geplande aanwervingen die afzonderlijk zijn ingevoerd uit."
+            "help": "Eén specifiek bedrag, geen uren vermenigvuldigd met salaris; sluit besparingen op geplande aanwervingen uit die apart zijn ingevoerd."
           },
           "higher_value_hours": {
             "label": "Uren gereserveerd voor gesprekken",
-            "help": "Recruiters tijd omgeleid van openbare signaalonderzoek."
+            "help": "Recruiters tijd vrijgemaakt van onderzoek naar openbare signalen."
           },
           "contribution_rate": {
-            "label": "Bijdrage van een recruiteruur",
+            "label": "Bijdrage van een recruitmentuur",
             "help": "Incrementele waarde van recruiters tijd aan live gesprekken, geen bureaukosten per functie."
           },
           "throughput_hours": {
             "label": "Uren gebruikt voor extra volume",
-            "help": "Deze toewijzing kan niet ook worden gebruikt voor advieswerk of kostenbesparingen."
+            "help": "Deze toewijzing kan niet ook worden gebruikt voor advieswerk of kostenreducties."
           },
           "extra_minutes": {
             "label": "Teamminuten per extra eenheid",
@@ -1373,15 +1368,15 @@
           },
           "hiring_hours": {
             "label": "Uren die de geplande aanwerving dekken",
-            "help": "Wijs capaciteit toe aan specifiek gepland werk, niet aan een algemene fulltime-equivalent schatting."
+            "help": "Wijs capaciteit toe aan specifiek gepland werk, geen algemene schatting van fulltime-equivalent."
           },
           "planned_hours": {
             "label": "Maandelijkse uren die de geplande aanwerving zou dekken",
-            "help": "De toegewezen capaciteit moet deze volledige workload dekken."
+            "help": "De toegewezen capaciteit moet deze volledige werkdruk dekken."
           },
           "hire_cost": {
-            "label": "Maandelijkse kosten van aanwerving die daadwerkelijk zijn uitgesteld",
-            "help": "Gebruik de kosten van een daadwerkelijk geplande aanwerving, niet het salaris van iemand die al in dienst is."
+            "label": "Maandelijkse aanwervingskosten daadwerkelijk uitgesteld",
+            "help": "Gebruik de kosten van een werkelijk geplande aanwerving, niet het salaris van iemand die al in dienst is."
           },
           "hire_months": {
             "label": "Maanden dat de aanwerving wordt uitgesteld",
@@ -1393,36 +1388,36 @@
           },
           "incident_cost": {
             "label": "Incrementele kosten per fout",
-            "help": "Sluit arbeid, terugbetalingen of andere verliezen die al elders zijn opgenomen uit."
+            "help": "Sluit arbeid, terugbetalingen of andere verliezen uit die al elders zijn opgenomen."
           },
           "probability_before": {
-            "label": "Maandelijkse verlieskans voorheen",
+            "label": "Maandelijkse verlieskans vóór",
             "help": "Uw schatting, geen gegarandeerde risicobeoordeling."
           },
           "probability_after": {
-            "label": "Maandelijkse verlieskans hierna",
+            "label": "Maandelijkse verlieskans na",
             "help": "Gebruik hetzelfde evenement en dezelfde maandelijkse tijdshorizon als de basislijn."
           },
           "loss": {
             "label": "Verliesblootstelling voor dat evenement",
-            "help": "Sluit foutincidenten en uitgaven die al zijn meegeteld uit. Dit is onzekere verwachte waarde, geen bespaard geld."
+            "help": "Sluit foutincidenten en reeds getelde uitgaven uit. Dit is onzekere verwachte waarde, geen bespaard geld."
           },
           "days_before": {
-            "label": "Cyclustijd voorheen, in dagen",
-            "help": "Verstreken tijd van begin tot voltooiing, gescheiden van hands-on inspanning."
+            "label": "Cyclustijd ervoor, in dagen",
+            "help": "Verstreken tijd van begin tot voltooiing, los van directe inspanning."
           },
           "days_after": {
-            "label": "Cyclustijd hierna, in dagen",
-            "help": "Weergegeven als een operationele verandering, zonder een veronderstelde geldwaarde."
+            "label": "Cyclustijd erna, in dagen",
+            "help": "Wordt weergegeven als een operationele wijziging, zonder een aangenomen geldwaarde."
           }
         },
         "burden": [
-          "Hiring-signaalonderzoek en rolverificatie",
+          "Onderzoek naar aanwervingssignalen en rolverificatie",
           "Leadkwalificatie en opmaak van outreach"
         ],
         "opportunity": [
           "Meer gekwalificeerde leadbriefings",
-          "Relatieopbouw en op maat gemaakte gesprekken"
+          "Relatieopbouw en gepersonaliseerde gesprekken"
         ],
         "costMode": "itemized",
         "reviewMode": "team",
@@ -1443,14 +1438,14 @@
           {
             "id": "higher_value",
             "label": "Houd recruiters bezig met gesprekken",
-            "help": "Gebruik teruggegeven uren om te praten met aanwervende managers en kandidaten, niet om openbare signalen opnieuw te onderzoeken."
+            "help": "Gebruik teruggegeven uren om met aanwervende managers en kandidaten te praten, niet om openbare signalen opnieuw te onderzoeken."
           }
         ],
         "tabs": [
           {
             "id": "roles",
             "label": "Rollen en signalen",
-            "intro": "Hoeveel gekwalificeerde briefings een typische recruiter daadwerkelijk voltooit, en de nog steeds benodigde beoordeling.",
+            "intro": "Hoeveel gekwalificeerde briefings een typische recruiter daadwerkelijk afrondt, en de nog benodigde beoordeling.",
             "fields": [
               "volume",
               "minutes",
@@ -1473,19 +1468,48 @@
           },
           {
             "id": "desk",
-            "label": "Desk time",
-            "intro": "Uren teruggegeven voor gesprekken. Dit is geen plaatsing of een kwijtgescholden bureaukosten.",
+            "label": "Bureaubladtijd",
+            "intro": "Uren vrijgegeven voor gesprekken. Dit is geen plaatsing of een kwijtgescholden bureaukosten.",
             "fields": [],
             "showPackage": true,
             "showOutcomes": true
           }
-        ]
+        ],
+        "usagePackages": {
+          "base": {
+            "volume": 12,
+            "tokensPerOutput": 20000,
+            "platform_cost": 990,
+            "minutes": 90,
+            "automation": 50,
+            "review": 10,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 7,
+            "contribution_rate": 300
+          },
+          "medium": {
+            "volume": 24,
+            "tokensPerOutput": 20000,
+            "platform_cost": 1500,
+            "minutes": 90,
+            "automation": 50,
+            "review": 10,
+            "model_cost": 0,
+            "tools_cost": 0,
+            "infrastructure_cost": 0,
+            "higher_value_hours": 14,
+            "contribution_rate": 300
+          }
+        },
+        "defaultPackage": "medium"
       },
       "cta": {
         "primaryLabel": "Praat met Lina",
         "primaryTarget": "contact",
-        "secondaryLabel": "Zie hoe het werkt",
-        "privacyNote": "Uw gegevens blijven privé. Uren zijn capaciteit. Financiële bedragen zijn gemodelleerde schattingen, geen waargenomen resultaten.",
+        "secondaryLabel": "Bekijk hoe het werkt",
+        "privacyNote": "Uw gegevens blijven privé. Uren zijn capaciteit. Financiële bedragen zijn geschatte modellen, geen waargenomen resultaten.",
         "secondaryTarget": "how-it-works"
       },
       "compact": {
@@ -1493,34 +1517,34 @@
         "defaultProfileId": "recruiter",
         "copy": {
           "navLabel": "Prijzen",
-          "heading": "Prijzen en ROI",
-          "intro": "Kies een abonnement. Bekijk je prognose.",
+          "heading": "Prijzen & ROI",
+          "intro": "Kies een plan. Bekijk uw prognose.",
           "monthly": "Maand",
           "weekly": "Week",
           "daily": "Dag",
           "cost": "U betaalt",
-          "benefit": "Geschat rendement",
+          "benefit": "Geschatte opbrengst",
           "net": "Nettowinst",
-          "roi": "Geschat ROI",
-          "timeBenefit": "Geschatte tijdwaarde",
-          "timeRoi": "Tijdwaarde-ROI",
-          "timeBack": "Hergewonnen uren",
+          "roi": "Geschatte ROI",
+          "timeBenefit": "Geschatte tijdswaarde",
+          "timeRoi": "Tijdswaarde ROI",
+          "timeBack": "Uren teruggegeven",
           "missing": "Prognose niet beschikbaar",
           "noRatio": "Niet van toepassing",
-          "method": "Berekeningswijze",
-          "reset": "Herstel",
+          "method": "Hoe het wordt berekend",
+          "reset": "Reset",
           "audience": "Publiek",
           "includedVat": "Inclusief btw",
           "excludedVat": "Exclusief btw",
           "perMonth": "per maand",
-          "equivalents": "Maandfactuur. Dag- en weekcijfers zijn gemiddelden, geen dag- of weekkosten of gegarandeerd rendement.",
-          "timeNote": "De geraamde tijdwaarde is vrijgekomen capaciteit, geen ontvangen geld of lagere loonkosten. Netto minuten zijn inclusief controle en goedkeuring.",
-          "estimateNote": "Planramingen staan los van gemeten ROI. Alleen aanvaarde resultaten en vergelijkbare vastgelegde kosten onderbouwen gemeten rendement.",
-          "limitNote": "Neem contact op voor meer gebruik of maatwerkoffertes. Deze raming betreft alleen het inbegrepen pakket.",
-          "timeFormula": "Geraamde tijdwaarde = inbegrepen werk × vaste netto vrijgekomen minuten ÷ 60 × referentiewaarde per uur.",
-          "profitFormula": "Dekkingsbijdrage = geldige adviessessies × conversiestijging ÷ 100 × winst per extra bestelling.",
-          "proceedsFormula": "Extra opbrengst = partijen of afhalingen × (netto-opbrengst achteraf − netto-opbrengst vooraf).",
-          "roiFormula": "Netto = voordeel − appabonnementskosten. ROI = netto ÷ appabonnementskosten × 100. Gratis abonnementen: geen ROI-percentage."
+          "equivalents": "Maandelijks gefactureerd. Dag- en weekcijfers zijn gemiddelden, geen dagelijkse of wekelijkse kosten of gegarandeerde opbrengsten.",
+          "timeNote": "Voorspelde tijdswaarde is geretourneerde capaciteit, geen ontvangen contanten of een verlaging van de salarisadministratie. Netto minuten zijn inclusief controle en goedkeuring.",
+          "estimateNote": "Planningsschattingen zijn gescheiden van gemeten ROI. Alleen geaccepteerde resultaten en vergelijkbare geregistreerde kosten ondersteunen gemeten rendementen.",
+          "limitNote": "Voor meer gebruik of afzonderlijk aangeboden werk, neem contact met ons op. Deze schatting heeft alleen betrekking op het inbegrepen abonnement.",
+          "timeFormula": "Voorspelde tijdswaarde = inbegrepen werk × vaste netto minuten geretourneerd ÷ 60 × referentie-uurwaarde.",
+          "profitFormula": "Bijdrage winst = in aanmerking komende aanbevelingssessies × conversie-uplift ÷ 100 × winst per extra bestelling.",
+          "proceedsFormula": "Incrementele opbrengsten = kavels of afhalingen × (netto opbrengsten achteraf − netto opbrengsten vooraf).",
+          "roiFormula": "Netto = voordeel − abonnementskosten app. ROI = netto ÷ abonnementskosten app × 100. Gratis abonnementen hebben geen ROI-percentage."
         },
         "profiles": [
           {
@@ -1531,8 +1555,8 @@
             "inputs": [
               {
                 "id": "units",
-                "label": "Recruiterbriefings per maand",
-                "help": "De prognose gaat uit van volledig gebruik van het maandtegoed. Hogere voorgestelde niveaus verhogen zowel capaciteit als prijs.",
+                "label": "Recruiter-briefs per maand",
+                "help": "Voorspelling gaat ervan uit dat de inbegrepen maandelijkse toelage wordt gebruikt. Hogere ontwerp-niveaus verhogen capaciteit en prijs samen.",
                 "defaultValue": 20,
                 "min": 0,
                 "max": 20,
@@ -1541,8 +1565,8 @@
               },
               {
                 "id": "minutes_saved",
-                "label": "Bespaarde min.",
-                "help": "Vaste prognose na voorbereiding, controle, goedkeuring en herwerk; geen gemeten besparing.",
+                "label": "Bespaarde minuten",
+                "help": "Vaste voorspelling na voorbereiding, controle, goedkeuring en herziening; geen gemeten besparing.",
                 "defaultValue": 12,
                 "min": -1440,
                 "max": 1440,
@@ -1551,8 +1575,8 @@
               },
               {
                 "id": "hourly_value",
-                "label": "Waarde per uur",
-                "help": "Vaste referentiewaarde van vrijgekomen capaciteit; geen ontvangen geld of salarisverlaging.",
+                "label": "Uurwaarde",
+                "help": "Vaste referentiewaarde van geretourneerde capaciteit; geen ontvangen contanten of salarisvermindering.",
                 "defaultValue": 34.9,
                 "min": 0,
                 "max": 1000,
@@ -1566,25 +1590,25 @@
               "unit": "Recruiter",
               "vatIncluded": false,
               "includedUnits": 20,
-              "allowance": "20 leadprofielen",
-              "extras": "Extra gebruik en professionele diensten krijgen een aparte offerte.",
+              "allowance": "20 lead-briefs",
+              "extras": "Extra gebruik en professionele diensten worden afzonderlijk aangeboden.",
               "free": {
                 "includedUnits": 1,
-                "allowance": "Gratis · 1 leadbriefing"
+                "allowance": "Gratis · 1 lead-brief"
               },
               "trialDays": 7,
-              "trialLabel": "7 dagen op proef · daarna maandprijs"
+              "trialLabel": "7 dagen proef · maandelijkse prijs daarna"
             },
             "assumptions": [
-              "Prognoseversie 2026-10-13. Volledig gebruik van het tegoed, beschikbaar werk en een lineair capaciteitsscenario van 1×/2×/3×; extra vraag is niet gegarandeerd.",
-              "Opgestelde taakraming: 60 minuten handmatig tegenover 48 minuten menselijk werk met ondersteuning per werkeenheid, inclusief controle, goedkeuring en herwerk. De 12 netto minuten (20%) zijn een scenario, geen waargenomen prestaties van deze persona.",
-              "Het scenario van 20% tijdsbesparing is gebaseerd op onderzoek naar kennistaken met AI-ondersteuning. De resultaten bewijzen geen besparingen voor deze persona of voor elke taak: https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
-              "Vrijgekomen bedrijfscapaciteit wordt gewaardeerd op €34.90/uur, de referentie voor arbeidskosten per uur in de gehele EU-economie in 2025. Dit is geen beroepsspecifiek tarief of besparing op loonkosten: https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260331-2",
-              "Alle cijfers zijn prognoses. Opstartwerk, leertijd en aanvullende diensten zijn uitgesloten; het werkelijke nettorendement kan lager of negatief zijn. Verkoop, plaatsing, financiering, leerresultaten en maatschappelijke uitkomsten krijgen geen geldwaarde.",
-              "Gratis toegang wordt maandelijks vernieuwd met het getoonde basistegoed. Premium media, integraties en extra gebruik zijn uitgesloten. Betaalde niveaus hebben een proefperiode van zeven dagen; proefgebruik is beperkt tot één gratis basistegoed, geen extra volledig maandtegoed. Getoonde prijzen zijn terugkerende prijzen na de proefperiode. Dit zijn opgestelde aanbodvoorstellen; de calculator kent geen gebruiksrechten toe en wijzigt de facturering niet."
+              "Voorspellingsherziening 2026-10-13. Volledig inbegrepen gebruik, beschikbare werkzaamheden en een lineair 1×/2×/3× capaciteitsscenario; geen extra vraag gegarandeerd.",
+              "Vastgestelde taakbudget: 60 handmatige minuten versus 48 geassisteerde menselijke minuten per werkeenheid, inclusief controle, goedkeuring en herziening. De 12 netto minuten (20%) is een scenario, geen waargenomen prestatie van de persona.",
+              "Het 20% tijdsreductiescenario is gebaseerd op onderzoek naar AI-ondersteunde kenniswerkzaamheden. De resultaten ervan vestigen geen besparingen voor deze persona of voor elke taak: https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
+              "Geretourneerde bedrijfscapaciteit wordt gewaardeerd op €34,90/uur, de EU-brede referentie voor arbeidskosten per uur voor 2025. Het is geen beroepsspecifiek tarief of een salarisbesparing: https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260331-2",
+              "Alle cijfers zijn voorspellingen. Installatie-inspanning, leertijd en eventuele aanvullende diensten zijn uitgesloten; werkelijke netto rendementen kunnen lager of negatief zijn. Geen enkele verkoop, plaatsing, financiering, leerresultaat of sociaal resultaat wordt gemonetiseerd.",
+              "Gratis toegang wordt maandelijks vernieuwd met de getoonde basis toelage. Premium media, integraties en extra gebruik zijn uitgesloten. Betaalde niveaus hebben een proefperiode van zeven dagen; proefgebruik is beperkt tot één basis gratis toelage, niet een extra volledige maandelijkse toelage. Getoonde prijzen zijn terugkerende prijzen na de proefperiode. Dit zijn voorgestelde aanbiedingen; de calculator verstrekt geen rechten of wijzigt de facturering."
             ],
-            "loop": "Wervings-/kandidaatsignaal → briefing met bronnen maken → recruiter toetst → aanvaarde briefing en onafhankelijk bevestigde plaatsing vastleggen.",
-            "ctaLabel": "Probeer demo",
+            "loop": "Werving of kandidaat signaal → bereid een ingekochte brief voor → recruiter beoordeelt → registreer geaccepteerde brief en onafhankelijk bevestigde plaatsing.",
+            "ctaLabel": "Probeer de demo",
             "ctaTarget": "meet"
           },
           {
@@ -1595,8 +1619,8 @@
             "inputs": [
               {
                 "id": "units",
-                "label": "Rolprofielen per maand",
-                "help": "De prognose gaat uit van volledig gebruik van het maandtegoed. Hogere voorgestelde niveaus verhogen zowel capaciteit als prijs.",
+                "label": "Rol-briefs per maand",
+                "help": "Voorspelling gaat ervan uit dat de inbegrepen maandelijkse toelage wordt gebruikt. Hogere ontwerp-niveaus verhogen capaciteit en prijs samen.",
                 "defaultValue": 10,
                 "min": 0,
                 "max": 10,
@@ -1605,8 +1629,8 @@
               },
               {
                 "id": "minutes_saved",
-                "label": "Bespaarde min.",
-                "help": "Vaste prognose na voorbereiding, controle, goedkeuring en herwerk; geen gemeten besparing.",
+                "label": "Bespaarde minuten",
+                "help": "Vaste voorspelling na voorbereiding, controle, goedkeuring en herziening; geen gemeten besparing.",
                 "defaultValue": 6,
                 "min": -1440,
                 "max": 1440,
@@ -1615,8 +1639,8 @@
               },
               {
                 "id": "hourly_value",
-                "label": "Waarde per uur",
-                "help": "Vaste referentiewaarde van vrijgekomen capaciteit; geen ontvangen geld of salarisverlaging.",
+                "label": "Uurwaarde",
+                "help": "Vaste referentiewaarde van geretourneerde capaciteit; geen ontvangen contanten of salarisvermindering.",
                 "defaultValue": 14.99,
                 "min": 0,
                 "max": 1000,
@@ -1630,29 +1654,344 @@
               "unit": "Kandidaat",
               "vatIncluded": true,
               "includedUnits": 10,
-              "allowance": "10 rolprofielen / 5 conceptsollicitaties",
-              "extras": "Extra gebruik en professionele diensten krijgen een aparte offerte.",
+              "allowance": "10 rol-briefs / 5 sollicitatie-ontwerpen",
+              "extras": "Extra gebruik en professionele diensten worden afzonderlijk aangeboden.",
               "free": {
                 "includedUnits": 1,
-                "allowance": "Gratis · 1 functiebriefing / 1 sollicitatieconcept"
+                "allowance": "Gratis · 1 rol-brief / 1 sollicitatie-ontwerp"
               },
               "trialDays": 7,
-              "trialLabel": "7 dagen op proef · daarna maandprijs"
+              "trialLabel": "7 dagen proef · maandelijkse prijs daarna"
             },
             "assumptions": [
-              "Prognoseversie 2026-10-13. Volledig gebruik van het tegoed, beschikbaar werk en een lineair capaciteitsscenario van 1×/2×/3×; extra vraag is niet gegarandeerd.",
-              "Opgestelde taakraming: 30 minuten handmatig tegenover 24 minuten menselijk werk met ondersteuning per werkeenheid, inclusief controle, goedkeuring en herwerk. De 6 netto minuten (20%) zijn een scenario, geen waargenomen prestaties van deze persona.",
-              "Het scenario van 20% tijdsbesparing is gebaseerd op onderzoek naar kennistaken met AI-ondersteuning. De resultaten bewijzen geen besparingen voor deze persona of voor elke taak: https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
-              "Persoonlijke tijd wordt gewaardeerd op €14.99/uur, met het Nederlandse bruto minimumloon voor volwassenen per juli 2026 uitsluitend als illustratieve referentie. Dit is geen gemeten betalingsbereidheid of internationale loonraming: https://www.government.nl/themes/work/minimum-wage/minimum-wage-amounts",
-              "Alle cijfers zijn prognoses. Opstartwerk, leertijd en aanvullende diensten zijn uitgesloten; het werkelijke nettorendement kan lager of negatief zijn. Verkoop, plaatsing, financiering, leerresultaten en maatschappelijke uitkomsten krijgen geen geldwaarde.",
-              "Gratis toegang wordt maandelijks vernieuwd met het getoonde basistegoed. Premium media, integraties en extra gebruik zijn uitgesloten. Betaalde niveaus hebben een proefperiode van zeven dagen; proefgebruik is beperkt tot één gratis basistegoed, geen extra volledig maandtegoed. Getoonde prijzen zijn terugkerende prijzen na de proefperiode. Dit zijn opgestelde aanbodvoorstellen; de calculator kent geen gebruiksrechten toe en wijzigt de facturering niet."
+              "Voorspellingsherziening 2026-10-13. Volledig inbegrepen gebruik, beschikbare werkzaamheden en een lineair 1×/2×/3× capaciteitsscenario; geen extra vraag gegarandeerd.",
+              "Vastgestelde taakbudget: 30 handmatige minuten versus 24 geassisteerde menselijke minuten per werkeenheid, inclusief controle, goedkeuring en herziening. De 6 netto minuten (20%) is een scenario, geen waargenomen prestatie van de persona.",
+              "Het 20% tijdsreductiescenario is gebaseerd op onderzoek naar AI-ondersteunde kenniswerkzaamheden. De resultaten ervan vestigen geen besparingen voor deze persona of voor elke taak: https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
+              "Persoonlijke tijd wordt gewaardeerd op €14,99/uur, met het Nederlandse bruto minimumloon voor volwassenen effectief vanaf juli 2026 als enige illustratieve referentie. Het is geen gemeten betalingsbereidheid of een internationale loonschatting: https://www.government.nl/themes/work/minimum-wage/minimum-wage-amounts",
+              "Alle cijfers zijn voorspellingen. Installatie-inspanning, leertijd en eventuele aanvullende diensten zijn uitgesloten; werkelijke netto rendementen kunnen lager of negatief zijn. Geen enkele verkoop, plaatsing, financiering, leerresultaat of sociaal resultaat wordt gemonetiseerd.",
+              "Gratis toegang wordt maandelijks vernieuwd met de getoonde basis toelage. Premium media, integraties en extra gebruik zijn uitgesloten. Betaalde niveaus hebben een proefperiode van zeven dagen; proefgebruik is beperkt tot één basis gratis toelage, niet een extra volledige maandelijkse toelage. Getoonde prijzen zijn terugkerende prijzen na de proefperiode. Dit zijn voorgestelde aanbiedingen; de calculator verstrekt geen rechten of wijzigt de facturering."
             ],
-            "loop": "Vacaturematch → rolprofiel of sollicitatieconcept maken → kandidaat toetst → aanvaard concept en bevestigd sollicitatiegesprek vastleggen.",
-            "ctaLabel": "Probeer demo",
+            "loop": "Geschikt rol signaal → bereid rol-brief of sollicitatie-ontwerp voor → kandidaat beoordeelt → registreer geaccepteerd ontwerp en bevestigd sollicitatiegesprek.",
+            "ctaLabel": "Probeer de demo",
             "ctaTarget": "meet"
           }
         ]
       }
+    },
+    "platform": {
+      "kicker": "Het papier-vogelteam",
+      "heading": "Kleine experts. Zorgvuldig voorgesteld.",
+      "body": "Six Birds helpen Lina met onderzoek, uitleg en de volgende stap. Elk heeft een eigen taak en optionele tools. Een connectorbadge geeft geen accounttoegang, toestemming of verzendrecht.",
+      "narrative": [
+        "Lina begint met",
+        " openbare signalen,",
+        "rollen checken,",
+        "match toelichten,",
+        "een concept maken,",
+        "een akkoord geregeld gesprek, en",
+        " introducties privé houden. Mensen beslissen wat er daarna gebeurt."
+      ],
+      "items": [
+        {
+          "image": "/assets/studio-agents/birds/scout.webp",
+          "alt": "Scout · Signalen",
+          "title": "Scout · Signalen",
+          "body": "Controleer openbare vacature- en bedrijfssignalen met Exa, LinkedIn en Indeed. Houd bronlinks en onzekerheden zichtbaar; openbaar bewijs geeft geen toestemming tot contact.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/birds/finch.webp",
+          "alt": "Finch · Rolgegevens",
+          "title": "Finch · Rolgegevens",
+          "body": "Check gekozen vacatures in Greenhouse, Ashby, BambooHR of Workable vóór je ze shortlist. Voor privé-ATS-toegang is je account nodig.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/birds/wren.webp",
+          "alt": "Wren · Context en match",
+          "title": "Wren · Context en match",
+          "body": "Licht de match toe met goedgekeurd bewijs van Apollo, Clay of LinkedIn. Markeer hiaten voor controle. Leid geen gevoelige kenmerken af; neem geen wervingsbesluit.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/birds/quill.webp",
+          "alt": "Quill · Concepten",
+          "title": "Quill · Concepten",
+          "body": "Maak een matchsamenvatting en bericht voor Gmail of Outlook. Een concept wordt niet verzonden. Iemand keurt claims, ontvanger en tekst goed vóór verzending.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/birds/swift.webp",
+          "alt": "Swift · Overdracht",
+          "title": "Swift · Overdracht",
+          "body": "Maak een bericht of Calendly-overdracht in het gekozen account. Menselijke goedkeuring is vereist vóór verzending of delen. Voorgestelde tijden zijn geen boekingen.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        },
+        {
+          "image": "/assets/studio-agents/birds/dove.webp",
+          "alt": "Dove · Besloten introducties",
+          "title": "Dove · Besloten introducties",
+          "body": "Spreek introductiecriteria af en licht één voorgestelde match toe. Deel namen, contactgegevens of een Calendly-overdracht pas na de vereiste toestemming en menselijke goedkeuring.",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 451,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              },
+              {
+                "x": 804,
+                "y": 574,
+                "rx": 54,
+                "ry": 74
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "howItWorks": {
+      "kicker": "Hoe de Vogels samenwerken",
+      "heading": "Bewijs, controle, dan een menselijk besluit.",
+      "body": "Behoud de bron, licht het voorstel toe en vraag vóór delen. Voor Jobs en Candidates blijven de bestaande aparte intake- en privacyregels gelden.",
+      "agentsLabel": "De specialisten",
+      "applicationsLabel": "Optionele connectortools",
+      "teamPlacement": "steps",
+      "steps": [
+        {
+          "title": "Controleer het bewijs.",
+          "body": "Scout vindt openbare signalen. Finch checkt gekozen vacatures. Bronnen en onbekenden blijven vermeld; account- of privé-ATS-toegang wordt niet verondersteld.",
+          "icon": "search",
+          "agents": [
+            {
+              "name": "Scout",
+              "image": "/assets/studio-agents/birds/scout.webp",
+              "task": "Controleer openbare vacature- en bedrijfssignalen met Exa, LinkedIn en Indeed. Houd bronlinks en onzekerheden zichtbaar; openbaar bewijs geeft geen toestemming tot contact.",
+              "apps": [
+                {
+                  "name": "Exa",
+                  "image": "/assets/connector-apps/exa.svg"
+                },
+                {
+                  "name": "LinkedIn",
+                  "image": "/assets/domain-integrations/linkedin.png"
+                },
+                {
+                  "name": "Indeed",
+                  "image": "/assets/connector-apps/indeed.png"
+                }
+              ]
+            },
+            {
+              "name": "Finch",
+              "image": "/assets/studio-agents/birds/finch.webp",
+              "task": "Check gekozen vacatures in Greenhouse, Ashby, BambooHR of Workable vóór je ze shortlist. Voor privé-ATS-toegang is je account nodig.",
+              "apps": [
+                {
+                  "name": "Greenhouse",
+                  "image": "/assets/domain-integrations/greenhouse.svg"
+                },
+                {
+                  "name": "Ashby",
+                  "image": "/assets/domain-integrations/ashby.png"
+                },
+                {
+                  "name": "BambooHR",
+                  "image": "/assets/domain-integrations/bamboohr.png"
+                },
+                {
+                  "name": "Workable",
+                  "image": "/assets/connector-apps/workable.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Licht de match toe.",
+          "body": "Wren checkt goedgekeurde context; Dove legt introductiecriteria vast. Iemand beoordeelt het voorstel. Leid geen gevoelige kenmerken af en automatiseer geen wervingsbesluit.",
+          "icon": "users",
+          "agents": [
+            {
+              "name": "Wren",
+              "image": "/assets/studio-agents/birds/wren.webp",
+              "task": "Licht de match toe met goedgekeurd bewijs van Apollo, Clay of LinkedIn. Markeer hiaten voor controle. Leid geen gevoelige kenmerken af; neem geen wervingsbesluit.",
+              "apps": [
+                {
+                  "name": "Apollo",
+                  "image": "/assets/connector-apps/apollo.svg"
+                },
+                {
+                  "name": "Clay",
+                  "image": "/assets/connector-apps/clay_mcp.svg"
+                },
+                {
+                  "name": "LinkedIn",
+                  "image": "/assets/domain-integrations/linkedin.png"
+                }
+              ]
+            },
+            {
+              "name": "Dove",
+              "image": "/assets/studio-agents/birds/dove.webp",
+              "task": "Spreek introductiecriteria af en licht één voorgestelde match toe. Deel namen, contactgegevens of een Calendly-overdracht pas na de vereiste toestemming en menselijke goedkeuring.",
+              "apps": [
+                {
+                  "name": "Calendly",
+                  "image": "/assets/connector-apps/calendly.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bekijk het concept.",
+          "body": "Quill maakt een matchsamenvatting en bericht. Iemand controleert claims, ontvanger en tekst. Een concept verstuurt niets.",
+          "icon": "chat",
+          "agents": [
+            {
+              "name": "Quill",
+              "image": "/assets/studio-agents/birds/quill.webp",
+              "task": "Maak een matchsamenvatting en bericht voor Gmail of Outlook. Een concept wordt niet verzonden. Iemand keurt claims, ontvanger en tekst goed vóór verzending.",
+              "apps": [
+                {
+                  "name": "Gmail",
+                  "image": "/assets/domain-integrations/gmail.svg"
+                },
+                {
+                  "name": "Outlook",
+                  "image": "/assets/connector-apps/outlook.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Keur de introductie goed.",
+          "body": "Swift maakt de gekozen overdracht klaar. Dove houdt toestemmingsgrenzen zichtbaar. Verzenden, namen delen of een boeking bevestigen vereist de juiste menselijke goedkeuring.",
+          "icon": "shield-check",
+          "agents": [
+            {
+              "name": "Swift",
+              "image": "/assets/studio-agents/birds/swift.webp",
+              "task": "Maak een bericht of Calendly-overdracht in het gekozen account. Menselijke goedkeuring is vereist vóór verzending of delen. Voorgestelde tijden zijn geen boekingen.",
+              "apps": [
+                {
+                  "name": "Gmail",
+                  "image": "/assets/domain-integrations/gmail.svg"
+                },
+                {
+                  "name": "Outlook",
+                  "image": "/assets/connector-apps/outlook.svg"
+                },
+                {
+                  "name": "Calendly",
+                  "image": "/assets/connector-apps/calendly.svg"
+                }
+              ]
+            },
+            {
+              "name": "Dove",
+              "image": "/assets/studio-agents/birds/dove.webp",
+              "task": "Spreek introductiecriteria af en licht één voorgestelde match toe. Deel namen, contactgegevens of een Calendly-overdracht pas na de vereiste toestemming en menselijke goedkeuring.",
+              "apps": [
+                {
+                  "name": "Calendly",
+                  "image": "/assets/connector-apps/calendly.svg"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   },
   "translationIndex": [
@@ -7658,7 +7997,7 @@
         "roiCalculator",
         "heading"
       ],
-      "sourceHash": "f605f95a678fe3249ebf6201cbc21b86ea72d7f4bc395cab6e017b8b91a674d6"
+      "sourceHash": "c63420eca3f95b8917c99f3a5cf72f000ab237bc6c658765b2176ebdd7b311be"
     },
     {
       "path": [
@@ -7666,7 +8005,7 @@
         "roiCalculator",
         "subheading"
       ],
-      "sourceHash": "7e0335f15435324d6c9561bc41d72ac01fac940e282a3812a2a08f88ca4dd0d8"
+      "sourceHash": "b3ed131f5cdd0787424fdad3bc83b2714e1be396e33bfd80474ecb87f247c78b"
     },
     {
       "path": [
@@ -7674,7 +8013,43 @@
         "roiCalculator",
         "disclaimer"
       ],
-      "sourceHash": "28bd6e46023484d9a6b075ba5e7539842d6a2e920782ed0979f21366d56ae02f"
+      "sourceHash": "f1fb09fc1f4704807e2f2744c77be3aa5e85410187a88017ae3163f2a70516e8"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "native"
+      ],
+      "sourceHash": "cd2604270cd9656f4abdccbee7bf11038b88a1ae5a8657f9933a807fdcdff8bf"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "loading"
+      ],
+      "sourceHash": "efc980d9dce429c644a6dce658df91cdacbff328ea38504d8ce80bfe9b76b32d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "unavailable"
+      ],
+      "sourceHash": "b01a152edb76137a0a16fe29cc942fa282d98fbdc4123b830397f9fde7f85095"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "converted"
+      ],
+      "sourceHash": "450c38574200c1402496596e9f8177d31fd0e64cf58d9468c350eb3ba2c60d10"
     },
     {
       "path": [
@@ -7693,6 +8068,15 @@
         "breakdown"
       ],
       "sourceHash": "895373aa73d1d5e90f508f353e090c0f393107e6048b39988897eb9bfbbe1bb1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "costCopy",
+        "perUnit"
+      ],
+      "sourceHash": "33a7392ed7a854ce80cfe00cf67970a5e6cf1ee5b928d58568c72903f5def993"
     },
     {
       "path": [
@@ -10223,7 +10607,800 @@
         "ctaLabel"
       ],
       "sourceHash": "6e5fe4ca7c07142fa81eef400c342dea7f8ba0422aa331c3880e6604db8d52a7"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "kicker"
+      ],
+      "sourceHash": "ef4c984f2f63ae6765e2d444884f364ebfed34b4a28d0ba7c470727ecbd2fc51"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "heading"
+      ],
+      "sourceHash": "0295a67c439b40554dc51173a3e9aefc1b4dc0744ee84ea02781d0c9d0c2dbb3"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "body"
+      ],
+      "sourceHash": "3f3f455c3e3ab03fa742635a96a293041781b3e921a445ebfb59cadc4c460775"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        0
+      ],
+      "sourceHash": "99a2ee8f43b4a0b37b97dc402e0d45a5e30148cb99b9bd37fd8637b2e7673149"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        1
+      ],
+      "sourceHash": "a1b8062f89e127ac1f2b1475d80c5be5e017eede2f9d70a9dac650604f907939"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        2
+      ],
+      "sourceHash": "0863687ffff34dfa86fcd7273d4ed04b695e674aa96ceb2e6118348edc0de99c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        3
+      ],
+      "sourceHash": "564c96b8f0a08e94f1bf0aaea66839adcc5110319445421582d348bee4192f70"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        4
+      ],
+      "sourceHash": "e94ac27abf454668ccb7e03dfd11ee48296ed3916b4fae35eccd50b8b30259b2"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        5
+      ],
+      "sourceHash": "93741c5ace6be7e181e12c806ad3cc0a7386aa5c1c4316eda13a3582aa78497d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        6
+      ],
+      "sourceHash": "9901738611bdab3cc05c24a67d5e1e93e7028e5c1f65355e9d80a9386c5e2820"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "alt"
+      ],
+      "sourceHash": "97877bbd7d3d7db339676a556b0aa1d0dea3429a996e95c7e21d7b3acd29be47"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "title"
+      ],
+      "sourceHash": "97877bbd7d3d7db339676a556b0aa1d0dea3429a996e95c7e21d7b3acd29be47"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "body"
+      ],
+      "sourceHash": "12412fcc2b6889bc3f578285181806a7d298e760c96871b48d886ce6c26e05f7"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "alt"
+      ],
+      "sourceHash": "33bd01878453075d455c33907f5e4e7ecedae162bd675ec24eadc53966c18aaf"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "title"
+      ],
+      "sourceHash": "33bd01878453075d455c33907f5e4e7ecedae162bd675ec24eadc53966c18aaf"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "body"
+      ],
+      "sourceHash": "0759b5429df42217ba14e4f24762817fb52c35c40a5fcdbb8f8dbde37f608308"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "alt"
+      ],
+      "sourceHash": "9fdb9e5d59219baa73f1e140ee496714c238f94996e44ce721eea85d66a3a84a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "title"
+      ],
+      "sourceHash": "9fdb9e5d59219baa73f1e140ee496714c238f94996e44ce721eea85d66a3a84a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "body"
+      ],
+      "sourceHash": "687e67cce442b1549142b8e6b81428787f6ff4ca1218cfbcead8c1991a506e42"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "alt"
+      ],
+      "sourceHash": "57d8c9fcf043e10c947fd053f216bfb06a6afb231f64495b218c34cc4486a8f1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "title"
+      ],
+      "sourceHash": "57d8c9fcf043e10c947fd053f216bfb06a6afb231f64495b218c34cc4486a8f1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "body"
+      ],
+      "sourceHash": "ba2abb7d815087afc728c12a787644c5ac1b136c1819d5070efd180e788f1ac0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "alt"
+      ],
+      "sourceHash": "6f6a35b17376a013c28274b46ea0efdc3b753940959bda5ce39b980ae70feb67"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "title"
+      ],
+      "sourceHash": "6f6a35b17376a013c28274b46ea0efdc3b753940959bda5ce39b980ae70feb67"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "body"
+      ],
+      "sourceHash": "e5bd507262a556e4de5ab568e63d4a84a7b80fd5dec721b19790ebe8e271c1e6"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        5,
+        "alt"
+      ],
+      "sourceHash": "bab6320b16389e16ae90a287ef9a865e017d9f1e68cbdb6dce94acfa916a9267"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        5,
+        "title"
+      ],
+      "sourceHash": "bab6320b16389e16ae90a287ef9a865e017d9f1e68cbdb6dce94acfa916a9267"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        5,
+        "body"
+      ],
+      "sourceHash": "e437fb19b9754eb7c867a71c7f6584b0c53d75991009ee64560cf39b4bd1c9e1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "kicker"
+      ],
+      "sourceHash": "2babb43f5791884696b7857e3cb99e78f4edbc69a70cf01fba0b1d459033b691"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "heading"
+      ],
+      "sourceHash": "fd7e653281f6f8754c817ff92bf7cb4829c71d9b884b76ca6ac1cc0b2e708c23"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "body"
+      ],
+      "sourceHash": "227e8d4b0e214c634a35dbb58915c5660decb09c48ae04cc4fd16a9ec2d10660"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "agentsLabel"
+      ],
+      "sourceHash": "1c96910684d81134ba577379520d4686a51b7006d7e7c5cbb0fd5743da3170ec"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "applicationsLabel"
+      ],
+      "sourceHash": "6ac9a69f50a3bb969db578d5874f076ca7de6111f4b7972bf1f2561d4f765d4e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "title"
+      ],
+      "sourceHash": "02087d8aac62b21e3443768acefb070888fbf9273935984afaf053e2ba16b06d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "body"
+      ],
+      "sourceHash": "2f4758712224e8cad376697c2e8903068d3c9192da69981c1144f0d717024655"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "8a1db462be7537747b0f0b48edd1ca94fc9d079a08308fc7eb73959990c9f63a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "12412fcc2b6889bc3f578285181806a7d298e760c96871b48d886ce6c26e05f7"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "9e2fea6e3b9a5ac5c5e7a6403550f3bcbb9fe336c1aa5147ec7877dcc2d40e35"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "dd84425b72da12c6c828339ce814342daceac705b50d42e377e1acebf8f2320b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "apps",
+        2,
+        "name"
+      ],
+      "sourceHash": "7f6369c6738dd23a16f5b1d6e724fcb7b2609e49481baa13a95b764e687550ca"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "name"
+      ],
+      "sourceHash": "5ada766f6da1f6b8daf75f4b372db6315bab1321ecb6aa7fec32b1ad98ab5d93"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "task"
+      ],
+      "sourceHash": "0759b5429df42217ba14e4f24762817fb52c35c40a5fcdbb8f8dbde37f608308"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "d5150bb6c5de17cbd7ec80ac70f0938c5e4bcc1820aee57694a8786ce7065fec"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "0a1c8fde28ed94e1eefa22f68d048df3f6241db980a50cf904c634f6a1c841e3"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        2,
+        "name"
+      ],
+      "sourceHash": "60fb8c468fbae3f81a5365b69e9771a6716adf7d771abcf4098215053897f886"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        1,
+        "apps",
+        3,
+        "name"
+      ],
+      "sourceHash": "92d3da386db87472d2ba1d72c18a27787c1b4897a2bf20519d2516bf392ba650"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "title"
+      ],
+      "sourceHash": "c21089bc778f36080fde455b517f441bd473b775c894d04fbf4e398508faec1d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "body"
+      ],
+      "sourceHash": "537d0f62a0d8b5eec98d024b4fe75711bcad1c1b4407af54da6cfc12ae81201b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "c4dffe13abf13a47014ab17f9097d9b8680715e65e13557af28b5f8527963a55"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "687e67cce442b1549142b8e6b81428787f6ff4ca1218cfbcead8c1991a506e42"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "5cd51939cf68c432557f497537dc9636ce6fc6e9a515db81ebaea064d5f4eb10"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "05947b7bdbad0f301c8086a325985c41961fa6c762799f8659f64740683736de"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "apps",
+        2,
+        "name"
+      ],
+      "sourceHash": "dd84425b72da12c6c828339ce814342daceac705b50d42e377e1acebf8f2320b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        1,
+        "name"
+      ],
+      "sourceHash": "1c6671e36bf469bdd191ceddb47b9194d4697264040737259975a23eb88316fb"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        1,
+        "task"
+      ],
+      "sourceHash": "e437fb19b9754eb7c867a71c7f6584b0c53d75991009ee64560cf39b4bd1c9e1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        1,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "f7b8dd5ece8815a6c0ba49f6f568eae92cfb752307d531496633e22277321be1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "title"
+      ],
+      "sourceHash": "ea7ee4a2a4b104b9385aab9ca777bb5c792c2c8ca73f3ff095df2f2734e5e947"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "body"
+      ],
+      "sourceHash": "7bd7164ed0ee8ad7c97923aa3cd44cfb050367a88073cbaf9e9d01ca124414fa"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "8ead7a2567d2a4b1bb9179b4c5a2e6d5c0f79797880d173b1a4aa0433e97ee9a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "ba2abb7d815087afc728c12a787644c5ac1b136c1819d5070efd180e788f1ac0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "d19a15c70437ed6ea0e4bd1bce2cb335edaf30e47c44bb1b195937dda84ce65f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "709be924400857c9537a1f1377b05e038633bc91e391591dfef5a32c0bb1dada"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "title"
+      ],
+      "sourceHash": "c39b524fc6d0d785113f9beb894acc2cbd42d4e9e01ac7fbd2dd69754a821e45"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "body"
+      ],
+      "sourceHash": "27a153d758e2c73181c41ae1bea36e4b63a6f1f59934df1a635432b02fa819a0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "ae8ed2743925477eafad0dfdb0d0832702634da4dc6ec1aefa4f3a61953e93f0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "e5bd507262a556e4de5ab568e63d4a84a7b80fd5dec721b19790ebe8e271c1e6"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "d19a15c70437ed6ea0e4bd1bce2cb335edaf30e47c44bb1b195937dda84ce65f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "709be924400857c9537a1f1377b05e038633bc91e391591dfef5a32c0bb1dada"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "apps",
+        2,
+        "name"
+      ],
+      "sourceHash": "f7b8dd5ece8815a6c0ba49f6f568eae92cfb752307d531496633e22277321be1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        1,
+        "name"
+      ],
+      "sourceHash": "1c6671e36bf469bdd191ceddb47b9194d4697264040737259975a23eb88316fb"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        1,
+        "task"
+      ],
+      "sourceHash": "e437fb19b9754eb7c867a71c7f6584b0c53d75991009ee64560cf39b4bd1c9e1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        1,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "f7b8dd5ece8815a6c0ba49f6f568eae92cfb752307d531496633e22277321be1"
     }
   ],
-  "generatedAt": "2026-10-13T14:20:18.677Z"
+  "generatedAt": "2026-12-11T11:13:58.953Z"
 }
