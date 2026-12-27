@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "language": "ko",
   "regionKey": null,
-  "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+  "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
   "landingPage": {
     "design": {
       "variant": "recruiting-operations",
@@ -1157,7 +1157,7 @@
     },
     "roiCalculator": {
       "methodologyVersion": 2,
-      "enabled": true,
+      "enabled": false,
       "kicker": "Business impact",
       "heading": "ROI 계산기",
       "subheading": "일반적인 채용 데스크: 자격을 갖춘 브리프 24건이 이미 채워졌습니다. 이는 조사 결과이며 채용 성사 건수가 아닙니다.",

@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "language": "es",
   "regionKey": null,
-  "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+  "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
   "landingPage": {
     "design": {
       "variant": "recruiting-operations",
@@ -1157,7 +1157,7 @@
     },
     "roiCalculator": {
       "methodologyVersion": 2,
-      "enabled": true,
+      "enabled": false,
       "kicker": "Business impact",
       "heading": "Calculadora ROI",
       "subheading": "Una mesa de selección típica: 24 perfiles idóneos ya cubiertos. Es investigación, no contrataciones.",

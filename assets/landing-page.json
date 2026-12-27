@@ -1162,7 +1162,7 @@
     },
     "roiCalculator": {
       "methodologyVersion": 2,
-      "enabled": true,
+      "enabled": false,
       "kicker": "Business impact",
       "heading": "ROI Calculator",
       "subheading": "A typical recruiting desk: 24 qualified briefs, already filled. This is research, not placements.",
@@ -2008,7 +2008,7 @@
           {
             "language": "es",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.es.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2016,7 +2016,7 @@
           {
             "language": "de",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.de.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2024,7 +2024,7 @@
           {
             "language": "ja",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.ja.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2032,7 +2032,7 @@
           {
             "language": "fr",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.fr.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2040,7 +2040,7 @@
           {
             "language": "pt",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.pt.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2048,7 +2048,7 @@
           {
             "language": "ru",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.ru.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2056,7 +2056,7 @@
           {
             "language": "it",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.it.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2064,7 +2064,7 @@
           {
             "language": "nl",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.nl.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2072,7 +2072,7 @@
           {
             "language": "pl",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.pl.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2080,7 +2080,7 @@
           {
             "language": "tr",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.tr.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2088,7 +2088,7 @@
           {
             "language": "zh",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.zh.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2096,7 +2096,7 @@
           {
             "language": "fa",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.fa.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2104,7 +2104,7 @@
           {
             "language": "vi",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.vi.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2112,7 +2112,7 @@
           {
             "language": "cs",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.cs.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2120,7 +2120,7 @@
           {
             "language": "id",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.id.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2128,7 +2128,7 @@
           {
             "language": "ko",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.ko.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2136,7 +2136,7 @@
           {
             "language": "uk",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.uk.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2144,7 +2144,7 @@
           {
             "language": "hu",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.hu.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2152,7 +2152,7 @@
           {
             "language": "ar",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.ar.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2160,7 +2160,7 @@
           {
             "language": "sv",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.sv.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2168,7 +2168,7 @@
           {
             "language": "ro",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.ro.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2176,7 +2176,7 @@
           {
             "language": "el",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.el.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2184,7 +2184,7 @@
           {
             "language": "da",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.da.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2192,7 +2192,7 @@
           {
             "language": "fi",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.fi.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2200,7 +2200,7 @@
           {
             "language": "he",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.he.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2208,7 +2208,7 @@
           {
             "language": "sk",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.sk.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2216,7 +2216,7 @@
           {
             "language": "th",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.th.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2224,7 +2224,7 @@
           {
             "language": "bg",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.bg.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2232,7 +2232,7 @@
           {
             "language": "hr",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.hr.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2240,7 +2240,7 @@
           {
             "language": "nb",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.nb.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2248,7 +2248,7 @@
           {
             "language": "lt",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.lt.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2256,7 +2256,7 @@
           {
             "language": "sr",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.sr.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2264,7 +2264,7 @@
           {
             "language": "sl",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.sl.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2272,7 +2272,7 @@
           {
             "language": "ca",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.ca.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2280,7 +2280,7 @@
           {
             "language": "et",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.et.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2288,7 +2288,7 @@
           {
             "language": "no",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.no.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2296,7 +2296,7 @@
           {
             "language": "lv",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.lv.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2304,7 +2304,7 @@
           {
             "language": "hi",
             "regionKey": null,
-            "sourceRevision": "03aa0dcad0c1f33c963802f434aee482e616cc98dbfbba69e1cc6798f960a886",
+            "sourceRevision": "8b9fd4a0923f1b27798575b942580ee5cea30f1d38eeb972d36fd36ee572feae",
             "assetPath": "assets/landing-page.hi.json",
             "assetSchemaVersion": 2,
             "generatedAt": "2026-12-11T11:13:58.953Z"
@@ -2512,6 +2512,19 @@
           }
         }
       }
+    },
+    "app": {
+      "schemaVersion": 1,
+      "teamId": "landing-page",
+      "id": "app.landing-page",
+      "renderer": "recruiting-operations",
+      "versions": [
+        {
+          "id": "home",
+          "label": "Home",
+          "app": "c2f767b1f84ba55bc7f4f955520fffea8450ab5879fb3ace98b20f4c593b479f"
+        }
+      ]
     }
   }
 }
